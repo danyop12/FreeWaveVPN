@@ -1,29 +1,29 @@
 # FreeWave VPN status
 
-- Last run: 2026-11-29 07:38:22 UTC
-- TCP candidates: 402
-- Tested through Xray: 402
-- Passed real HTTPS request through VLESS: 223
-- Failed VLESS test: 179
+- Last run: 2026-11-29 20:40:33 UTC
+- TCP candidates: 386
+- Tested through Xray: 386
+- Passed real HTTPS request through VLESS: 203
+- Failed VLESS test: 183
 - Not tested due to limit: 0
-- Nodes confirmed by at least 3 separate HTTPS probes: 223
-- Successful 1024 KiB download tests: 165
+- Nodes confirmed by at least 3 separate HTTPS probes: 203
+- Successful 1024 KiB download tests: 142
 - Nodes geolocated to Albania (AL): 0
 
 ## Top nodes from this GitHub Actions run
 
 | # | Server | Median latency | Jitter (MAD) | Download | History | Score |
 |---:|---|---:|---:|---:|---:|---:|
-| 1 | 169.40.42.231:443 | 157 ms | 0.7 ms | 23.81 Mbps | 3/3 | 0.884 |
-| 2 | 185.95.231.156:443 | 146 ms | 4.2 ms | 23.24 Mbps | 4/4 | 0.883 |
-| 3 | 169.40.42.89:443 | 241 ms | 12.6 ms | 24.30 Mbps | 2/2 | 0.820 |
-| 4 | 169.40.42.231:443 | 167 ms | 10.6 ms | 20.48 Mbps | new | 0.789 |
-| 5 | 169.40.42.35:443 | 279 ms | 0.2 ms | 23.22 Mbps | 3/3 | 0.786 |
-| 6 | 169.40.42.35:443 | 239 ms | 75.4 ms | 22.66 Mbps | 3/3 | 0.756 |
-| 7 | 169.40.42.90:443 | 275 ms | 1.9 ms | 21.61 Mbps | 2/2 | 0.750 |
-| 8 | 169.40.42.163:443 | 228 ms | 60.4 ms | 21.76 Mbps | 3/3 | 0.746 |
-| 9 | 169.40.42.202:443 | 271 ms | 25.4 ms | 21.47 Mbps | new | 0.737 |
-| 10 | 169.40.42.35:443 | 300 ms | 48.6 ms | 22.10 Mbps | new | 0.732 |
+| 1 | 216.106.185.158:443 | 59 ms | 15.6 ms | 44.10 Mbps | new | 0.931 |
+| 2 | 15.204.97.206:23576 | 87 ms | 0.9 ms | 44.37 Mbps | 3/3 | 0.878 |
+| 3 | 15.204.97.219:23576 | 89 ms | 0.6 ms | 43.14 Mbps | 3/3 | 0.860 |
+| 4 | 15.204.97.214:23576 | 88 ms | 0.5 ms | 41.39 Mbps | 4/4 | 0.841 |
+| 5 | 216.106.185.158:443 | 63 ms | 18.5 ms | 29.45 Mbps | new | 0.728 |
+| 6 | 188.114.98.0:443 | 52 ms | 1.5 ms | not measured | new | 0.446 |
+| 7 | 188.114.98.0:443 | 53 ms | 2.5 ms | not measured | new | 0.439 |
+| 8 | 172.66.47.74:2083 | 55 ms | 3.0 ms | not measured | new | 0.426 |
+| 9 | 188.114.98.0:443 | 56 ms | 2.3 ms | not measured | new | 0.421 |
+| 10 | 172.64.154.113:8443 | 58 ms | 2.4 ms | not measured | new | 0.415 |
 
 ## Subscription files
 
