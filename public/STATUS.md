@@ -1,29 +1,29 @@
 # FreeWave VPN status
 
-- Last run: 2026-11-30 08:34:52 UTC
-- TCP candidates: 403
-- Tested through Xray: 403
-- Passed real HTTPS request through VLESS: 185
-- Failed VLESS test: 218
+- Last run: 2026-12-01 02:16:17 UTC
+- TCP candidates: 486
+- Tested through Xray: 486
+- Passed real HTTPS request through VLESS: 316
+- Failed VLESS test: 170
 - Not tested due to limit: 0
-- Nodes confirmed by at least 3 separate HTTPS probes: 185
-- Successful 1024 KiB download tests: 120
+- Nodes confirmed by at least 3 separate HTTPS probes: 316
+- Successful 1024 KiB download tests: 294
 - Nodes geolocated to Albania (AL): 0
 
 ## Top nodes from this GitHub Actions run
 
 | # | Server | Median latency | Jitter (MAD) | Download | History | Score |
 |---:|---|---:|---:|---:|---:|---:|
-| 1 | 188.114.98.0:443 | 267 ms | 2.1 ms | 36.94 Mbps | new | 0.837 |
-| 2 | 188.114.98.0:443 | 263 ms | 1.8 ms | 35.89 Mbps | new | 0.824 |
-| 3 | 185.95.231.156:443 | 212 ms | 3.4 ms | 16.14 Mbps | new | 0.562 |
-| 4 | 185.95.231.156:443 | 225 ms | 19.1 ms | 17.17 Mbps | 2/2 | 0.558 |
-| 5 | 169.40.42.89:443 | 229 ms | 11.8 ms | 15.56 Mbps | 4/4 | 0.535 |
-| 6 | 169.40.42.231:443 | 280 ms | 3.6 ms | 16.68 Mbps | 2/2 | 0.528 |
-| 7 | 169.40.42.89:443 | 262 ms | 38.6 ms | 15.38 Mbps | 5/5 | 0.500 |
-| 8 | 169.40.42.202:443 | 276 ms | 8.1 ms | 14.51 Mbps | 5/5 | 0.495 |
-| 9 | 169.40.42.168:443 | 230 ms | 4.2 ms | 12.37 Mbps | 5/5 | 0.492 |
-| 10 | 169.40.42.229:443 | 317 ms | 29.4 ms | 15.71 Mbps | 3/3 | 0.488 |
+| 1 | 159.89.87.21:28190 | 154 ms | 9.3 ms | 22.74 Mbps | 3/3 | 0.934 |
+| 2 | 159.89.87.21:28190 | 181 ms | 10.4 ms | 24.21 Mbps | new | 0.927 |
+| 3 | 185.95.231.156:443 | 162 ms | 0.8 ms | 22.58 Mbps | 3/3 | 0.926 |
+| 4 | 159.89.87.21:28190 | 156 ms | 3.0 ms | 22.18 Mbps | 6/6 | 0.925 |
+| 5 | 159.89.87.21:28190 | 155 ms | 14.7 ms | 22.53 Mbps | 4/4 | 0.924 |
+| 6 | 159.89.87.21:28190 | 159 ms | 15.7 ms | 22.73 Mbps | new | 0.921 |
+| 7 | 159.89.87.21:28190 | 159 ms | 5.2 ms | 22.05 Mbps | new | 0.914 |
+| 8 | 159.89.87.21:28190 | 158 ms | 5.4 ms | 21.94 Mbps | new | 0.914 |
+| 9 | 159.89.87.21:28190 | 164 ms | 23.1 ms | 22.70 Mbps | 2/2 | 0.907 |
+| 10 | 185.95.231.156:443 | 165 ms | 0.7 ms | 21.17 Mbps | new | 0.889 |
 
 ## Subscription files
 
