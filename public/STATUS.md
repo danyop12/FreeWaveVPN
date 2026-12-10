@@ -1,29 +1,29 @@
 # FreeWave VPN status
 
-- Last run: 2026-12-09 11:34:19 UTC
+- Last run: 2026-12-10 03:12:24 UTC
 - TCP candidates: 466
 - Tested through Xray: 466
-- Passed real HTTPS request through VLESS: 286
-- Failed VLESS test: 180
+- Passed real HTTPS request through VLESS: 283
+- Failed VLESS test: 183
 - Not tested due to limit: 0
-- Nodes confirmed by at least 3 separate HTTPS probes: 286
-- Successful 1024 KiB download tests: 264
+- Nodes confirmed by at least 3 separate HTTPS probes: 283
+- Successful 1024 KiB download tests: 255
 - Nodes geolocated to Albania (AL): 0
 
 ## Top nodes from this GitHub Actions run
 
 | # | Server | Median latency | Jitter (MAD) | Download | History | Score |
 |---:|---|---:|---:|---:|---:|---:|
-| 1 | 154.40.137.87:443 | 88 ms | 4.2 ms | 80.21 Mbps | 2/2 | 0.991 |
-| 2 | 207.244.243.12:443 | 87 ms | 6.1 ms | 52.62 Mbps | 2/2 | 0.801 |
-| 3 | 154.40.137.87:443 | 90 ms | 5.0 ms | 49.78 Mbps | new | 0.776 |
-| 4 | 207.244.243.12:443 | 89 ms | 1.3 ms | 47.63 Mbps | new | 0.770 |
-| 5 | 207.244.243.12:443 | 98 ms | 18.4 ms | 49.45 Mbps | new | 0.733 |
-| 6 | 38.125.120.177:443 | 119 ms | 0.8 ms | 33.85 Mbps | new | 0.601 |
-| 7 | 185.95.231.156:443 | 123 ms | 13.0 ms | 36.42 Mbps | 3/3 | 0.598 |
-| 8 | 169.40.42.231:443 | 126 ms | 2.6 ms | 32.44 Mbps | 2/2 | 0.577 |
-| 9 | 185.95.231.156:443 | 122 ms | 12.2 ms | 32.85 Mbps | 4/4 | 0.577 |
-| 10 | 169.40.42.89:443 | 121 ms | 0.7 ms | 30.01 Mbps | 2/2 | 0.571 |
+| 1 | 38.128.66.32:52014 | 146 ms | 50.0 ms | 28.58 Mbps | 3/3 | 0.815 |
+| 2 | 185.95.231.156:443 | 164 ms | 5.2 ms | 26.07 Mbps | new | 0.781 |
+| 3 | 159.89.87.21:28190 | 147 ms | 0.2 ms | 23.26 Mbps | new | 0.771 |
+| 4 | 154.40.137.87:443 | 416 ms | 82.4 ms | 36.31 Mbps | new | 0.770 |
+| 5 | 185.95.231.156:443 | 173 ms | 8.4 ms | 24.05 Mbps | 2/2 | 0.736 |
+| 6 | 185.95.231.156:443 | 160 ms | 13.8 ms | 22.83 Mbps | 4/4 | 0.730 |
+| 7 | 159.89.87.21:28190 | 171 ms | 13.5 ms | 22.41 Mbps | 3/3 | 0.709 |
+| 8 | 185.95.231.156:443 | 156 ms | 9.4 ms | 20.63 Mbps | 3/3 | 0.706 |
+| 9 | 154.40.137.87:443 | 174 ms | 44.0 ms | 22.88 Mbps | 2/2 | 0.693 |
+| 10 | 154.40.137.87:443 | 214 ms | 50.5 ms | 24.89 Mbps | 2/2 | 0.683 |
 
 ## Subscription files
 
