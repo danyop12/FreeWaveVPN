@@ -1,29 +1,29 @@
 # FreeWave VPN status
 
-- Last run: 2026-12-13 21:49:08 UTC
-- TCP candidates: 486
-- Tested through Xray: 486
-- Passed real HTTPS request through VLESS: 292
-- Failed VLESS test: 194
+- Last run: 2026-12-14 14:18:49 UTC
+- TCP candidates: 467
+- Tested through Xray: 467
+- Passed real HTTPS request through VLESS: 217
+- Failed VLESS test: 250
 - Not tested due to limit: 0
-- Nodes confirmed by at least 3 separate HTTPS probes: 292
-- Successful 1024 KiB download tests: 250
+- Nodes confirmed by at least 3 separate HTTPS probes: 217
+- Successful 1024 KiB download tests: 187
 - Nodes geolocated to Albania (AL): 0
 
 ## Top nodes from this GitHub Actions run
 
 | # | Server | Median latency | Jitter (MAD) | Download | History | Score |
 |---:|---|---:|---:|---:|---:|---:|
-| 1 | 207.244.243.12:443 | 120 ms | 1.5 ms | 34.10 Mbps | 3/3 | 0.996 |
-| 2 | 154.40.137.87:443 | 122 ms | 41.5 ms | 28.38 Mbps | 3/3 | 0.863 |
-| 3 | 207.244.243.12:443 | 186 ms | 74.0 ms | 34.23 Mbps | new | 0.851 |
-| 4 | 38.128.66.32:52014 | 122 ms | 1.7 ms | 23.26 Mbps | 3/3 | 0.817 |
-| 5 | 188.164.248.143:443 | 213 ms | 14.4 ms | 27.36 Mbps | new | 0.749 |
-| 6 | 188.164.248.143:443 | 207 ms | 9.9 ms | 26.24 Mbps | new | 0.739 |
-| 7 | 66.70.179.198:2053 | 178 ms | 1.8 ms | 21.85 Mbps | 2/2 | 0.703 |
-| 8 | 188.164.248.143:443 | 293 ms | 14.6 ms | 26.74 Mbps | new | 0.696 |
-| 9 | 38.145.220.193:443 | 169 ms | 0.1 ms | 20.25 Mbps | 5/5 | 0.688 |
-| 10 | 45.144.112.55:443 | 219 ms | 6.2 ms | 23.16 Mbps | new | 0.683 |
+| 1 | 38.145.220.193:443 | 58 ms | 3.3 ms | 59.55 Mbps | 2/2 | 0.970 |
+| 2 | 38.145.220.193:443 | 54 ms | 0.9 ms | 54.83 Mbps | 2/2 | 0.954 |
+| 3 | 18.144.176.31:443 | 109 ms | 2.1 ms | 38.33 Mbps | 3/3 | 0.649 |
+| 4 | 18.144.176.31:443 | 108 ms | 2.7 ms | 36.99 Mbps | 2/2 | 0.637 |
+| 5 | 18.144.176.31:443 | 115 ms | 7.8 ms | 37.59 Mbps | 4/4 | 0.627 |
+| 6 | 18.144.176.31:443 | 115 ms | 10.2 ms | 36.56 Mbps | 2/2 | 0.616 |
+| 7 | 18.144.176.31:443 | 114 ms | 6.4 ms | 35.63 Mbps | 6/6 | 0.612 |
+| 8 | 18.144.176.31:443 | 108 ms | 1.7 ms | 31.51 Mbps | 2/2 | 0.588 |
+| 9 | 38.59.242.126:443 | 215 ms | 8.5 ms | 35.41 Mbps | new | 0.546 |
+| 10 | 103.136.185.205:443 | 175 ms | 0.7 ms | 28.53 Mbps | new | 0.505 |
 
 ## Subscription files
 
