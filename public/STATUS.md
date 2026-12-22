@@ -1,29 +1,29 @@
 # FreeWave VPN status
 
-- Last run: 2026-12-22 14:11:12 UTC
-- TCP candidates: 492
-- Tested through Xray: 492
-- Passed real HTTPS request through VLESS: 254
-- Failed VLESS test: 238
+- Last run: 2026-12-22 23:13:52 UTC
+- TCP candidates: 487
+- Tested through Xray: 487
+- Passed real HTTPS request through VLESS: 325
+- Failed VLESS test: 162
 - Not tested due to limit: 0
-- Nodes confirmed by at least 3 separate HTTPS probes: 254
-- Successful 1024 KiB download tests: 242
+- Nodes confirmed by at least 3 separate HTTPS probes: 325
+- Successful 1024 KiB download tests: 318
 - Nodes geolocated to Albania (AL): 0
 
 ## Top nodes from this GitHub Actions run
 
 | # | Server | Median latency | Jitter (MAD) | Download | History | Score |
 |---:|---|---:|---:|---:|---:|---:|
-| 1 | 5.161.29.23:443 | 22 ms | 1.1 ms | 130.70 Mbps | new | 0.993 |
-| 2 | 5.161.16.83:443 | 24 ms | 2.0 ms | 127.42 Mbps | 2/2 | 0.954 |
-| 3 | 5.161.29.23:443 | 56 ms | 2.1 ms | 130.66 Mbps | new | 0.814 |
-| 4 | 172.111.38.93:52014 | 36 ms | 1.7 ms | 67.07 Mbps | new | 0.612 |
-| 5 | 173.232.186.7:52014 | 78 ms | 2.6 ms | 66.91 Mbps | 3/3 | 0.512 |
-| 6 | 185.155.103.207:52014 | 74 ms | 7.5 ms | 67.02 Mbps | 3/3 | 0.509 |
-| 7 | 173.232.186.7:52014 | 58 ms | 1.9 ms | 54.89 Mbps | 3/3 | 0.491 |
-| 8 | 178.93.212.7:52014 | 125 ms | 4.7 ms | 36.34 Mbps | new | 0.351 |
-| 9 | 40.27.216.79:52014 | 132 ms | 17.4 ms | 36.13 Mbps | new | 0.336 |
-| 10 | 67.220.73.115:52014 | 114 ms | 1.1 ms | 30.24 Mbps | new | 0.335 |
+| 1 | 173.232.182.115:52014 | 105 ms | 2.4 ms | 47.46 Mbps | 4/4 | 0.910 |
+| 2 | 173.232.182.79:52014 | 82 ms | 3.6 ms | 41.89 Mbps | 3/3 | 0.904 |
+| 3 | 173.232.182.151:52014 | 118 ms | 30.5 ms | 45.57 Mbps | 2/2 | 0.838 |
+| 4 | 173.232.182.115:52014 | 110 ms | 4.9 ms | 41.46 Mbps | 3/3 | 0.829 |
+| 5 | 173.232.182.88:52014 | 109 ms | 26.7 ms | 42.52 Mbps | new | 0.819 |
+| 6 | 173.232.182.97:52014 | 110 ms | 33.5 ms | 41.67 Mbps | 2/2 | 0.801 |
+| 7 | 173.232.182.88:52014 | 106 ms | 20.1 ms | 38.18 Mbps | new | 0.780 |
+| 8 | 173.232.182.115:52014 | 82 ms | 6.8 ms | 30.26 Mbps | new | 0.762 |
+| 9 | 173.232.182.34:52014 | 75 ms | 0.5 ms | 25.24 Mbps | 2/2 | 0.741 |
+| 10 | 92.113.194.7:52014 | 136 ms | 1.4 ms | 32.88 Mbps | 2/2 | 0.695 |
 
 ## Subscription files
 
