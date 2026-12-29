@@ -2,3001 +2,6 @@
   "schema_version": 1,
   "runs": [
     {
-      "generated_at_utc": "2026-12-25 13:55:35 UTC",
-      "tested_count": 498,
-      "validated_count": 450,
-      "nodes": [
-        {
-          "id": "98b38da9bfbf5c7d6acde720df09e016655289b9fc4b7a9f6a8192c55af72f81",
-          "ok": true,
-          "latency_ms": 472.27,
-          "speed_mbps": 7.264
-        },
-        {
-          "id": "4684f87f895685cfab62562bb85cff5a66e3fcfa61ee9a394c2a3c760223ca63",
-          "ok": true,
-          "latency_ms": 478.2,
-          "speed_mbps": 7.865
-        },
-        {
-          "id": "0030f2f982794d9b0a0b1d4f08905e642fa547656cddf9766dfe200e04de0e85",
-          "ok": true,
-          "latency_ms": 481.62,
-          "speed_mbps": 6.997
-        },
-        {
-          "id": "e7ed29af9667791ec2755f10121d22998c9a19080660056bb59d0329784038c4",
-          "ok": true,
-          "latency_ms": 524.84,
-          "speed_mbps": 6.762
-        },
-        {
-          "id": "443aa64e7fc1018b7a64129bbe25038e95fcd9c36f391e129efc130cb02c7f8d",
-          "ok": true,
-          "latency_ms": 659.09,
-          "speed_mbps": 6.257
-        },
-        {
-          "id": "162950a8962b0adc3a05da7011c7f7cd23e14b154dba0155574a9c3feb6310e4",
-          "ok": true,
-          "latency_ms": 399.81,
-          "speed_mbps": 2.877
-        },
-        {
-          "id": "907cb75c69f7a5071dbf566b85d71d081ee55a3c21771ac2362bf4752c93b821",
-          "ok": true,
-          "latency_ms": 704.84,
-          "speed_mbps": 5.354
-        },
-        {
-          "id": "0b1f45bf3535ecc994cc31f8cdbc2a492403a7b7bf3e0e673617d04c4ca6e9e4",
-          "ok": true,
-          "latency_ms": 726.16,
-          "speed_mbps": 4.874
-        },
-        {
-          "id": "f1aaabeb62adbaa0c4095d9be106ade1ec2075ead63a2fa867b47c321903589e",
-          "ok": true,
-          "latency_ms": 442.5,
-          "speed_mbps": 8.27
-        },
-        {
-          "id": "8d21072e0abaf5c02db24eee5515b3266d9cc014d938a815d825ac658918dabf",
-          "ok": true,
-          "latency_ms": 480.83,
-          "speed_mbps": 7.261
-        },
-        {
-          "id": "1d0caeeab35135179360b93db7ec9bcbd87c2c3301e714600b6a5c2b974269db",
-          "ok": true,
-          "latency_ms": 726.88,
-          "speed_mbps": 4.816
-        },
-        {
-          "id": "ad5f119ad2977d9e07a6f8ddc35765f7c60f63f73f6c9fcc5bc0142f3056dc64",
-          "ok": true,
-          "latency_ms": 672.46,
-          "speed_mbps": 5.216
-        },
-        {
-          "id": "4d6eac1d18edc8228bd0bb7ec1e33bd117fe871f8e3ea41e47df357d493a91ca",
-          "ok": true,
-          "latency_ms": 787.22,
-          "speed_mbps": 4.481
-        },
-        {
-          "id": "45ea6c116a6d4e4a2d7287313b7fe510cabff043181bbf6b10303fe012869f45",
-          "ok": true,
-          "latency_ms": 728.66,
-          "speed_mbps": 4.818
-        },
-        {
-          "id": "438d74e129ca6a937804652070161b81078dced125a308c8721c8875b7746864",
-          "ok": true,
-          "latency_ms": 772.78,
-          "speed_mbps": 4.791
-        },
-        {
-          "id": "ea1fb80983915e19750e70502101647182f70b47d5d0e5b5fd43e370b1d04717",
-          "ok": true,
-          "latency_ms": 723.16,
-          "speed_mbps": 4.824
-        },
-        {
-          "id": "2e6cc56dd5f26d0fdd6a3cc7fe0ca818e03c164c50bd0532901c20e3685662fb",
-          "ok": true,
-          "latency_ms": 752.76,
-          "speed_mbps": 4.795
-        },
-        {
-          "id": "3c570df7e55cdb990d4772574dabdf47e949dbd6b805010e21b0ec9da0b229c4",
-          "ok": true,
-          "latency_ms": 742.97,
-          "speed_mbps": 4.663
-        },
-        {
-          "id": "80f1983a79d7d34b7d654ef48e98e6bd964a2ad00c6480e19a6b929b5282f86c",
-          "ok": true,
-          "latency_ms": 655.56,
-          "speed_mbps": 6.099
-        },
-        {
-          "id": "6a1a8f67ad28cb6655410a432e3b7d0e6db551c0051c70c1717eb7ba75e970e4",
-          "ok": true,
-          "latency_ms": 727.43,
-          "speed_mbps": 4.773
-        },
-        {
-          "id": "33400dd508c0d02d47873bcd56e359ea04872113eb8d50ab38a36badd1e3f771",
-          "ok": true,
-          "latency_ms": 723.73,
-          "speed_mbps": 4.601
-        },
-        {
-          "id": "4ff6b09bdccd0dce261f7d3aa9891f23f614e72fb8f95ad6b9d479f7495984ac",
-          "ok": true,
-          "latency_ms": 51.13,
-          "speed_mbps": 63.229
-        },
-        {
-          "id": "f43b2c37006d6e50cbd48fc2fe15064ea712b45824e17e647af6ca07e9d1d637",
-          "ok": true,
-          "latency_ms": 713.62,
-          "speed_mbps": 4.777
-        },
-        {
-          "id": "cc7003e921ea4bc7e41127ffe138151661482abb0039ce7222cbeb1d7fdf2f49",
-          "ok": true,
-          "latency_ms": 721.96,
-          "speed_mbps": 4.831
-        },
-        {
-          "id": "5f2d682d524b3ea8b036d42cc296c516ab63375b9a3b801f82ff8190ce019d74",
-          "ok": true,
-          "latency_ms": 761.85,
-          "speed_mbps": 4.18
-        },
-        {
-          "id": "b8d5708ef10232a19803f8ca4b2f9eb0b273ef863368c6b6bc3fcee4c1074857",
-          "ok": true,
-          "latency_ms": 482.07,
-          "speed_mbps": 7.272
-        },
-        {
-          "id": "73426dfc15b1c45b732d50d07352f49598d1e22dfa294e0ee187374625aff204",
-          "ok": true,
-          "latency_ms": 113.22,
-          "speed_mbps": 31.529
-        },
-        {
-          "id": "87d667dac4a8d59f5f8c35bfcb12a8370d44aad3638db63764534a367fc61d0a",
-          "ok": true,
-          "latency_ms": 767.34,
-          "speed_mbps": 4.484
-        },
-        {
-          "id": "b3a33212b76702c280667c236a85eb9cdc28dbf2f664298bb9be5e5827c5e07b",
-          "ok": true,
-          "latency_ms": 53.31,
-          "speed_mbps": 54.802
-        },
-        {
-          "id": "775ef8789cd83fbcef7e891d32d6c75aa756b08c727fb4697826f52cc6f7d227",
-          "ok": true,
-          "latency_ms": 121.85,
-          "speed_mbps": 32.06
-        },
-        {
-          "id": "8fe58ad256c1fba09ca9fc109ea83b93b41bfcb26b9a8084fafb119ec911d36c",
-          "ok": true,
-          "latency_ms": 738.64,
-          "speed_mbps": 4.509
-        },
-        {
-          "id": "d330500ffaa9061cdaacefc9781fdad0fea0ed3f28b49250386d03125862211c",
-          "ok": true,
-          "latency_ms": 121.12,
-          "speed_mbps": 32.617
-        },
-        {
-          "id": "85b3a1a59d299872934ac2be60e05c8883b6383bae97cd9473498558ebea0598",
-          "ok": true,
-          "latency_ms": 444.2,
-          "speed_mbps": 8.4
-        },
-        {
-          "id": "37bb62709674bbabe0edb26f537a51b08211e65f6c1e5092b9eff9aa492663b8",
-          "ok": true,
-          "latency_ms": 740.39,
-          "speed_mbps": 5.076
-        },
-        {
-          "id": "5896e0d33ea9d06e0d9654b7bde0d35de08b8df1fa292fba91e1c1daf84495d2",
-          "ok": true,
-          "latency_ms": 757.72,
-          "speed_mbps": 4.732
-        },
-        {
-          "id": "f20d8b0643de1ffd7c1292d428a8ecd5f2fce0924a15d978da6f1ffa586f6d96",
-          "ok": true,
-          "latency_ms": 611.42,
-          "speed_mbps": 6.9
-        },
-        {
-          "id": "de23a2ab2cd2db3e35cb7c4ef34552f651cb00861a5415f1d89a2748d3b32bdb",
-          "ok": true,
-          "latency_ms": 711.63,
-          "speed_mbps": 4.772
-        },
-        {
-          "id": "b94ca58b8589710a979961150a8939a400bb4b6149d125017754ecbb2efc1cd1",
-          "ok": true,
-          "latency_ms": 737.12,
-          "speed_mbps": 4.685
-        },
-        {
-          "id": "a5eed0b559e527190501495704dc7d32e482f9303df3f61d0ae50c421548b6e2",
-          "ok": true,
-          "latency_ms": 781.49,
-          "speed_mbps": 4.768
-        },
-        {
-          "id": "edd2e0425780a7a860a9845016ac64441b46a427c56de6c9d6006d87009a447b",
-          "ok": true,
-          "latency_ms": 688.02,
-          "speed_mbps": 5.306
-        },
-        {
-          "id": "d09e6124874dd8a58f409c1a11a598541ff2ceb8a6d005a2f27d051bbe069101",
-          "ok": true,
-          "latency_ms": 722.7,
-          "speed_mbps": 4.798
-        },
-        {
-          "id": "558389b48ad6b4433e44f79fff514ad8c334e4411493671a5917697f3b584c15",
-          "ok": true,
-          "latency_ms": 52.19,
-          "speed_mbps": 63.761
-        },
-        {
-          "id": "92fa6b2ed8e3eb5b9e59ce368a4e1322eb62c274013ba06d1112776f632c8b0c",
-          "ok": true,
-          "latency_ms": 828.11,
-          "speed_mbps": 4.825
-        },
-        {
-          "id": "34c1582f324bf8dcff8ea4103d752477f68bd635383ac9572b9a935bd3ca8ed7",
-          "ok": true,
-          "latency_ms": 59.32,
-          "speed_mbps": 58.029
-        },
-        {
-          "id": "cbeeca4161828200a346a6e84426ba6f18f080e2fd6271bc299bf2b9caf0fa32",
-          "ok": true,
-          "latency_ms": 709.57,
-          "speed_mbps": 4.745
-        },
-        {
-          "id": "5ed3f756121f2ceaaf1c0b4d1ad5e170964d57a5e58461d832cea8ef6d9f98ed",
-          "ok": true,
-          "latency_ms": 52.07,
-          "speed_mbps": 68.58
-        },
-        {
-          "id": "367f49a975583fabf585c266f4e308b1ef4f487875656ab53f643d380b8c583c",
-          "ok": true,
-          "latency_ms": 673.95,
-          "speed_mbps": 5.186
-        },
-        {
-          "id": "fbba13471f92c7ee7aafd075c903fccc185fd32b89fc9ae22367b05de5fa8b33",
-          "ok": true,
-          "latency_ms": 54.51,
-          "speed_mbps": 65.384
-        },
-        {
-          "id": "fec61d5109e1322c1e6de320fb839c4b14351ca59267775a7b761522a4001116",
-          "ok": true,
-          "latency_ms": 640.28,
-          "speed_mbps": 6.312
-        },
-        {
-          "id": "1bf040905b1c6f7e2fa93d5a615f2dd75b9abde01346c59276992e1f1ba1c5cf",
-          "ok": true,
-          "latency_ms": 50.58,
-          "speed_mbps": 72.289
-        },
-        {
-          "id": "8a483389fdd5a75e5a0d3c3d39df8919a7e003210d960943d15236ac1efe3b4e",
-          "ok": true,
-          "latency_ms": 722.36,
-          "speed_mbps": 4.802
-        },
-        {
-          "id": "453c16118a4c462f504fd44f0cd11d56d0db5a43a93f9ef3552931f15cf5819b",
-          "ok": true,
-          "latency_ms": 710.54,
-          "speed_mbps": 4.778
-        },
-        {
-          "id": "32f9365b3bb5be4374b6891ba1600f4e89ae6a18ea119b70588547c8470125bd",
-          "ok": true,
-          "latency_ms": 56.95,
-          "speed_mbps": 60.111
-        },
-        {
-          "id": "5a37fdf297f68422ce8348fa4b3ed2dbeb79aada939b5f332471d5433afeb154",
-          "ok": true,
-          "latency_ms": 112.29,
-          "speed_mbps": 35.028
-        },
-        {
-          "id": "e7df2a51f01199603e0174271ec6a1e4584714b1814592e8767738c9ec0e55b9",
-          "ok": true,
-          "latency_ms": 56.4,
-          "speed_mbps": 56.056
-        },
-        {
-          "id": "75475f0bdef0ecd7573af8098e1ef8246eb805f69c393d5b18589053455e3c18",
-          "ok": true,
-          "latency_ms": 736.15,
-          "speed_mbps": 4.709
-        },
-        {
-          "id": "ecb43ae91c8f2792d701ef07daf9505bcd5e0578d4b32a7cc220ccfe7f0d12d6",
-          "ok": true,
-          "latency_ms": 51.78,
-          "speed_mbps": 45.471
-        },
-        {
-          "id": "78622ad14041c435003c2e2e1330f4d9052f10a285bcfb929cafe601337bc1a0",
-          "ok": true,
-          "latency_ms": 53.0,
-          "speed_mbps": 67.256
-        },
-        {
-          "id": "82f3417fa8decc86d0c2d693845afd35db6e735d822f4c13d7654d4f340732aa",
-          "ok": true,
-          "latency_ms": 59.43,
-          "speed_mbps": 62.738
-        },
-        {
-          "id": "f96935a27c13d2a66d4a8b03f8f9dd0c3bea5d3c3a4309d5a1da04da168ab592",
-          "ok": true,
-          "latency_ms": 60.33,
-          "speed_mbps": 24.393
-        },
-        {
-          "id": "1c65e4e42e0adf3c1d0af57bfeb052ac5e27fe3c0e34d7def841b3fed7127dab",
-          "ok": true,
-          "latency_ms": 57.36,
-          "speed_mbps": 58.917
-        },
-        {
-          "id": "b5a19aecdc6f0c2d374cd2407baef8494356a5142860b0ea1751bae36a2bb9cb",
-          "ok": true,
-          "latency_ms": 283.27,
-          "speed_mbps": 48.71
-        },
-        {
-          "id": "9740f070c408c4f11583619cc625dbbb67eebc4607e181291229fd4b9a6af604",
-          "ok": true,
-          "latency_ms": 52.82,
-          "speed_mbps": 69.098
-        },
-        {
-          "id": "3a0303e9d7d02b5ba2fb582771414f13279a6c0b653977b577ca063653ad7f5e",
-          "ok": true,
-          "latency_ms": 745.64,
-          "speed_mbps": 4.71
-        },
-        {
-          "id": "77daabff4c2e05a291aec546dde20bea3535f4135cc1dcee74c8f1f70994cce3",
-          "ok": true,
-          "latency_ms": 56.43,
-          "speed_mbps": 69.228
-        },
-        {
-          "id": "ba54a47fd0f135229666ba5358c0eb5e2864b23a2d9c1b237a92f1934da45bdb",
-          "ok": true,
-          "latency_ms": 61.5,
-          "speed_mbps": 57.613
-        },
-        {
-          "id": "4492e2dda7ec7db4d952977a810ffea707a84b8ed485eb5f1230736c9062de71",
-          "ok": true,
-          "latency_ms": 64.16,
-          "speed_mbps": 6.955
-        },
-        {
-          "id": "ab049696fa2b33b99fc8384d29151c843ce88b1ab2684145608f3edb549d6255",
-          "ok": true,
-          "latency_ms": 125.95,
-          "speed_mbps": 18.148
-        },
-        {
-          "id": "a9c87dfd53b1bccbf98dbad95f346065c42685c50e312bf26130779fd55abe93",
-          "ok": true,
-          "latency_ms": 186.51,
-          "speed_mbps": 34.422
-        },
-        {
-          "id": "2ef4f93a17d259217e9d9472107908fc8a709f46d4a650d665c02662f2158b93",
-          "ok": true,
-          "latency_ms": 52.07,
-          "speed_mbps": 64.906
-        },
-        {
-          "id": "7e43df8db683a6367831b38d2e6b05325ce2c8c6dc97eeceb6ecd19ba4ffb37f",
-          "ok": true,
-          "latency_ms": 720.88,
-          "speed_mbps": 4.801
-        },
-        {
-          "id": "aa33f03c0d997e6bd31c68681074c6c34515629311fc8565a0fa54325b11e1a3",
-          "ok": true,
-          "latency_ms": 52.23,
-          "speed_mbps": 71.17
-        },
-        {
-          "id": "4e2a74fb3866b2a03db064b98298bb0f78bb642e796ee9c4ede33ab96cbec177",
-          "ok": true,
-          "latency_ms": 737.75,
-          "speed_mbps": 4.594
-        },
-        {
-          "id": "77059be2e81d74d737074f961f3e0a88c1047396f6fc254b887ddecd96e295b8",
-          "ok": true,
-          "latency_ms": 730.25,
-          "speed_mbps": 4.65
-        },
-        {
-          "id": "c9739c9a4d80a6a2eedff9e13ed63c5023e828a23446ac4a002b846e0a0823dc",
-          "ok": true,
-          "latency_ms": 363.08,
-          "speed_mbps": 30.66
-        },
-        {
-          "id": "8e1439229395b59025a1b2d6fdc7c511036d2205805b34cb2808f58d9dd5114c",
-          "ok": true,
-          "latency_ms": 112.14,
-          "speed_mbps": 28.876
-        },
-        {
-          "id": "caf5a2d8408fd59e38cfce47508dc92b856d73dc94f94b3b3645dc496cbab4df",
-          "ok": true,
-          "latency_ms": 788.21,
-          "speed_mbps": 4.659
-        },
-        {
-          "id": "b230cd16eb7fda8846d4e31daac6752f946ea3652c3282f00d65d41e7f6c7da4",
-          "ok": true,
-          "latency_ms": 110.17,
-          "speed_mbps": 32.774
-        },
-        {
-          "id": "82e2d9bf67c32f6c5a922c0932599c8bf68797152e0bc830baee1c9ac9c57402",
-          "ok": true,
-          "latency_ms": 53.82,
-          "speed_mbps": 63.053
-        },
-        {
-          "id": "e7aa54b35f3d38aae89d817102f76f7169a10100f6f72b41aa23f5007e7d78d5",
-          "ok": true,
-          "latency_ms": 179.49,
-          "speed_mbps": 32.306
-        },
-        {
-          "id": "f6874c81e1c04ff164160239b88a453d05442a190f585d2979725845f5533c54",
-          "ok": true,
-          "latency_ms": 116.22,
-          "speed_mbps": 30.702
-        },
-        {
-          "id": "369f498d2cdaaff3a0538548c6b0e235258501559c8db0cb1806fb9380696d5b",
-          "ok": true,
-          "latency_ms": 111.87,
-          "speed_mbps": 35.328
-        },
-        {
-          "id": "c2df79f695fdfe707f13407333b0ac462ea32b2806b3c05231798ce38215534f",
-          "ok": true,
-          "latency_ms": 114.1,
-          "speed_mbps": 34.917
-        },
-        {
-          "id": "2de7361aa7f0968de25bacc0661b00aa0ac378c30b7832c91405ae41eac16b0e",
-          "ok": true,
-          "latency_ms": 122.16,
-          "speed_mbps": 32.703
-        },
-        {
-          "id": "74f4d394b8a5b36926ccc4925630247abf9035c5a3ff531bcc22c8b0cee9752a",
-          "ok": true,
-          "latency_ms": 736.8,
-          "speed_mbps": 4.657
-        },
-        {
-          "id": "6c8c2bcd60cc7e4d4b4bdc9c82a6d61363defe3682212e5d0a876150f90c0ac7",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "393ab786fa4f5cce21b71f67c4eb500e07cc7909fd3d201a2724235c1a65eed0",
-          "ok": true,
-          "latency_ms": 63.12,
-          "speed_mbps": 58.129
-        },
-        {
-          "id": "69a76c81ac8ab7e4a1af17348beb96cd2746defd24ff4e90b156e12ece2740b2",
-          "ok": true,
-          "latency_ms": 61.99,
-          "speed_mbps": 60.247
-        },
-        {
-          "id": "fa54c52aba717fae2f2c196c842a256ce134a2e50dd2c2f7d6ef5c266ed75622",
-          "ok": true,
-          "latency_ms": 57.94,
-          "speed_mbps": 68.19
-        },
-        {
-          "id": "086b1a0f1eb551035e40565763dad818523284d012fd62d96c00d2f51e5dd757",
-          "ok": true,
-          "latency_ms": 60.88,
-          "speed_mbps": 59.861
-        },
-        {
-          "id": "7def53e6fdcc2e06420ae68380abfb077e1d6cdc21cc0c20bb7817d1ccc9a141",
-          "ok": true,
-          "latency_ms": 56.56,
-          "speed_mbps": 29.046
-        },
-        {
-          "id": "7f53260cba44daf7294df44bf3f1e3d9b2caa869a5c70e220e3e1a21112d17bc",
-          "ok": true,
-          "latency_ms": 113.51,
-          "speed_mbps": 33.163
-        },
-        {
-          "id": "bf2c6c25224637b615f35fa6f6108323aba054249843ed10b3ba9d8416c5b709",
-          "ok": true,
-          "latency_ms": 477.7,
-          "speed_mbps": 7.072
-        },
-        {
-          "id": "d41595a549fedc6fbdaaf00b006974b9eb75db6a0cf3d5190ae4c26e93122fde",
-          "ok": true,
-          "latency_ms": 116.95,
-          "speed_mbps": 20.48
-        },
-        {
-          "id": "40096a53550e47245aec2143ed1cb2d65920e3fd9d4eb151a8e9090538b1e2cd",
-          "ok": true,
-          "latency_ms": 53.11,
-          "speed_mbps": 66.763
-        },
-        {
-          "id": "e25c6261399946359fc1ea68958a6d22ea30675b45ee45429effb10f983511d5",
-          "ok": true,
-          "latency_ms": 111.5,
-          "speed_mbps": 36.416
-        },
-        {
-          "id": "c4eacfd2f53b6381349f686d7cf78416cd3c6839b81774d796a12587e0d6e518",
-          "ok": true,
-          "latency_ms": 146.36,
-          "speed_mbps": 23.551
-        },
-        {
-          "id": "e2feba89d5494a7eadf21eb0fbfdc21c0773e4762ff7f5413b4a1a78f277f675",
-          "ok": true,
-          "latency_ms": 147.2,
-          "speed_mbps": 23.639
-        },
-        {
-          "id": "11bc2a0ff3edafa24af5e408912530085f31bad68a7b3f0d55551dc7001f098f",
-          "ok": true,
-          "latency_ms": 147.16,
-          "speed_mbps": 24.175
-        },
-        {
-          "id": "9c5c841a2a52d2a47be314c550352e19524b848a9bebdd01483b54e70d83e032",
-          "ok": true,
-          "latency_ms": 182.45,
-          "speed_mbps": 24.383
-        },
-        {
-          "id": "1d482d466310cc7298515c3356d16c2b2de6901ded5c85397f23f4c330e666d1",
-          "ok": true,
-          "latency_ms": 735.14,
-          "speed_mbps": 4.647
-        },
-        {
-          "id": "a430cacd022f63e02e216683e6509fa46ae417019149631f3066c25d5970d9bb",
-          "ok": true,
-          "latency_ms": 124.46,
-          "speed_mbps": 27.049
-        },
-        {
-          "id": "bd6eeaf9437a17bf392c04d62e7c586ef2da281790a357d2b1230cb97b5d0c0a",
-          "ok": true,
-          "latency_ms": 150.71,
-          "speed_mbps": 23.368
-        },
-        {
-          "id": "cf9b37501ff81e2e3e58954caa6464804c3abb329fa8ec120fe534fdab15a12c",
-          "ok": true,
-          "latency_ms": 176.3,
-          "speed_mbps": 20.419
-        },
-        {
-          "id": "5ff8aee963360831a7537320c848eed8b876ab750a9f75976297b1eefac85035",
-          "ok": true,
-          "latency_ms": 57.17,
-          "speed_mbps": 66.394
-        },
-        {
-          "id": "608bdee8bff5edb43b11344bf1cb765b784ed8c5bd9a44d1c6c512a44da9b194",
-          "ok": true,
-          "latency_ms": 114.86,
-          "speed_mbps": null
-        },
-        {
-          "id": "d64a971dc679417b677d3994d3f89e34eb3024d89fcb5fc3b20b5bf97c89a01e",
-          "ok": true,
-          "latency_ms": 770.82,
-          "speed_mbps": 4.664
-        },
-        {
-          "id": "d35bfac7bb3af38cc2c519fc156f0a2b717d7c9805581d0c80db0268cf0af95e",
-          "ok": true,
-          "latency_ms": 118.44,
-          "speed_mbps": 28.247
-        },
-        {
-          "id": "88651a4004acc66f68d44e704a3d91f1028c0f7831a5c23ec836fc36b7b5edcd",
-          "ok": true,
-          "latency_ms": 53.5,
-          "speed_mbps": 71.128
-        },
-        {
-          "id": "745f76436eb17c9df3824f87e5a96eeeaf0e7a7e49181c507854ecd2aa0866a0",
-          "ok": true,
-          "latency_ms": 54.18,
-          "speed_mbps": 56.838
-        },
-        {
-          "id": "d2df4c26c8a043fd900f08564087fa8d42ef9e77b1f2166b0ab8ee6ad087b609",
-          "ok": true,
-          "latency_ms": 94.42,
-          "speed_mbps": 58.042
-        },
-        {
-          "id": "e5fff486ec299d7a76a09be16ac79dd5d6721b787b94a34b2930f479def8e85e",
-          "ok": true,
-          "latency_ms": 740.8,
-          "speed_mbps": 4.61
-        },
-        {
-          "id": "b8eaa5279129fd07bdb474c539b67b5ff1da7776d7e21f8bce300d274eae9af4",
-          "ok": true,
-          "latency_ms": 91.21,
-          "speed_mbps": 64.619
-        },
-        {
-          "id": "cb138e0827ae5b075d1fc1e28ea7048f96479e23456996327ebcbcfc23e33fc6",
-          "ok": true,
-          "latency_ms": 115.67,
-          "speed_mbps": 33.291
-        },
-        {
-          "id": "1033fe36cab26788d43c300b03039a8b282fa3ba38b9b8337b47e485ea717b6d",
-          "ok": true,
-          "latency_ms": 644.88,
-          "speed_mbps": 6.347
-        },
-        {
-          "id": "68f0d81971a5731f2ad9576a1e77ab54a8c77bebd2ce0eba12198d8eca62673c",
-          "ok": true,
-          "latency_ms": 85.14,
-          "speed_mbps": 60.094
-        },
-        {
-          "id": "4c57df709cb70868c789363df9a7ecc09a0302406765add345e8698d02d43102",
-          "ok": true,
-          "latency_ms": 772.3,
-          "speed_mbps": 4.318
-        },
-        {
-          "id": "11fcde54fab8cdcae8066d4953e2bf87dd14c12dfec568eeed6011eab7a4386d",
-          "ok": true,
-          "latency_ms": 722.03,
-          "speed_mbps": 6.124
-        },
-        {
-          "id": "b6feee0be48aa04af4bd0c11989b4513f25a0fa6d03b5caffd8dd687e625c71c",
-          "ok": true,
-          "latency_ms": 121.27,
-          "speed_mbps": 28.483
-        },
-        {
-          "id": "45c0a97fae2abcc9e88289a887d571246e18c950b5ea1e09f8e88b79acec9e19",
-          "ok": true,
-          "latency_ms": 75.34,
-          "speed_mbps": 18.535
-        },
-        {
-          "id": "33d0cb889833c42790bec22021c735c8ca27cfaa6b17b9d6d1bc4fbd0f318c81",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "d2f9698abd24117ac227b565b5d362ce66c1a99a01ec346704fa7c73d762e11c",
-          "ok": true,
-          "latency_ms": 723.87,
-          "speed_mbps": 4.732
-        },
-        {
-          "id": "2396eedf979b23c224add08d440152a2438e19881dbf69cb5155f3903e7c6011",
-          "ok": true,
-          "latency_ms": 117.08,
-          "speed_mbps": 29.143
-        },
-        {
-          "id": "89efc276ffe551a0d15de443c2767fcabb1ffabf79d0fc7983e56055b44dc07b",
-          "ok": true,
-          "latency_ms": 76.01,
-          "speed_mbps": 60.963
-        },
-        {
-          "id": "f3ab5ed25c262dc960436c5ca269ff754d9f2438c44afc332cf31b72988ca9af",
-          "ok": true,
-          "latency_ms": 404.54,
-          "speed_mbps": 9.201
-        },
-        {
-          "id": "8c332d1ba4c21cfe3b5bfe50fea1fc3db9defc74ab5d476b72f81e07235f1381",
-          "ok": true,
-          "latency_ms": 151.16,
-          "speed_mbps": 24.522
-        },
-        {
-          "id": "52349010de896dc76e08a34864dd2bf37606c1fb9ee7e43b8309ff190ddd6f98",
-          "ok": true,
-          "latency_ms": 455.11,
-          "speed_mbps": 7.295
-        },
-        {
-          "id": "440cdbe5eb52f22f198432fff75646b9ad2417bba2b8d616d8b8baecb95918b1",
-          "ok": true,
-          "latency_ms": 166.02,
-          "speed_mbps": 13.021
-        },
-        {
-          "id": "4601bd8f5114f851a04b11ab58f63cdc0a0f8a48a3d797a88681a8b60f3b3f56",
-          "ok": true,
-          "latency_ms": 292.19,
-          "speed_mbps": 12.695
-        },
-        {
-          "id": "f7d0270ad9cf47f8d37a98604c5aa844cf63a70b420f4c76131402e2cf7c3b56",
-          "ok": true,
-          "latency_ms": 117.84,
-          "speed_mbps": 30.742
-        },
-        {
-          "id": "dc530da5b375d422b5349938e6824a9ac474ee5b389797f3d39082fb89a01270",
-          "ok": true,
-          "latency_ms": 725.15,
-          "speed_mbps": 2.408
-        },
-        {
-          "id": "a0901a3dd65aab164a4fe1504bb4f43955f4f1a1a86551165fc758e8993c5fbe",
-          "ok": true,
-          "latency_ms": 54.25,
-          "speed_mbps": 65.501
-        },
-        {
-          "id": "1f1aa5062e95450c9ebf46611dcf60720081837a751ce4c8e7050b7fbca1e2e1",
-          "ok": true,
-          "latency_ms": 245.58,
-          "speed_mbps": 28.714
-        },
-        {
-          "id": "78a4ed20247f0aac8a73c70aa6403f50f3adf753fc9db3a24f1778412a6b9cf7",
-          "ok": true,
-          "latency_ms": 116.56,
-          "speed_mbps": 32.188
-        },
-        {
-          "id": "712b8c1c9f4792a36dc095fff9b9c907ccda943a4e1f28e7ded44ba58f4688e6",
-          "ok": true,
-          "latency_ms": 53.16,
-          "speed_mbps": 62.295
-        },
-        {
-          "id": "57d7cca1f19952755b02c8fd9869ac3d25d2645bc83a5d33fb861bb6610cd94a",
-          "ok": true,
-          "latency_ms": 182.92,
-          "speed_mbps": 18.924
-        },
-        {
-          "id": "d4d7c467b062baae43a735a75dd636666b8429f81a1a824737fc31132b7717e8",
-          "ok": true,
-          "latency_ms": 126.35,
-          "speed_mbps": 29.058
-        },
-        {
-          "id": "31e75bb0067918655634dfeee9c4039feb56f553cb5775e589c13a481b58f01d",
-          "ok": true,
-          "latency_ms": 261.56,
-          "speed_mbps": 12.213
-        },
-        {
-          "id": "f421820e7a56d2f4c3c81107b746e79d845282b9826b3aa05546ee72ecaf246d",
-          "ok": true,
-          "latency_ms": 285.09,
-          "speed_mbps": 8.537
-        },
-        {
-          "id": "e81bcb7a21e71577376f08c784a6566569bbe556c913c5e7a9b769a617a364cb",
-          "ok": true,
-          "latency_ms": 248.7,
-          "speed_mbps": 21.503
-        },
-        {
-          "id": "426bfaf63d48bc89b9361c68b3a3983e80ff3650fd431fe0db1871a4dee7bccb",
-          "ok": true,
-          "latency_ms": 110.15,
-          "speed_mbps": 33.422
-        },
-        {
-          "id": "5699ea9d58e11de3ca1bc1437de52e042021b397bee00882a193b0a5976a300c",
-          "ok": true,
-          "latency_ms": 296.08,
-          "speed_mbps": 11.71
-        },
-        {
-          "id": "05cced738cdd8ddd8c3fae4618647b46da60fe55f64e550b9fbc904753e90b67",
-          "ok": true,
-          "latency_ms": 769.33,
-          "speed_mbps": 4.842
-        },
-        {
-          "id": "c586e26c1070b24221f9bfa98e9e58b4a76aac77ea3351626e0243da53e4d9bc",
-          "ok": true,
-          "latency_ms": 246.84,
-          "speed_mbps": 28.305
-        },
-        {
-          "id": "85ca3c8e72202552e7ea347f1fbfad1ba18ef1384d7c68deb623e946e4ce7c53",
-          "ok": true,
-          "latency_ms": 292.19,
-          "speed_mbps": 11.714
-        },
-        {
-          "id": "e4baec105dc61f05e78e7ba697268913ab1b13f1a11abf6466de00c0fde71977",
-          "ok": true,
-          "latency_ms": 399.25,
-          "speed_mbps": 10.278
-        },
-        {
-          "id": "4a11ecd428f5d098e9071badf1f4ff2a2598d05c857ccc768e4245c95802c77a",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "18f3729e92cd4090df6f548a8b65d730e8bd4369f83752fd541eae7311a1a1be",
-          "ok": true,
-          "latency_ms": 219.99,
-          "speed_mbps": 16.238
-        },
-        {
-          "id": "4ab542401217486a24af2f46e43b3c72c34ea1357e8dec1dd2485b7c232a4473",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "9b5b9c019039f30b7679705da2c1b1dceb9fb7e01e962ea7c174cea61901d234",
-          "ok": true,
-          "latency_ms": 303.44,
-          "speed_mbps": 13.027
-        },
-        {
-          "id": "74926a5f70f7895d13a46697518338ef7d3de8850d10a741e3ab5c22e9b2acd1",
-          "ok": true,
-          "latency_ms": 298.78,
-          "speed_mbps": 12.389
-        },
-        {
-          "id": "09d26cd6eadc90c4c99f3425630ebb2ee1a3ee762366f69947286b615bd68e5e",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "f6b66bd10576cd9320f3ccfac3a276a1ac52d4860adc38e2e86ecdbf67407596",
-          "ok": true,
-          "latency_ms": 761.38,
-          "speed_mbps": 4.5
-        },
-        {
-          "id": "b5dcef10afd2e27c746a868c0fab42fa867bb6bd3073d41824cf054bb6ce187a",
-          "ok": true,
-          "latency_ms": 437.3,
-          "speed_mbps": 11.865
-        },
-        {
-          "id": "7ca9aaaea046b153b7cda9e2ac59b18fdcb8298d9e936557cd8ba1290c2f7a40",
-          "ok": true,
-          "latency_ms": 462.51,
-          "speed_mbps": 7.694
-        },
-        {
-          "id": "2bd605be60c7fba5e0f5e180f2e896ef1c51f9925f9d12a21790ab5aa420b796",
-          "ok": true,
-          "latency_ms": 147.83,
-          "speed_mbps": 27.33
-        },
-        {
-          "id": "46f9917adf91bf20f54e84d6799595f164fa094fa13e994a150f1be23094cfde",
-          "ok": true,
-          "latency_ms": 463.12,
-          "speed_mbps": 7.733
-        },
-        {
-          "id": "d6b39327ffa361f3c0d4fbb33f9df2ed2558d4c48ec053a2d9bbf5c0b78e6b18",
-          "ok": true,
-          "latency_ms": 454.31,
-          "speed_mbps": 7.236
-        },
-        {
-          "id": "c0360a6e14b9974d2cc42fd605c4ff6470acc615aa82b410704a5699bfebc19e",
-          "ok": true,
-          "latency_ms": 125.31,
-          "speed_mbps": 22.906
-        },
-        {
-          "id": "a95b62cce56945ac8429cce74943f1a782f22cb8978aa6fc64a7a7196e0f2de1",
-          "ok": true,
-          "latency_ms": 456.54,
-          "speed_mbps": 7.695
-        },
-        {
-          "id": "fc4190f3c6593c2edaf6f11a83a72dcc6d6cb70abba2100660db48a869055e64",
-          "ok": true,
-          "latency_ms": 501.5,
-          "speed_mbps": 3.16
-        },
-        {
-          "id": "0ce738ca29e955cb763c61c4fd597fec52b2dc8bdf5d8a627d77f4b8b14cc92e",
-          "ok": true,
-          "latency_ms": 518.01,
-          "speed_mbps": 3.239
-        },
-        {
-          "id": "f51430cd666526c2b1ab0bfb9280c8b2dea175069352a78f0b254b786f328b85",
-          "ok": true,
-          "latency_ms": 736.39,
-          "speed_mbps": 4.521
-        },
-        {
-          "id": "57982fb3bb90cfd9eb17cce931ec2a04128dd7ac64a5714b9fe4ad5c2d5abd15",
-          "ok": true,
-          "latency_ms": 785.85,
-          "speed_mbps": 4.69
-        },
-        {
-          "id": "ea3712c6ad7c18444d5ee9005d4c9586e470deead95b28d9f247247aae04d224",
-          "ok": true,
-          "latency_ms": 60.15,
-          "speed_mbps": 43.259
-        },
-        {
-          "id": "ddd2dc15ec7c82592924f0b6cfd438658e6ea586494e93c82571890b1a598381",
-          "ok": true,
-          "latency_ms": 1020.19,
-          "speed_mbps": 4.11
-        },
-        {
-          "id": "264b451e43fd36dba8bcd4cf569760e9a49668e00085027ee94ec73ce2defc20",
-          "ok": true,
-          "latency_ms": 774.49,
-          "speed_mbps": 4.603
-        },
-        {
-          "id": "71965d27e00f3789155df7657417e85f430b63fe1f2735686709fb65ad787dc4",
-          "ok": true,
-          "latency_ms": 776.4,
-          "speed_mbps": 4.848
-        },
-        {
-          "id": "f2030c39d8f5f6a010ce58727b251e0d18ac55176ec9b6520a42fa0985ddc1ee",
-          "ok": true,
-          "latency_ms": 117.92,
-          "speed_mbps": 32.686
-        },
-        {
-          "id": "36f0e1576d2f8a1c768d58ca7072bb59f0bd8ae23ac110bce7471d7e71ccfd93",
-          "ok": true,
-          "latency_ms": 791.77,
-          "speed_mbps": 4.769
-        },
-        {
-          "id": "b5aea96f09bb3b7c5a45ac2f79380991cf58074cac96d1a1d4c84b9f4fd5b29d",
-          "ok": true,
-          "latency_ms": 112.37,
-          "speed_mbps": 34.188
-        },
-        {
-          "id": "97a476ba5f373e145ef4aae4cac7147121a32640cb81ac761e178232cf4c71df",
-          "ok": true,
-          "latency_ms": 57.41,
-          "speed_mbps": 58.784
-        },
-        {
-          "id": "f08af9c49e4c27c4b5e9afacff3d12d46d5a8efdaf97e6ccbbc7469fe06bc710",
-          "ok": true,
-          "latency_ms": 121.06,
-          "speed_mbps": 29.33
-        },
-        {
-          "id": "305948a4a8cb13544f3667b8aa2b074fda76e52be7ca8cbec4402c33ac02f238",
-          "ok": true,
-          "latency_ms": 60.61,
-          "speed_mbps": 56.395
-        },
-        {
-          "id": "47c56968c4bfb9ccd6d21c224867dba25d93b1d95d2f39541429047f32bbe383",
-          "ok": true,
-          "latency_ms": 54.77,
-          "speed_mbps": 70.513
-        },
-        {
-          "id": "b3d96ecfe5c7c120842107bfdaddcd34e4c558f4a71e9255764624b9de58326b",
-          "ok": true,
-          "latency_ms": 720.9,
-          "speed_mbps": 4.722
-        },
-        {
-          "id": "567bd5dcca8a1dc972fd582ec9b1a6c39e4e0003aa824f7200357246434ba786",
-          "ok": true,
-          "latency_ms": 122.44,
-          "speed_mbps": 32.061
-        },
-        {
-          "id": "af8717dffc6947690efe8f0ebed38902e9a8a75c673aeaedb62d5a3877ffce3f",
-          "ok": true,
-          "latency_ms": 111.89,
-          "speed_mbps": 31.621
-        },
-        {
-          "id": "64131cc537e2921a87be5a28cc9426134563a48abe54732ce715ab6a32bfc4e5",
-          "ok": true,
-          "latency_ms": 69.23,
-          "speed_mbps": 60.516
-        },
-        {
-          "id": "0ef1cddd50077fede07e9cdaffc0eb6fd03d4673afc61fb815ab10d7b242dabe",
-          "ok": true,
-          "latency_ms": 468.63,
-          "speed_mbps": 4.487
-        },
-        {
-          "id": "89e7046e0bb508a818aa9679dceaaa61d0201c370f8bcf443cddc3fdb674294c",
-          "ok": true,
-          "latency_ms": 52.74,
-          "speed_mbps": 57.923
-        },
-        {
-          "id": "a247c5245f9d17e90a081655c0fdd3c40e8da80ce398df845d05f0f6552496cb",
-          "ok": true,
-          "latency_ms": 54.44,
-          "speed_mbps": 72.354
-        },
-        {
-          "id": "202fc0706099df4c9dbac832485c6c67c62191c3e7cdf10231fb9c42cb3cc463",
-          "ok": true,
-          "latency_ms": 147.84,
-          "speed_mbps": 24.379
-        },
-        {
-          "id": "88ae53e124914858a21dc29893ba8190a3e536d719aacd54414e0da9c76f3a0e",
-          "ok": true,
-          "latency_ms": 208.54,
-          "speed_mbps": 21.092
-        },
-        {
-          "id": "62b85d2918e33bfcd79803930f55aa7f02478b203ee0972eeb84029c0ad4e408",
-          "ok": true,
-          "latency_ms": 447.5,
-          "speed_mbps": 7.229
-        },
-        {
-          "id": "638e9c36d94dc14609df93c000bd2d26e8e62dd08a9eba192a09aff13be33939",
-          "ok": true,
-          "latency_ms": 56.72,
-          "speed_mbps": 66.889
-        },
-        {
-          "id": "a73749b87ff5b3c9f0507dc93da3bd3e1a962f769f6dfeab26d160dc54128272",
-          "ok": true,
-          "latency_ms": 53.81,
-          "speed_mbps": 68.329
-        },
-        {
-          "id": "cdb95fa38698850cf6d07bcb63e002a91c0a98685482971179730b96b27a9d60",
-          "ok": true,
-          "latency_ms": 118.83,
-          "speed_mbps": null
-        },
-        {
-          "id": "8c6f34f263450c8c83cb7d7f24983582fa4110a87c78cecaf7cf0a7a999ee3ea",
-          "ok": true,
-          "latency_ms": 74.43,
-          "speed_mbps": 5.933
-        },
-        {
-          "id": "691368e768111ccda9ce9e321ae26c1c62ef0f1e763c728ed4f659865426e7f4",
-          "ok": true,
-          "latency_ms": 715.26,
-          "speed_mbps": 4.461
-        },
-        {
-          "id": "1ea648f258a818eb85cf7bbc928be742f430a8ea5c7283f1e52fbacbb144a92f",
-          "ok": true,
-          "latency_ms": 124.65,
-          "speed_mbps": 31.807
-        },
-        {
-          "id": "915bc6b6f0c69f842aa20cdd5084daeaa952d03c9ba2e9d9055bf9e0d2be7256",
-          "ok": true,
-          "latency_ms": 83.38,
-          "speed_mbps": 8.399
-        },
-        {
-          "id": "db35d729df596cf46f2fdc86f90e8a624e7617fad6c3cc4a066267292fd4355a",
-          "ok": true,
-          "latency_ms": 122.71,
-          "speed_mbps": 17.13
-        },
-        {
-          "id": "a5f28681a1af21c58eaecc0111624a71c96631e1ba990207b17ce8fa4626d666",
-          "ok": true,
-          "latency_ms": 236.5,
-          "speed_mbps": 21.485
-        },
-        {
-          "id": "a0ab7e7275bdefcee46f2e4f0e3115744198d25eb99119c8ac0d4220e0a11125",
-          "ok": true,
-          "latency_ms": 143.72,
-          "speed_mbps": 24.23
-        },
-        {
-          "id": "cc4a2b298a28484143b116abf89cae717cfe85155da57a103155d4b5c58e0305",
-          "ok": true,
-          "latency_ms": 245.11,
-          "speed_mbps": 19.678
-        },
-        {
-          "id": "52a46da41494f68d633cf00cafaf02945128cf56ab7a8447cb36b90ae226fd6c",
-          "ok": true,
-          "latency_ms": 738.3,
-          "speed_mbps": 5.148
-        },
-        {
-          "id": "9dcedd61a6658c0caeae4a4f83fca7f154ece581ac892e2baeb017043ad047f1",
-          "ok": true,
-          "latency_ms": 102.19,
-          "speed_mbps": 54.612
-        },
-        {
-          "id": "f1a4f94a67bedff987f51edc62c02fd9a91d96233c3d96bcc7310e3cbbf7d4cf",
-          "ok": true,
-          "latency_ms": 61.97,
-          "speed_mbps": 59.262
-        },
-        {
-          "id": "dedc4b8f13f11ad0f2fd53660a739fd7f554b4aaa0e502dba2afc69254b9269d",
-          "ok": true,
-          "latency_ms": 126.83,
-          "speed_mbps": 26.806
-        },
-        {
-          "id": "31fb1e3d8fe1b9c570037d9092ce0760c8fa34d9e87a39122383fba6bfb3ca1c",
-          "ok": true,
-          "latency_ms": 117.92,
-          "speed_mbps": 31.411
-        },
-        {
-          "id": "8f96bca7f4b27aaaaa00d3da27cbeb880a56156d71e003f4b79280aa84a15532",
-          "ok": true,
-          "latency_ms": 233.05,
-          "speed_mbps": 20.453
-        },
-        {
-          "id": "381e280bccf21c978b80b640823187d46a416951684f3e44251d49c0e6fa1433",
-          "ok": true,
-          "latency_ms": 293.82,
-          "speed_mbps": 12.538
-        },
-        {
-          "id": "df66e2386c4757c1c36e56049215b41971d1cea45094637ddef5335328daeda4",
-          "ok": true,
-          "latency_ms": 114.05,
-          "speed_mbps": 33.502
-        },
-        {
-          "id": "0f509dc901007ada60bb5c91ec598fd6caa7f42842c5b0f05f00dcac6131b6d4",
-          "ok": true,
-          "latency_ms": 455.2,
-          "speed_mbps": 12.281
-        },
-        {
-          "id": "65815ae89778ddeca354a3a3be4948b6af6a40d4499967c7f340ba9b6698341c",
-          "ok": true,
-          "latency_ms": 78.85,
-          "speed_mbps": 8.127
-        },
-        {
-          "id": "f9c10a2213ff010353a8afc545ebbd5efc58ba851124a1bc5a265cfb7337dcb5",
-          "ok": true,
-          "latency_ms": 235.44,
-          "speed_mbps": 18.712
-        },
-        {
-          "id": "a9862c915646c66f020c51a629cb59785db72341e6ebf6a10788c5ce79899560",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "2061f44351f9db55c2490f4a0d14e698b453aaa6c989943c14babef265ba2875",
-          "ok": true,
-          "latency_ms": 241.21,
-          "speed_mbps": 19.136
-        },
-        {
-          "id": "876c0d3a52ea4acca3dd98ccf6956f8c7d28f56c491bb77233b8ecb82ed29e1c",
-          "ok": true,
-          "latency_ms": 115.78,
-          "speed_mbps": 28.415
-        },
-        {
-          "id": "b2010cde1cd93a9e2cb4263dafcb0933dd90d59a9c35a6cb9087551eae612ca6",
-          "ok": true,
-          "latency_ms": 116.74,
-          "speed_mbps": 17.074
-        },
-        {
-          "id": "fafe69c1b627d090b0be490bccda374df3e214368136a4e7d029323efe2ce090",
-          "ok": true,
-          "latency_ms": 129.98,
-          "speed_mbps": 26.353
-        },
-        {
-          "id": "6e25f9b68b53a635a30d66706ae31d6209807baaf264db3289b172105c9ccd2a",
-          "ok": true,
-          "latency_ms": 118.83,
-          "speed_mbps": 21.508
-        },
-        {
-          "id": "99920cf4131379468e0e722799f6c7121eab1d83ea24995be913440c86dbfddc",
-          "ok": true,
-          "latency_ms": 127.34,
-          "speed_mbps": 28.646
-        },
-        {
-          "id": "9df0946eaf9d72d0b8cd90607e306b45d257a5c836a3692a30814355b5b803b0",
-          "ok": true,
-          "latency_ms": 286.86,
-          "speed_mbps": 13.419
-        },
-        {
-          "id": "2e3e341026a32db81828d2212f5c2f7604252885442b2e8d1a7c6f48dd15792b",
-          "ok": true,
-          "latency_ms": 74.25,
-          "speed_mbps": 48.073
-        },
-        {
-          "id": "22ec5069688157b2707016ddb333a3d3c503b63ae39c94625e5f107efac13cb2",
-          "ok": true,
-          "latency_ms": 233.51,
-          "speed_mbps": 20.29
-        },
-        {
-          "id": "36219efe5300102c3223ead1f99387c3b6b6934cc570d2b3416d8743c4df8fc0",
-          "ok": true,
-          "latency_ms": 75.27,
-          "speed_mbps": 64.073
-        },
-        {
-          "id": "c2fe85aed22440e0824e6f80c4811e6f3121682e86a647feba4674272f5d0a23",
-          "ok": true,
-          "latency_ms": 76.81,
-          "speed_mbps": 3.804
-        },
-        {
-          "id": "e34bc3dbb1d9751c2b40e7a4c2db4fefe94e5ca34e99ccc577dc16d99b02f9a7",
-          "ok": true,
-          "latency_ms": 119.46,
-          "speed_mbps": 29.826
-        },
-        {
-          "id": "1a4cba5839d26be194cc5cf201c35284df6a399c4574ff8d7e3a0372b94d4b3b",
-          "ok": true,
-          "latency_ms": 292.54,
-          "speed_mbps": 11.928
-        },
-        {
-          "id": "5f497d0c5979e282cc9808218e5ae8405878ea224ebf356c8ceff5415ae03627",
-          "ok": true,
-          "latency_ms": 285.04,
-          "speed_mbps": 13.378
-        },
-        {
-          "id": "a4cadf7f9c654e720d906155e50af75c02c0976d21d1bc445c566e0388d03ae5",
-          "ok": true,
-          "latency_ms": 126.57,
-          "speed_mbps": 10.757
-        },
-        {
-          "id": "118f1b46795fbdfb191f0bf23644ea1b45a58e6166968d62801912967a7950d6",
-          "ok": true,
-          "latency_ms": 127.38,
-          "speed_mbps": 27.214
-        },
-        {
-          "id": "5330d479ae0d35495482ecc871f33e54ffb8a0f9eea000d8758da8ffe1968b09",
-          "ok": true,
-          "latency_ms": 128.57,
-          "speed_mbps": 19.258
-        },
-        {
-          "id": "cc73521b9c60cc00b947b8584696963c25078c4a97ee4a8c1da427d46261d097",
-          "ok": true,
-          "latency_ms": 238.7,
-          "speed_mbps": 18.078
-        },
-        {
-          "id": "5280de0e1d6c2b3f79396f96f7af08aa393402fbf4bcd08847718bc2207b8c9a",
-          "ok": true,
-          "latency_ms": 127.97,
-          "speed_mbps": 28.488
-        },
-        {
-          "id": "6a700689a373e0f4642199dc8429e429ebab8a408b3076e0c3656fad1208d842",
-          "ok": true,
-          "latency_ms": 234.57,
-          "speed_mbps": 19.413
-        },
-        {
-          "id": "93d3b42b8ee7c2b3f05a145c17af54d655e4688df74c7f89d2ee34206586f985",
-          "ok": true,
-          "latency_ms": 240.95,
-          "speed_mbps": 19.175
-        },
-        {
-          "id": "2e2f1dd4ef14fe1ba6a241c6470e9c297fece97cc8cbced52787d99dd3255685",
-          "ok": true,
-          "latency_ms": 298.46,
-          "speed_mbps": 13.331
-        },
-        {
-          "id": "9d4fc4ce40917fa7b033bd6d0a9cd351be87dc792f17c944e3ce8b4487a24a16",
-          "ok": true,
-          "latency_ms": 130.11,
-          "speed_mbps": 28.237
-        },
-        {
-          "id": "9d1c6fcdc011aa3cc0b0ad026a6ad9ed9027fb974bc33e94b6cf24f05887826e",
-          "ok": true,
-          "latency_ms": 240.67,
-          "speed_mbps": 9.008
-        },
-        {
-          "id": "c164eb30fa519a891f9682321bba4cf7c1d22b5afdba1e4b29a68e68a4da474e",
-          "ok": true,
-          "latency_ms": 231.36,
-          "speed_mbps": 16.933
-        },
-        {
-          "id": "bbbf7cf06e6851bca87d61d584c604e2bfe15f07db740c9d12c86f939a88dddd",
-          "ok": true,
-          "latency_ms": 300.56,
-          "speed_mbps": 11.889
-        },
-        {
-          "id": "59fe86c815d4482d57ba1b4ac67b9e4494a05457a1313c999c912633896d0c6a",
-          "ok": true,
-          "latency_ms": 258.53,
-          "speed_mbps": 16.122
-        },
-        {
-          "id": "7c980d83b22115ce999ab6a4326b07afacfb4bc0f748f149c866c0b3844e4ce0",
-          "ok": true,
-          "latency_ms": 478.54,
-          "speed_mbps": 7.271
-        },
-        {
-          "id": "96e3bde341ddd2dae8d3e7166cf0c22a8657ee54feb2057805d17535b958f683",
-          "ok": true,
-          "latency_ms": 79.19,
-          "speed_mbps": 19.701
-        },
-        {
-          "id": "5314f210fb96d1f9de7df569bbf5ecfc1845bf043f33302297fb3ebb928b21b2",
-          "ok": true,
-          "latency_ms": 119.13,
-          "speed_mbps": 10.691
-        },
-        {
-          "id": "a235bb7dc0fa4c4ca50348c1a3e7726376090097b377ce89555d2c1b5dcc4b1a",
-          "ok": true,
-          "latency_ms": 177.44,
-          "speed_mbps": 23.338
-        },
-        {
-          "id": "216dca9204bfa0cf52f7b91789cb952f363f9588ce27b9b788f5b3e1a5f7c089",
-          "ok": true,
-          "latency_ms": 82.79,
-          "speed_mbps": 46.828
-        },
-        {
-          "id": "4a661cccf71c76aa8b4647abfb0a4e20c02764157974a80f0c08178adccc0e8c",
-          "ok": true,
-          "latency_ms": 123.45,
-          "speed_mbps": 30.823
-        },
-        {
-          "id": "dba0b3c5007d76460633c390bb9b4516223a37f84181c62869350bbb0b03cd61",
-          "ok": true,
-          "latency_ms": 310.28,
-          "speed_mbps": 13.465
-        },
-        {
-          "id": "071f45e5f262c0ab72e26af6b893f9a2bc74f3549d075a13b84f27907192911e",
-          "ok": true,
-          "latency_ms": 146.72,
-          "speed_mbps": 21.009
-        },
-        {
-          "id": "fd6c3dfda48212ccec771ceeee46481938e34d50139865fc8041a0942a07c97b",
-          "ok": true,
-          "latency_ms": 308.51,
-          "speed_mbps": 6.642
-        },
-        {
-          "id": "c810a6d1f62247029e0ad0a5c4a8e570b7b87140673ba81517cc6bbc0534fdb5",
-          "ok": true,
-          "latency_ms": 217.11,
-          "speed_mbps": 15.317
-        },
-        {
-          "id": "196dd78df1fd0d5dfe28eeb4bc16ca7421b742c505ce0ebf0959962d072127b6",
-          "ok": true,
-          "latency_ms": 131.58,
-          "speed_mbps": 26.47
-        },
-        {
-          "id": "6a09bd65a49146047f538b0c027d73072b6f4bb174a8978adf6edd464798fade",
-          "ok": true,
-          "latency_ms": 287.63,
-          "speed_mbps": 14.304
-        },
-        {
-          "id": "b62a4d77c24f9b13b38845ff5ef78dc33660bd85a8086b2ae50844d54362bc5d",
-          "ok": true,
-          "latency_ms": 95.77,
-          "speed_mbps": 13.575
-        },
-        {
-          "id": "0c361e3e550735d6abd0b02c2937f7a107d569e6d0a474664c6753e8309beb9e",
-          "ok": true,
-          "latency_ms": 117.72,
-          "speed_mbps": 26.72
-        },
-        {
-          "id": "f6c29716797588da0318be54848ed4292d5d06fccd886e3008dca268202f39de",
-          "ok": true,
-          "latency_ms": 233.36,
-          "speed_mbps": 12.851
-        },
-        {
-          "id": "8c5a794ae383b8d9c18e53ce6d05ab77a47409b9fd2fa216f204c4ca933dbbe2",
-          "ok": true,
-          "latency_ms": 131.39,
-          "speed_mbps": 26.921
-        },
-        {
-          "id": "823fc3b2278d8220673209bf3184f71aebdaf1cd3ac652f185898395b24538f0",
-          "ok": true,
-          "latency_ms": 282.4,
-          "speed_mbps": 67.239
-        },
-        {
-          "id": "be2dc3a33c6e05c946ba352380764e2f1319d82c208c863743d957ce89988254",
-          "ok": true,
-          "latency_ms": 216.87,
-          "speed_mbps": 15.72
-        },
-        {
-          "id": "b0b2aec3315898f7915ad7788d7760a5b7b3cd0307d3e5e79cdeb9db875c2bd7",
-          "ok": true,
-          "latency_ms": 128.35,
-          "speed_mbps": 28.535
-        },
-        {
-          "id": "713eca554baffac59cd1ffdc145071f7e5303437699eeed4d395d5d1cdf14c71",
-          "ok": true,
-          "latency_ms": 173.22,
-          "speed_mbps": 23.421
-        },
-        {
-          "id": "159ad2dd8ee45d2880d3a226471dbeb6811a4b031c0ef3e184da7ad02255f11c",
-          "ok": true,
-          "latency_ms": 134.59,
-          "speed_mbps": 27.18
-        },
-        {
-          "id": "2c261c94bcf660eadc29c67c18d0c38998fcfec95916e031825dcfc652a849ca",
-          "ok": true,
-          "latency_ms": 230.61,
-          "speed_mbps": 15.341
-        },
-        {
-          "id": "b1cc4f0129c840f3a66f060d311fdf6adc2f2044088b027fa8382abc1661616c",
-          "ok": true,
-          "latency_ms": 129.23,
-          "speed_mbps": 27.553
-        },
-        {
-          "id": "f8414072eeef3708a86f4c48fbc1e4207cbe8f9c38e03db78f0fdf0e758a3b77",
-          "ok": true,
-          "latency_ms": 52.69,
-          "speed_mbps": 63.742
-        },
-        {
-          "id": "80d7d716a363b50989cd460a67d6f46764892f6934954720088238e0db1e5130",
-          "ok": true,
-          "latency_ms": 220.62,
-          "speed_mbps": 16.388
-        },
-        {
-          "id": "4af1d4c004855b2f03b6f13b831e5d8a1dde023ab4463f2bfff3cd41c764ca8f",
-          "ok": true,
-          "latency_ms": 186.43,
-          "speed_mbps": 12.867
-        },
-        {
-          "id": "5529e8a9a74490a66aeac7f774b18cd7621813449774cb046374e7a7b36a7db8",
-          "ok": true,
-          "latency_ms": 176.68,
-          "speed_mbps": 26.328
-        },
-        {
-          "id": "e48dfe2cc6ee50e4a187ff69a7c2af457dbf308e15f5d2f2ca1648b11bd09b9e",
-          "ok": true,
-          "latency_ms": 246.36,
-          "speed_mbps": 19.272
-        },
-        {
-          "id": "d1ee1185c017ed853117c14d427e8b00b231ce2f21abc038c2685138571acb82",
-          "ok": true,
-          "latency_ms": 229.83,
-          "speed_mbps": 15.054
-        },
-        {
-          "id": "3be9486325485042383f3d1b0e143e15ed8e4fc27e9d2fd82b44e675267abf7d",
-          "ok": true,
-          "latency_ms": 236.44,
-          "speed_mbps": 14.029
-        },
-        {
-          "id": "7af4c59fb793c255ba013050e363891a8058b45f864d147e9d40aeeaded7143d",
-          "ok": true,
-          "latency_ms": 1120.13,
-          "speed_mbps": 4.456
-        },
-        {
-          "id": "643e276525d536f6bc04f5651007283a1106e1ec480e03b0e4e2bc33beb69809",
-          "ok": true,
-          "latency_ms": 297.55,
-          "speed_mbps": 14.15
-        },
-        {
-          "id": "43c91e2abf8b5b23c4d404a17dfa1c071ac765ef45480d61dfdc0d6a49ae55a2",
-          "ok": true,
-          "latency_ms": 169.32,
-          "speed_mbps": 23.338
-        },
-        {
-          "id": "b15c1e502d28f154e9798507b5da5c78f4a5d4835089406fd629771670f3f326",
-          "ok": true,
-          "latency_ms": 52.83,
-          "speed_mbps": 68.899
-        },
-        {
-          "id": "dd5eb7b00c5a8f836aa931923d999de230277c27e2328c70ebf08301416d74c3",
-          "ok": true,
-          "latency_ms": 161.11,
-          "speed_mbps": 25.904
-        },
-        {
-          "id": "890850f7e9b9c8fd8c0401b6e5283e2bc70d977554bd4bad74b796d093344a88",
-          "ok": true,
-          "latency_ms": 161.41,
-          "speed_mbps": 23.17
-        },
-        {
-          "id": "9f23b3e62ef69c28a2bebd9c208850408a01b765b23fbe4820edf7e384916100",
-          "ok": true,
-          "latency_ms": 221.26,
-          "speed_mbps": 15.48
-        },
-        {
-          "id": "861d9596f48e2785006f6400fbe698421fabc76e21c8040698d1068252491758",
-          "ok": true,
-          "latency_ms": 458.26,
-          "speed_mbps": 3.567
-        },
-        {
-          "id": "69302f147b771aa4474897ccb83d04b89997843abf9ebb353da7f73cdaf4c1be",
-          "ok": true,
-          "latency_ms": 325.14,
-          "speed_mbps": 10.826
-        },
-        {
-          "id": "7407141eb94b51dc701b1c5c48d029f6f4086085052957848891550b25c94ac2",
-          "ok": true,
-          "latency_ms": 291.62,
-          "speed_mbps": 12.563
-        },
-        {
-          "id": "79eee1283221584ddaf5b37e111270bcfdffda65f440bcf83a883c5035641c55",
-          "ok": true,
-          "latency_ms": 117.87,
-          "speed_mbps": 11.367
-        },
-        {
-          "id": "f517439ce32b7bf867b782073e36a7a363ea7708753ca65404b338ccdd5fe362",
-          "ok": true,
-          "latency_ms": 170.22,
-          "speed_mbps": 24.824
-        },
-        {
-          "id": "fef60820f1be60c1d2120bd4836718815456de52e4922839f28c03959e8944b3",
-          "ok": true,
-          "latency_ms": 298.03,
-          "speed_mbps": 12.025
-        },
-        {
-          "id": "895c288db4eac48865cf239d85a88f6e03acdd6af08f06a3e9f76bdbf28d7b44",
-          "ok": true,
-          "latency_ms": 235.4,
-          "speed_mbps": 16.561
-        },
-        {
-          "id": "ecb830537745da02afe988669e7e76c6431fcf52f3b57a87b02a9325b1d8083e",
-          "ok": true,
-          "latency_ms": 1089.05,
-          "speed_mbps": 3.911
-        },
-        {
-          "id": "dd46b6b8697c7f1902513728f019a626a3041934d57a582a1da78d231195001d",
-          "ok": true,
-          "latency_ms": 339.56,
-          "speed_mbps": 12.47
-        },
-        {
-          "id": "cbe5f85abf2d733ade7af4f76508de673250a7203ba3c97ef17e9aca1d81ce95",
-          "ok": true,
-          "latency_ms": 274.62,
-          "speed_mbps": 14.579
-        },
-        {
-          "id": "a59de97c1590e6ba0f8f593f3a85c6cc7cee6085faed9e5122da1d28c9eff828",
-          "ok": true,
-          "latency_ms": 296.52,
-          "speed_mbps": 11.383
-        },
-        {
-          "id": "86b3ab7338255321d24dbe912e079862158aba991a5d2f34680613a7ec039758",
-          "ok": true,
-          "latency_ms": 217.93,
-          "speed_mbps": 15.94
-        },
-        {
-          "id": "bed7430f445580f29351a7a51185d2df48bac1a2e8b73db3f6f15f3d53979ea6",
-          "ok": true,
-          "latency_ms": 220.28,
-          "speed_mbps": 15.383
-        },
-        {
-          "id": "64a417565f8536e795184dfa6e0772e7111f9ce3b9d02a59d9f96afe2ab7f6da",
-          "ok": true,
-          "latency_ms": 276.78,
-          "speed_mbps": 13.684
-        },
-        {
-          "id": "205a588c840e1d18bf44323452fc6c13177cdfbd9ad4b776820699e6c1d933a5",
-          "ok": true,
-          "latency_ms": 224.44,
-          "speed_mbps": 15.316
-        },
-        {
-          "id": "8a1755d81eb085cb9a367b269a4dad7031d9275977712853f9862e86f9b1329a",
-          "ok": true,
-          "latency_ms": 304.12,
-          "speed_mbps": 12.35
-        },
-        {
-          "id": "cd9fda6f0f9f278945af7b2f02c0b9c0bcb933a875ad8d345fdaee12cc375a8a",
-          "ok": true,
-          "latency_ms": 219.75,
-          "speed_mbps": 16.237
-        },
-        {
-          "id": "d1070d3c10af48cc8b32298cd3582fac893141ab54c4c29b1a5a297f427c54f5",
-          "ok": true,
-          "latency_ms": 53.06,
-          "speed_mbps": 68.31
-        },
-        {
-          "id": "e9730f41852197444523350278d048be53a6aed051b7582d0620a14fdd255a35",
-          "ok": true,
-          "latency_ms": 228.48,
-          "speed_mbps": 16.051
-        },
-        {
-          "id": "9d4e49659093f0c546bbe0a6563f15b54cbcd6456be7e5813edf3665e2cc2f60",
-          "ok": true,
-          "latency_ms": 299.84,
-          "speed_mbps": 11.423
-        },
-        {
-          "id": "023e486686f30835dd83c1d96fc15dca0308c445a78969d24c7a4a66e33eb5a0",
-          "ok": true,
-          "latency_ms": 226.51,
-          "speed_mbps": 15.86
-        },
-        {
-          "id": "58e3fbf99de56d1964d19b1703ced3e5107b86970ab235c40f2f92aab97f8994",
-          "ok": true,
-          "latency_ms": 228.0,
-          "speed_mbps": 15.566
-        },
-        {
-          "id": "4d99f72625adffb10161d35b13ab2aa8468377e97272c94bf7ada02135986191",
-          "ok": true,
-          "latency_ms": 148.69,
-          "speed_mbps": 24.394
-        },
-        {
-          "id": "fec0406e0baf96e9986ef24f24fa00604aaea9e64a62ec985308f047adbf35c3",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "8f1cba85037ebfe0114cf184430e8a58db3dee25cbbdda334c81df52de76bfe9",
-          "ok": true,
-          "latency_ms": 367.79,
-          "speed_mbps": 15.589
-        },
-        {
-          "id": "fece34678ef86725729723ffe2b2abc3c64d07169c89fbe59f341f496399849c",
-          "ok": true,
-          "latency_ms": 149.44,
-          "speed_mbps": 13.611
-        },
-        {
-          "id": "523c212fdf714f730b5f63a0c70cd238a748033c8c4c73d26d52a93f02835c59",
-          "ok": true,
-          "latency_ms": 449.3,
-          "speed_mbps": 7.396
-        },
-        {
-          "id": "831deae6f2848ee216973428934eb80ea05e459bea2cbbed19a272ddafd13bfa",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "ecc89c21fc031b90980cf955ef83a5207be0dd5cf2eee0f4c78d3b8337607d97",
-          "ok": true,
-          "latency_ms": 2495.61,
-          "speed_mbps": 2.547
-        },
-        {
-          "id": "ec3b5f6682d3985afaa4ec15585f2b8f7c10d610e2854c16af3906cf673e7a32",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "de3c941dbd28b83b6e8fecf94c1e9496ac9bd6d1ed2bc23b6d04616bef0b6f36",
-          "ok": true,
-          "latency_ms": 91.99,
-          "speed_mbps": 16.001
-        },
-        {
-          "id": "754bb65fc156b0d250098856e55cc2681a146dc670b26b574dcae663ab1f31c3",
-          "ok": true,
-          "latency_ms": 468.5,
-          "speed_mbps": 7.46
-        },
-        {
-          "id": "f0d428a57ddf58a9dd66b7af2b45db0c7301093fde6603da62d47a2841c541d2",
-          "ok": true,
-          "latency_ms": 123.31,
-          "speed_mbps": 51.527
-        },
-        {
-          "id": "d7b0a3abf9b6918d47b9b7bebe8317c9d98a5600c02bb72c080a7f79278a13eb",
-          "ok": true,
-          "latency_ms": 656.06,
-          "speed_mbps": 6.065
-        },
-        {
-          "id": "25e27bb40a61c3a2a44ababd18c17bfeb8201b323f14dc3993c6b00ac327c9ec",
-          "ok": true,
-          "latency_ms": 55.12,
-          "speed_mbps": 70.34
-        },
-        {
-          "id": "97b83021d761a2e0c0424e89ec5fa950fc261245f3788837bea04780c95ae7da",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "b11a4e04b3a1f719f3c77178d3aca1ef488900de2ee3bb40911aae7efe17d57b",
-          "ok": true,
-          "latency_ms": 393.23,
-          "speed_mbps": 33.7
-        },
-        {
-          "id": "d7acdc57105041753cce1da23cc5cf4f2c231f60f81206a3427af895b5175be5",
-          "ok": true,
-          "latency_ms": 125.33,
-          "speed_mbps": 34.386
-        },
-        {
-          "id": "eb33dfe07826dc410a89d5d1ab0bcd46e36893c337d74e690863b8b0476848b7",
-          "ok": true,
-          "latency_ms": 768.87,
-          "speed_mbps": 4.29
-        },
-        {
-          "id": "53eca4efccd11dc3f11b4a66e2cc00567aba174928c96daab325db6434ada3cf",
-          "ok": true,
-          "latency_ms": 736.54,
-          "speed_mbps": 4.837
-        },
-        {
-          "id": "9d572ca948efae6644e053a8bb19caf126592c31d98182afcd0e2c53170cb41a",
-          "ok": true,
-          "latency_ms": 789.56,
-          "speed_mbps": 4.327
-        },
-        {
-          "id": "f30108c3183d2100285d628982cac54534deb4cee019065def8ec280aa1ac391",
-          "ok": true,
-          "latency_ms": 52.1,
-          "speed_mbps": 65.684
-        },
-        {
-          "id": "f2065b103f6ac21d1070e0e9aa88909225b135e3ca2560650a72f43edefeeda1",
-          "ok": true,
-          "latency_ms": 151.12,
-          "speed_mbps": 43.379
-        },
-        {
-          "id": "e2918abffab76c652a8d7b2b89d3ab46c6a2102fe5eb301001c158056a27f320",
-          "ok": true,
-          "latency_ms": 794.21,
-          "speed_mbps": 4.608
-        },
-        {
-          "id": "090dc2739d8f8e80bae42a425c76cfe557d52134c38d8e378062137fe97e471c",
-          "ok": true,
-          "latency_ms": 234.83,
-          "speed_mbps": 0.857
-        },
-        {
-          "id": "4c38c82011591f79f500ed204b7dafd209ccfdb049f5911360147883aab9aff2",
-          "ok": true,
-          "latency_ms": 480.55,
-          "speed_mbps": 5.431
-        },
-        {
-          "id": "080e8237c1ffe865da46ddd4b5b8dccc07713958f4a7c1ac50bb92069b6fcbfe",
-          "ok": true,
-          "latency_ms": 218.6,
-          "speed_mbps": 0.59
-        },
-        {
-          "id": "db59636f6dd2f2711903e97ea2e5c5848369e325769c252de97a4887b05438bd",
-          "ok": true,
-          "latency_ms": 1128.26,
-          "speed_mbps": 1.868
-        },
-        {
-          "id": "06a14828127613db5152efc9e72984157a3a8b0c4febafa69ce611f42ab4b8fb",
-          "ok": true,
-          "latency_ms": 1352.47,
-          "speed_mbps": 2.363
-        },
-        {
-          "id": "e5b9f77b664d0b25da867e0a2d37b91ac99c7a565cf6b0d81a2de75a8a9f57ef",
-          "ok": true,
-          "latency_ms": 1738.32,
-          "speed_mbps": 6.612
-        },
-        {
-          "id": "2b9682932dd722ef0398892eb51351a8e4cbfd2558cc563b7c21201caff7b89b",
-          "ok": true,
-          "latency_ms": 1075.54,
-          "speed_mbps": null
-        },
-        {
-          "id": "aaa840e97cc27dab93e5e529b0644ceed9cf0342ff122b834380f26a89db1e7d",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "044ab5e383e10face473fb0923c0da4016149e5e1c525884a6945c52161eb4e5",
-          "ok": true,
-          "latency_ms": 1241.03,
-          "speed_mbps": 1.802
-        },
-        {
-          "id": "66f61ae2fc3e6f558857e5d7c28a6f72a41c44dc86fc04be6ee2c40e1c57b743",
-          "ok": true,
-          "latency_ms": 885.63,
-          "speed_mbps": 2.373
-        },
-        {
-          "id": "501aaf56cf518e57afe4c2e15746bce86d4c45fc8161970460022fb81ed79501",
-          "ok": true,
-          "latency_ms": 4241.95,
-          "speed_mbps": null
-        },
-        {
-          "id": "2b79dccf22da064d30a7781b6e830873055a0b1764b8811ef3a8d8294cfc9ac2",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "af03ea1ce3570bb24e6f278e4f925ade8c00bae2e79de361b64b27e87945fd11",
-          "ok": true,
-          "latency_ms": 1789.47,
-          "speed_mbps": 1.963
-        },
-        {
-          "id": "35650d073b71ce416bc54e79de88673947b40c2226c90547ba86511c2a86c22a",
-          "ok": true,
-          "latency_ms": 123.08,
-          "speed_mbps": 51.384
-        },
-        {
-          "id": "f7eb9207a702a16795d61ed91e88a1e3f1ac334b034a9c9ae9193583fca1cfad",
-          "ok": true,
-          "latency_ms": 150.18,
-          "speed_mbps": 45.734
-        },
-        {
-          "id": "cb6d40d2ca92c868636c9d35429fe57048797b71ed35013fa5b3319280d4c30c",
-          "ok": true,
-          "latency_ms": 1250.17,
-          "speed_mbps": 1.582
-        },
-        {
-          "id": "228b04f79f7c616b4211f168640af55c6db1c3944918dc95c41887c5021f6fba",
-          "ok": true,
-          "latency_ms": 253.09,
-          "speed_mbps": 49.569
-        },
-        {
-          "id": "34de1b66903475e80a26c8524e46c99f381dcaa37dd832b2ab316de74ea28d78",
-          "ok": true,
-          "latency_ms": 159.86,
-          "speed_mbps": 38.704
-        },
-        {
-          "id": "e8dab8e13ae81070bf32661ee4acac1448c73d0f71d6fb241df34884a2bccf0f",
-          "ok": true,
-          "latency_ms": 1153.91,
-          "speed_mbps": 1.323
-        },
-        {
-          "id": "7d0b3bf4337d8c253eef3f22f24bb6dbc766d1a3abe54bb383e07f6e3267c797",
-          "ok": true,
-          "latency_ms": 717.95,
-          "speed_mbps": 4.827
-        },
-        {
-          "id": "e9e3380f15267542173929ffed981d99f0e7838977d4e8b31afd3bae155a92fa",
-          "ok": true,
-          "latency_ms": 1256.85,
-          "speed_mbps": null
-        },
-        {
-          "id": "7482c99f278b67d2980aa47067969b4031051f4b5751384c026be522beb5d4bc",
-          "ok": true,
-          "latency_ms": 743.03,
-          "speed_mbps": 4.814
-        },
-        {
-          "id": "7728a79119692af5b607fdcafdce231758de545ba68f61ffbebcffadd8c568f2",
-          "ok": true,
-          "latency_ms": 732.33,
-          "speed_mbps": 4.771
-        },
-        {
-          "id": "fb3466d12cfe5960a1c6124104e681b8d627c1342ab6b3c6926d847f2af08a7c",
-          "ok": true,
-          "latency_ms": 121.85,
-          "speed_mbps": 38.234
-        },
-        {
-          "id": "cf9e4a339791134a611ff225b1232dff460b9079d8e3ac524cbffc606ee48264",
-          "ok": true,
-          "latency_ms": 134.9,
-          "speed_mbps": 45.553
-        },
-        {
-          "id": "c33fe75b77ac7666c6dcb394ea5a9ded4590a43d756ad8eebb77d7f2aa45d9b6",
-          "ok": true,
-          "latency_ms": 2336.7,
-          "speed_mbps": null
-        },
-        {
-          "id": "c9effc4adc931a770f896e16fa7c3cc5cbca71e59caf937cc54370e089e83ed2",
-          "ok": true,
-          "latency_ms": 142.48,
-          "speed_mbps": 41.539
-        },
-        {
-          "id": "0fa26b6309d9cc19cd772054059aec26f242778d8288c66f16e998f7994826ec",
-          "ok": true,
-          "latency_ms": 130.28,
-          "speed_mbps": 51.292
-        },
-        {
-          "id": "723ce44285f4dfda2532f65b31a88ed4687469f59f652a263bd50ff0472bda85",
-          "ok": true,
-          "latency_ms": 728.33,
-          "speed_mbps": 4.811
-        },
-        {
-          "id": "af0d453d74638a2e738f3f82ca19f32daed77abad7405b3a21d6c20301fcd3eb",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "8b38f5c3a09c367da217ecae20ee36fbc92ebc43c6fce3819514cba7cadfe9ee",
-          "ok": true,
-          "latency_ms": 3614.87,
-          "speed_mbps": null
-        },
-        {
-          "id": "fd2eaa398ebc1fdd82e6b4d751b21dace6e2d2c3c3b7e52ff3e8451bb237735e",
-          "ok": true,
-          "latency_ms": 657.5,
-          "speed_mbps": 4.714
-        },
-        {
-          "id": "25bb1c8820f2e572f8ae58dec1ca8380b2deab19441c23b4d8c2849ed5ecb0f6",
-          "ok": true,
-          "latency_ms": 735.62,
-          "speed_mbps": 4.674
-        },
-        {
-          "id": "4f0b4f7f36947fab338fdcbab9835b00bb02c16dc60949c3c7784ccb8fad4b6b",
-          "ok": true,
-          "latency_ms": 726.05,
-          "speed_mbps": 4.48
-        },
-        {
-          "id": "970b1c778cf6a6d2a8e6d4b7701584aff5c43db6e6c18572db18e3a564d2e3e7",
-          "ok": true,
-          "latency_ms": 1099.91,
-          "speed_mbps": 3.886
-        },
-        {
-          "id": "eeece359fd729395c952dac1830b8f6353834df3f35b991ced9d7d93fb9e300e",
-          "ok": true,
-          "latency_ms": 740.32,
-          "speed_mbps": 4.83
-        },
-        {
-          "id": "5e4e3cd6bfb245d30432a0943e0dc95a2f49b96f23e9e599e9a8fdff06a579ee",
-          "ok": true,
-          "latency_ms": 727.86,
-          "speed_mbps": 4.76
-        },
-        {
-          "id": "fa14ecd2aa015653ed70ab883f96ad296ba98acfd2e5bddea71d87e8731a23e4",
-          "ok": true,
-          "latency_ms": 1086.43,
-          "speed_mbps": 3.857
-        },
-        {
-          "id": "d1be42d0bffa86fb913c7027e69c477e8444c43dc586c81946c0fa0c5b3fa78e",
-          "ok": true,
-          "latency_ms": 721.58,
-          "speed_mbps": 4.653
-        },
-        {
-          "id": "b70160cad3e748f4f1c0179a5974891b9f1243d7890987e9275f329e212df80d",
-          "ok": true,
-          "latency_ms": 730.38,
-          "speed_mbps": 4.738
-        },
-        {
-          "id": "2661684d083e08771b35128c3d6fb6ff341b7308d7bf03976400645751b5458b",
-          "ok": true,
-          "latency_ms": 738.58,
-          "speed_mbps": 5.026
-        },
-        {
-          "id": "d605120d8f4b70c87cd34229d23ba950651818fd4865222c1d3901f2cf0a5ed4",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "e3d376ea3cd97a05b1566c61ac8fcd82234907cde1c37ab496ad5280f6fc8516",
-          "ok": true,
-          "latency_ms": 735.15,
-          "speed_mbps": 4.752
-        },
-        {
-          "id": "a77bf5388e15874377f47258aa9109387c091923c71bc171de0890714e161d05",
-          "ok": true,
-          "latency_ms": 2141.88,
-          "speed_mbps": 2.687
-        },
-        {
-          "id": "0f0148269f25004d4c7b71f640e3f3cf27dd610a8e8dd4a111e97ab4ad303212",
-          "ok": true,
-          "latency_ms": 733.64,
-          "speed_mbps": 4.613
-        },
-        {
-          "id": "627a7b8854bc84c26fa66410ea443847342259af50c2a0af193a799ac2894f56",
-          "ok": true,
-          "latency_ms": 734.72,
-          "speed_mbps": 4.986
-        },
-        {
-          "id": "f9912501e3f74a9612b341b7ced87ea9598f211b829186573a392009d9292c30",
-          "ok": true,
-          "latency_ms": 4422.88,
-          "speed_mbps": 1.238
-        },
-        {
-          "id": "bae88586f031b6a7be1ed53680d8515c41e3961d9b6ad5ef9e9ae887442bb3eb",
-          "ok": true,
-          "latency_ms": 714.86,
-          "speed_mbps": 4.814
-        },
-        {
-          "id": "d8c7d5473f63778c33fbf8aa0c86bd2da8581715aa44fefcfe3a56b91bc682ec",
-          "ok": true,
-          "latency_ms": 711.52,
-          "speed_mbps": 4.02
-        },
-        {
-          "id": "42f94dcd10dda8bada4711e81e38c264bf6133ec1b6293be5589b7aca1840929",
-          "ok": true,
-          "latency_ms": 4087.01,
-          "speed_mbps": 0.884
-        },
-        {
-          "id": "d5f6731c6f0dffeae940dcbbce72b48b152340fa47c34681c488ff8a208b0401",
-          "ok": true,
-          "latency_ms": 738.91,
-          "speed_mbps": 4.809
-        },
-        {
-          "id": "89c019dc9ef3a088e5e41b9b86a43a8d43fbaf042bf75f2b8822319dc0d42d74",
-          "ok": true,
-          "latency_ms": 709.49,
-          "speed_mbps": 4.837
-        },
-        {
-          "id": "395891ab7c391f76e5290f416b0c98633284881dae0a3a46478a25c9ffe1568e",
-          "ok": true,
-          "latency_ms": 765.77,
-          "speed_mbps": 4.678
-        },
-        {
-          "id": "49861715e13d96a465b8e5cf21e43079b4fae7f86d919d208f2b2e421dba098b",
-          "ok": true,
-          "latency_ms": 363.16,
-          "speed_mbps": 18.955
-        },
-        {
-          "id": "bccd5361bfc22a9d87fe5d6b8032888601175f5527b31cac024eaf3eac4e1e5e",
-          "ok": true,
-          "latency_ms": 764.92,
-          "speed_mbps": 4.32
-        },
-        {
-          "id": "3f91f3ed61cf8d657b32cdd216b5d55c5d7f22d58c3af9aa8c5b8f988b70dc4f",
-          "ok": true,
-          "latency_ms": 884.88,
-          "speed_mbps": 3.131
-        },
-        {
-          "id": "431f8678b9ecd8f163bdea5f292e1ebf6605a50b1a29b511b82b0fc9226b1b5e",
-          "ok": true,
-          "latency_ms": 132.95,
-          "speed_mbps": 36.606
-        },
-        {
-          "id": "58b8ec51f62c2aa4e58c7a78763f6b5f2bcac46bc0fb61557737b6c496d6ed29",
-          "ok": true,
-          "latency_ms": 179.32,
-          "speed_mbps": 28.016
-        },
-        {
-          "id": "e05d2e3c40e0152c6d4db4d1beea482f36b5ddb5e3f1cc3b1c6e55ccf800e7a5",
-          "ok": true,
-          "latency_ms": 1425.75,
-          "speed_mbps": null
-        },
-        {
-          "id": "6a876fedb291f70563b77735493a7ed40ebf78fb7347b51e58c2b8bdbf663cdb",
-          "ok": true,
-          "latency_ms": 136.62,
-          "speed_mbps": 36.742
-        },
-        {
-          "id": "39cde91082eeaa461e87671bb21dfb06f80bec21a1f8cbe76055c84c142e2b63",
-          "ok": true,
-          "latency_ms": 146.46,
-          "speed_mbps": 43.851
-        },
-        {
-          "id": "eb5f609f49b3c0fce44b8747916b2df8bc681777357b9e69745477c6e8351981",
-          "ok": true,
-          "latency_ms": 119.68,
-          "speed_mbps": 43.747
-        },
-        {
-          "id": "e246a73486b297bfbc31a848400af06139933f95902123cf4eab30a23cae42f8",
-          "ok": true,
-          "latency_ms": 125.57,
-          "speed_mbps": 45.485
-        },
-        {
-          "id": "4b769e6c364f9e9331115e994ebd8020c0735d2640775b314b57279d34f5fad3",
-          "ok": true,
-          "latency_ms": 2998.93,
-          "speed_mbps": 1.472
-        },
-        {
-          "id": "1681af87d04eefcbbeef6c12fbbffa116ba7b9684da913394cbdbf6642637eb8",
-          "ok": true,
-          "latency_ms": 3402.79,
-          "speed_mbps": 1.627
-        },
-        {
-          "id": "8788e90b97e1608aaff36051ab564702ea4fbd8f14bbc985ddf63beb80da6939",
-          "ok": true,
-          "latency_ms": 101.94,
-          "speed_mbps": null
-        },
-        {
-          "id": "d7e72721a7cc0201b7878c1bef589ad5b4c1361e147eefdc838a68cac6980897",
-          "ok": true,
-          "latency_ms": 555.67,
-          "speed_mbps": 6.06
-        },
-        {
-          "id": "a129755d96c3f5fdb32fe2cc55284cce7fe13bdcd54280db1384bddfe40a64e1",
-          "ok": true,
-          "latency_ms": 722.71,
-          "speed_mbps": 6.093
-        },
-        {
-          "id": "7b39897ab4ecd4a557feebe3b42dc6155a03694d7646d4a2e8dacad5cd9cf1c3",
-          "ok": true,
-          "latency_ms": 580.71,
-          "speed_mbps": 6.523
-        },
-        {
-          "id": "cf2eefdc34f0f272e3c748ac85252c4f2a080911c6adfde8429f2855be6eeace",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "5212658aed5ff7a44de5313cb93adbb64d48f02962737caf3ee873f9e5992d3c",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "4297a9a60ddd1df624c159a5e773ec81ebb78689175c99b81d0cf42040491e60",
-          "ok": true,
-          "latency_ms": 557.84,
-          "speed_mbps": 6.094
-        },
-        {
-          "id": "256aa9b2f33bd6a0737e5409a89723943b4460c08925ec67ccbd6e4153fb56b7",
-          "ok": true,
-          "latency_ms": 576.62,
-          "speed_mbps": 6.616
-        },
-        {
-          "id": "bfe5432120e02b457715bd4db94efa5b787f50c45ff694283737b0a2d229aa3e",
-          "ok": true,
-          "latency_ms": 560.91,
-          "speed_mbps": 6.076
-        },
-        {
-          "id": "a4fd96afbd86f4b29ec3e279a1215ae2832d5be345033b5b20afdcb80383550c",
-          "ok": true,
-          "latency_ms": 144.69,
-          "speed_mbps": 36.982
-        },
-        {
-          "id": "a6dd8ae3591f4d813854aa6083a1d04097c9487339712b599fcbb5c850ca1612",
-          "ok": true,
-          "latency_ms": 134.51,
-          "speed_mbps": 34.663
-        },
-        {
-          "id": "42179e1d2029001b4fce67972179bcab77eb7a2470a1dd8a6a28caba202183e0",
-          "ok": true,
-          "latency_ms": 564.9,
-          "speed_mbps": 6.098
-        },
-        {
-          "id": "8aede5008e21262622ab010bf25611ebe80178323a3c6b28d7c2ded57ccbc1e5",
-          "ok": true,
-          "latency_ms": 575.05,
-          "speed_mbps": 6.095
-        },
-        {
-          "id": "943bfca595c378f06e21a048a7a48fca1cb7f7f9ce671dde046b925766607c36",
-          "ok": true,
-          "latency_ms": 120.98,
-          "speed_mbps": 9.845
-        },
-        {
-          "id": "12124a84f8e6f96abb84004bbba750aaad23bebcaa9650d81999c4d53028450e",
-          "ok": true,
-          "latency_ms": 685.32,
-          "speed_mbps": 6.006
-        },
-        {
-          "id": "38c5feab4e90a55a4629c4013bf06c7babcd4061f7f2a6a3751fd2e93cc6ce71",
-          "ok": true,
-          "latency_ms": 1094.5,
-          "speed_mbps": null
-        },
-        {
-          "id": "415302b48760b81390a509cd6d4abeece4b55255f65bdbdc644fb252ea13f565",
-          "ok": true,
-          "latency_ms": 559.73,
-          "speed_mbps": 6.685
-        },
-        {
-          "id": "9d8d872313f9e1745311aa0078692cae0a08af41880a4f5dc100f3e14e80fdce",
-          "ok": true,
-          "latency_ms": 566.3,
-          "speed_mbps": 6.024
-        },
-        {
-          "id": "846864e3c32e46cfc2241a5f52ed7d315e12be5d4300ed49095b5302d9879f4e",
-          "ok": true,
-          "latency_ms": 558.22,
-          "speed_mbps": 6.724
-        },
-        {
-          "id": "da03a2bbbb5a191d1080233fc02f6efb49cfcf362054a2fd123ebe176bfb3407",
-          "ok": true,
-          "latency_ms": 552.78,
-          "speed_mbps": 6.253
-        },
-        {
-          "id": "35221fcff0fc83b23b018bb546e5d932e498a7e9b2f0b17a76bf05515ea8c72c",
-          "ok": true,
-          "latency_ms": 726.65,
-          "speed_mbps": 5.992
-        },
-        {
-          "id": "10c38bf356941ad2adf1d178320e53d43c94ad710bb8693c5230fbabb2b3f200",
-          "ok": true,
-          "latency_ms": 585.26,
-          "speed_mbps": 5.843
-        },
-        {
-          "id": "99a73170e6eb82d354a045bddaf10c3a902e2aa318463803cfed8ff350ceb398",
-          "ok": true,
-          "latency_ms": 553.84,
-          "speed_mbps": 6.263
-        },
-        {
-          "id": "68c9a5897679e20ecb704ac278fe7c59fa5b1f6b6585b63c3060b589d32c6f1a",
-          "ok": true,
-          "latency_ms": 612.96,
-          "speed_mbps": 5.78
-        },
-        {
-          "id": "82b5f563f7653a5fee0b72e6793f637251e1d5fde24a8a7877f93486a84258bd",
-          "ok": true,
-          "latency_ms": 1089.97,
-          "speed_mbps": null
-        },
-        {
-          "id": "ece8ec1e506a2246415df585c0c3cc8c86621a0ae9fa8b63bafa83abd03c3991",
-          "ok": true,
-          "latency_ms": 587.24,
-          "speed_mbps": 6.687
-        },
-        {
-          "id": "cc306710d3a5061cca433abf5fb9721bf96d75eca05ccecf88c590a1a0b1ac16",
-          "ok": true,
-          "latency_ms": 690.41,
-          "speed_mbps": 5.518
-        },
-        {
-          "id": "2ac79cdd2d2bc4036ed12ce4340d647c26e28c54b46475c627f73e1c4e801e3b",
-          "ok": true,
-          "latency_ms": 576.12,
-          "speed_mbps": 6.254
-        },
-        {
-          "id": "0e6bd0ca38f598a626a9b00207e0dab08bfd9b043426de6ac189a864539d7d36",
-          "ok": true,
-          "latency_ms": 583.49,
-          "speed_mbps": 6.296
-        },
-        {
-          "id": "37eda385c1e1440d30730ec0956dcf4360151579293915fab1df8c53ef7964d7",
-          "ok": true,
-          "latency_ms": 565.25,
-          "speed_mbps": 6.096
-        },
-        {
-          "id": "c9d70b90d7dfdb87e03e53c0a46d097f6f0680c30e0af05b849fa1cdd2d9e9a6",
-          "ok": true,
-          "latency_ms": 568.96,
-          "speed_mbps": 6.733
-        },
-        {
-          "id": "cbed3a5e7fc168043fe593dba6372a3d4c19aafd9801c309649a96ec80d79e36",
-          "ok": true,
-          "latency_ms": 571.85,
-          "speed_mbps": 6.134
-        },
-        {
-          "id": "bf90227bb94868eb961f6cfaa5bb4627887f451122dc886d08c15dd895f7b4a4",
-          "ok": true,
-          "latency_ms": 574.27,
-          "speed_mbps": 6.221
-        },
-        {
-          "id": "9ea1ff2cc28d033d1952258c43f586ea05c70f352048a1c4501f5ae5a15eab3a",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "7df896707ba918148e099be06c7f6e827d15943dfaaa4ab25a8b8ee86c3fbd59",
-          "ok": true,
-          "latency_ms": 555.03,
-          "speed_mbps": 6.195
-        },
-        {
-          "id": "bfeea1e00e7b4adff4c1e9244ada1b865fca4722f15599d227bee1d248604bdf",
-          "ok": true,
-          "latency_ms": 555.38,
-          "speed_mbps": 6.306
-        },
-        {
-          "id": "13427e5fd272a452345fa1659bef3b9d3f0a662711aa43db05d025aa3c23f895",
-          "ok": true,
-          "latency_ms": 556.77,
-          "speed_mbps": 6.261
-        },
-        {
-          "id": "b215ee95b24430ebb2ef73bbfed4370d6e471b612c77cf7f888b3100e358f03f",
-          "ok": true,
-          "latency_ms": 579.2,
-          "speed_mbps": 5.995
-        },
-        {
-          "id": "eba06493870c776c91130a11705a1bd4f80cdba518af56066e39674e4ef3c45a",
-          "ok": true,
-          "latency_ms": 690.88,
-          "speed_mbps": 5.511
-        },
-        {
-          "id": "9a3a59e90f6f8c0214d836e22ea8c8456c0998e154d7b06a6dba5204c70cb83e",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "245bc8f9b43d15f00ea13d8e8c1a618673d1a7816eea73dee7bb7d55caecc9bc",
-          "ok": true,
-          "latency_ms": 174.16,
-          "speed_mbps": 33.254
-        },
-        {
-          "id": "8ab6576f4c93efcc0d8e37a0647acf205ff60f7cc9f20c84421b5cd3f6e3cace",
-          "ok": true,
-          "latency_ms": 424.19,
-          "speed_mbps": 4.303
-        },
-        {
-          "id": "8eff6928680b29778c6bc5ef8fbee0b984bdcc872c2357b14536437c43afd9c2",
-          "ok": true,
-          "latency_ms": 135.74,
-          "speed_mbps": 47.342
-        },
-        {
-          "id": "f3b29ba2bc192e673d06884a96165e7a28fffe890fa83841b699e261b83b95af",
-          "ok": true,
-          "latency_ms": 121.81,
-          "speed_mbps": 46.029
-        },
-        {
-          "id": "5de4e8c52c32fcb973762f8b41b3b5d3088393e20ff5ec8bd078557b2b74ee8b",
-          "ok": true,
-          "latency_ms": 209.65,
-          "speed_mbps": 3.512
-        },
-        {
-          "id": "4e2c64553a478e45507f076ba5c571e6e41b1f0cbd06bbbbe1c662d4954600a3",
-          "ok": true,
-          "latency_ms": 137.16,
-          "speed_mbps": 38.194
-        },
-        {
-          "id": "d8a882747b8e228658341604efd944058dd7da98f637c8503660931dc4fd235e",
-          "ok": true,
-          "latency_ms": 221.62,
-          "speed_mbps": 46.158
-        },
-        {
-          "id": "d60e59fd0656f84db0d94bcd721074b775162bad5165f0148f3f953c2b2a0c6d",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "e3bc8cc8dad709deb78bbe0143d5b6ecb995e1c837a666e26a2ba31e2c60f96e",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "6d233d39aa583497106d8c5fe5051864ea5ab53f3e7226a596edbfdc69f0b713",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "f807ae56c588fab9d6202e4ea7a6fa0134e9f0f89a3ec60e89b1022303975271",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "f7c089c330950ae717c6ca4ca3e64a776ef3f8b6b2ddd6e3c3fec13ec14a74ec",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "9f650bd8b6dab36f46ca0545c04ca77ebd256321f2fcd141f870c69f18fb2bdd",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "050899850ef1bcee10e78cc5af3fc640ed09c518cc106d5d531bd730858b0451",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "5222fa8e8baf9f526915b60a39e8ae72cdf4775dccbae9bcf6b66e25c29a44bc",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "db02ca0c854f4ae2c987ba2728d01bd1a6ec2ab784187155e4fcf165a4a3b199",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "d59de46418bc4c578c2e9b19593ce95884b7a2f9fe8c86f0c9390cf0ae4790c5",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "bf4e0cc4d719b51f3f1e1613022575bb8ca4d3754822ccfd30815ce1cc26658f",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "8759ac9fe787932f8fa6c47d4ddb49efe13729b761bb645fedfa748d7ec018e0",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "55c4d0e4c27104c9ee79bdc8ef43529c9e5417a6b8d46d35c8826f8dc471c1da",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "2bf7ab2b37f175e4c68f433336d4ad0b73f96e28b300329f29aeeaae2eb77779",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "473b0a7a724a9a0f56c84eb4eee939453b169a3c59df13efb3492d629dcc2b1c",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "cdcef84862ff10aac426bf8ffc62f6c9dacf50bba18dc3ab60d6d5478d418c4c",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "0456c956c00a086e1e7f671c9c994962705482d1de5f38e42383057d1dfe747f",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "969f07ba8fccf869b067fc21c54295ca80b61beace1e3ba13789f6750366757d",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "69e1d140a7cd9069222c9eeb2c85ccf2ea3bc7e5e2bb42bfbc29d3a8197f9c5f",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "ad292ce5c10f2afcf7720d3817e97dbae0cf76ee8d1e21c6aeeb12fd16b44574",
-          "ok": true,
-          "latency_ms": 561.53,
-          "speed_mbps": 6.618
-        },
-        {
-          "id": "f3cf431ba7a4780d4b2a8bf2599bdf24123bb6da5ef086286a37d0ed5e32a8c0",
-          "ok": true,
-          "latency_ms": 562.49,
-          "speed_mbps": 6.737
-        },
-        {
-          "id": "ceb4d31f3e322472d2cc27876688beb0ceec7a75e524d03709b121a2d989a79d",
-          "ok": true,
-          "latency_ms": 560.98,
-          "speed_mbps": 6.607
-        },
-        {
-          "id": "9e36fb40b9d14f9ce7a79f46e1dbd2ef4be62db1c4911bf8bd40e5eb6219ca50",
-          "ok": true,
-          "latency_ms": 567.52,
-          "speed_mbps": 6.085
-        },
-        {
-          "id": "05513959a45729185ccde4e97116deebfd532e4f3892877c8a833b36498fb6b1",
-          "ok": true,
-          "latency_ms": 1110.31,
-          "speed_mbps": 0.704
-        },
-        {
-          "id": "57749a151d363dad2e03058bf6d03732379fe135db76e44a417d0595206b8528",
-          "ok": true,
-          "latency_ms": 572.48,
-          "speed_mbps": null
-        },
-        {
-          "id": "382806364e7131d58f0173c207f98a92a55dbfb6b7b4b0f192528e39fdc1c989",
-          "ok": true,
-          "latency_ms": 1011.0,
-          "speed_mbps": 0.71
-        },
-        {
-          "id": "f34f51420af76443dac235006441470eeb32aec95b3b2f54d320b557e5d79bd4",
-          "ok": true,
-          "latency_ms": 945.66,
-          "speed_mbps": 0.708
-        },
-        {
-          "id": "3f6a465534d1d2488b270055627a7dba5b67915ee18072595f908efbc748fee2",
-          "ok": true,
-          "latency_ms": 552.5,
-          "speed_mbps": 6.055
-        },
-        {
-          "id": "4bf1d0358a544aadab9d6fa8fec67e8affeef93ccf99c6c35a6f41fbc77a19c5",
-          "ok": true,
-          "latency_ms": 555.69,
-          "speed_mbps": 6.318
-        },
-        {
-          "id": "aa117af63cf58f8bb53aefd41930752c4e9f3715f0459e75c0450361974f9e66",
-          "ok": true,
-          "latency_ms": 604.2,
-          "speed_mbps": 6.385
-        },
-        {
-          "id": "435f0e3a808e5a5c7cca03ee12b68382a1db18920f20251646c8130921ddcb19",
-          "ok": true,
-          "latency_ms": 572.62,
-          "speed_mbps": 5.837
-        },
-        {
-          "id": "6b0e6bc1fd5e7f92690e07e309f9a982a0d52c5891435a7ff25dabc5e1b2abbd",
-          "ok": true,
-          "latency_ms": 553.75,
-          "speed_mbps": 6.279
-        },
-        {
-          "id": "e88fef2661c319633afcc792bad9a98e1cf0f72df1ee4cd9aa874feda8b4c725",
-          "ok": true,
-          "latency_ms": 564.38,
-          "speed_mbps": 6.285
-        },
-        {
-          "id": "120a62b1bc8ffa6a6a02df9993d29db90d5f62585e7ab0a0c19ca275e0f84641",
-          "ok": true,
-          "latency_ms": 611.43,
-          "speed_mbps": 6.316
-        },
-        {
-          "id": "8d0dd1f4143df3a8eccef61b3df1c3cede584f10152f3967970e94ab19d9a259",
-          "ok": true,
-          "latency_ms": 699.03,
-          "speed_mbps": 5.539
-        },
-        {
-          "id": "a67158719f75ae3127d5f3cc3f83d77fca368d997436c4aa40b37853f7c40ab5",
-          "ok": true,
-          "latency_ms": 689.53,
-          "speed_mbps": 5.496
-        },
-        {
-          "id": "dca47afa8556224f3fa54e32c99e8d6270fad44fc4ea77e59fc4e0df0bcc0b14",
-          "ok": true,
-          "latency_ms": 562.59,
-          "speed_mbps": 6.282
-        },
-        {
-          "id": "5cd8ae768f472150f92c5401d874a9123b22617648e3a0d251b9bd1ccef31e6a",
-          "ok": true,
-          "latency_ms": 1874.15,
-          "speed_mbps": null
-        },
-        {
-          "id": "a2b2de0546c6ae343c0d71960bb4f235ddcf1ac337ef67b9011b815e8d123a9a",
-          "ok": true,
-          "latency_ms": 600.51,
-          "speed_mbps": 6.394
-        },
-        {
-          "id": "aa69ccfac5fb81c41cb61daa1ba406d0fe72d987ef500b72c9021420cb7c77ba",
-          "ok": true,
-          "latency_ms": 557.75,
-          "speed_mbps": 6.716
-        },
-        {
-          "id": "7f658da5843c95584312e33b9db0721909a59aab16c38731c30c888abc856df2",
-          "ok": true,
-          "latency_ms": 564.26,
-          "speed_mbps": 6.263
-        },
-        {
-          "id": "ecf5690747963614aa51c05a1a183c794f84708f94ccb1f9543f1f17f20e3eeb",
-          "ok": true,
-          "latency_ms": 569.76,
-          "speed_mbps": 5.705
-        },
-        {
-          "id": "5dade8c193c5c69b4cca23225ea861a8cdad330a36183e27050c33a60819f993",
-          "ok": true,
-          "latency_ms": 606.77,
-          "speed_mbps": 5.832
-        },
-        {
-          "id": "2888c409feb2137a040e5a4f0b8ea0457ebeab5d8c3d320c664f0f0810c4f3f9",
-          "ok": true,
-          "latency_ms": 571.52,
-          "speed_mbps": 6.279
-        },
-        {
-          "id": "7f32990cfa4c50788d5e85ee5fc5efe56f0f1b7fdd2680a514914ed6993cd5b2",
-          "ok": true,
-          "latency_ms": 555.77,
-          "speed_mbps": 5.828
-        },
-        {
-          "id": "299db7d89f085adacd6cbbc036d71edb4579b7e5f6ec6f25b6c81ab86f15b537",
-          "ok": true,
-          "latency_ms": 571.19,
-          "speed_mbps": 6.251
-        },
-        {
-          "id": "fbf604283195f1c53171b4a7909e2b461487369cee436c40f4b8087f1e71bd6f",
-          "ok": true,
-          "latency_ms": 606.44,
-          "speed_mbps": 9.567
-        },
-        {
-          "id": "f65ea4d5194989f6919c48d757ac039e639e80429694e4370b38d19c717c9e31",
-          "ok": true,
-          "latency_ms": 575.19,
-          "speed_mbps": 6.131
-        },
-        {
-          "id": "8ae826fcc04b92c0d40fa2be40a04514d790018b360c244bbf24fc99d209c48c",
-          "ok": true,
-          "latency_ms": 374.91,
-          "speed_mbps": 5.699
-        },
-        {
-          "id": "8547ed5a5d194ea3b9e63562b2b2a7cf683042a613b5754546c4c5372da9a4a1",
-          "ok": true,
-          "latency_ms": 103.48,
-          "speed_mbps": null
-        },
-        {
-          "id": "ad8601032629b600d53d14cf24d918052079be495acd24f730bd6d3f0877b336",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "44d4db3ecfb7521d288f44b0d2edd28be535fa58bfa3bb0e8b1152a46c068cdc",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "3f1866c802b890116889ba23090afbe95a072cd9550944968064f50800c99d7d",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "6dd9c8580aecd9b02a3bca03e6fcdce41a69680f0d228b9dea3a2b4b9a688df3",
-          "ok": true,
-          "latency_ms": 127.7,
-          "speed_mbps": null
-        },
-        {
-          "id": "1fefaecb77301fa3850f190510751ce1faeb6bea3309fd298d2b6edca36252ce",
-          "ok": true,
-          "latency_ms": 713.49,
-          "speed_mbps": 4.74
-        },
-        {
-          "id": "298f80531e3f200d67b14bf66fe1288dd07b7931bdfe1cc046b7ef315a5877ca",
-          "ok": true,
-          "latency_ms": 724.49,
-          "speed_mbps": 4.803
-        },
-        {
-          "id": "fb3d9a6d1e077d4582d6cbf441230b87b8e0f0711ecc9864d1a6dd8ba63ac250",
-          "ok": true,
-          "latency_ms": 134.85,
-          "speed_mbps": 37.877
-        },
-        {
-          "id": "626e6835d87cef341b769cd7ed4f7464f9da7c0d421ac0128151ee13fbcfc54b",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "21545ac8d91dc94aed72e5eea67910065b184e16ed5f6e78e2ab315060dcba8c",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "830d563e9e9fa760ef9eed6da7e8fb32fbdc8d3e96b977112af90c3d81a02c5b",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "3e02e1e0cda91b443191ad9afb30b0fc99d83e0629b050d8c71f1ae4f51e00aa",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "be11f9126dbf3162e2fa965e469a98cdad2fcf0f31eb9db08dae769dcb16b357",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "bfe6dbc83dd2d82b49aac73c27c4d4fe123ea05ace041ffdbac7636aec7e1788",
-          "ok": true,
-          "latency_ms": 362.57,
-          "speed_mbps": 33.087
-        },
-        {
-          "id": "bb729dfecc9bb109dd38e4558e2c5482e5f6f27f5ef2f1f660b90c6ca6b34563",
-          "ok": true,
-          "latency_ms": 1053.03,
-          "speed_mbps": 0.719
-        },
-        {
-          "id": "8c0ecbe1eb5b9c53e7210df502c4594c33949ce78681ac3a8b6b7632a464c7e3",
-          "ok": true,
-          "latency_ms": 122.56,
-          "speed_mbps": 1.512
-        },
-        {
-          "id": "288b0cd3e05e66fc1d05045c9b119affca651eb70b3fe79b9f0e0a79a8f85c03",
-          "ok": true,
-          "latency_ms": 3350.07,
-          "speed_mbps": null
-        },
-        {
-          "id": "48b00c4fbc1fafd53efc1c80eedfab8ba28801491b9c2594d655b11d89cddd3f",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "df0eeec6b9c7913d4be05aa2e591bfff6a3a578afda92113c4f51bbe0805b48e",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "36f0c10ff3676eee844aedb7a52127a862a71eb192db24d8a401d523ca8aa96c",
-          "ok": false,
-          "latency_ms": null,
-          "speed_mbps": null
-        },
-        {
-          "id": "15149d446ca68c16c548bd73b0a7e5b19355e172eac70139588732d9a8720d9f",
-          "ok": true,
-          "latency_ms": 2129.41,
-          "speed_mbps": null
-        }
-      ]
-    },
-    {
       "generated_at_utc": "2026-12-25 23:03:30 UTC",
       "tested_count": 495,
       "validated_count": 355,
@@ -29503,6 +26508,2965 @@
           "id": "693bb6f1aba23c0ae0eff95dd4e63d478274b220341933610f12ca7c25bc4622",
           "ok": false,
           "latency_ms": null,
+          "speed_mbps": null
+        }
+      ]
+    },
+    {
+      "generated_at_utc": "2026-12-29 07:16:49 UTC",
+      "tested_count": 492,
+      "validated_count": 357,
+      "nodes": [
+        {
+          "id": "a2111858d1dabd5127c60ea49eec358b28cbb7ccc6c4ab6acc331483d38dc494",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "80ba227f21728bb162c61ea8df2290b0d96da565e9aae05cabadcfefe3a041cc",
+          "ok": true,
+          "latency_ms": 148.41,
+          "speed_mbps": 22.099
+        },
+        {
+          "id": "52bae90952e980f1273af870f4aa4f0abb40756488e8b8a44140e26938c8d7e2",
+          "ok": true,
+          "latency_ms": 262.56,
+          "speed_mbps": null
+        },
+        {
+          "id": "832ad05877d9f232b7514e2dcc4e8755f409bd28cde0d95ccf5f169cc0c1f999",
+          "ok": true,
+          "latency_ms": 158.13,
+          "speed_mbps": 20.385
+        },
+        {
+          "id": "d03f290732879ad3572241f5cf4bb6e89ea34ea0256b0f9f06c79054ce6a483a",
+          "ok": true,
+          "latency_ms": 252.55,
+          "speed_mbps": 15.389
+        },
+        {
+          "id": "788048d22b2aadcb39485a8b2d27c0cf4cac78db79b08c9c13b61b5335f274ed",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "7781d8c9670e7987a9db0a93c6f73df8ef51e37806b0320018dd9a4d2cde1d97",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "8fc7b27da2a3e99d1d01558c2be8672b9fd95cd57468b8b51f967dea266acfb8",
+          "ok": true,
+          "latency_ms": 550.79,
+          "speed_mbps": null
+        },
+        {
+          "id": "5629f0f53c48eceb2c127b6590265956003c38c7acd9f703bffc2a4d2019b76b",
+          "ok": true,
+          "latency_ms": 469.41,
+          "speed_mbps": 9.746
+        },
+        {
+          "id": "094e01e54231216a0f80b01b8c5299af7644c5f6228858448360945252735088",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "54c45815df289da59b43bc6b5d65e95802527200380995f0d2a78ecaebcd804f",
+          "ok": true,
+          "latency_ms": 338.97,
+          "speed_mbps": 14.999
+        },
+        {
+          "id": "be8d3dc81ce32ffd4d2eb49ff3e30dd6a3335da21c89db80f594587fc3fcb48e",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "bec08c4f90fa53d8c9fe08d2521b06a52db72f9a76e7ec6928c341dc41c33e77",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "54e094f2a3fee3afbd4679c3ea2bb60b20139389b17cda63f9f83f2d7904eddf",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "d0d7a31b1d068bcfeb3ec5b1f21c80054ec7bf481db7a7a0fd66b768e91f6c4a",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "9e6dfe288fa503b200bb64f9acbb06237694598d8458299035b1899920e2558c",
+          "ok": true,
+          "latency_ms": 656.42,
+          "speed_mbps": 5.622
+        },
+        {
+          "id": "254393ebbef638c4498e418ed1d3862a82b4a2eeb65cb9361c703c895eeb3a62",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "09c2d6376b81de58f8e581b196254964b65b6a01dd5f370e66a34e1260e37557",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "fa90bd7391cca4ba3f2cbdc6071fdd7036a1177ffd0f93695e7e876867fd5d39",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "6c8ab2a1b58f84f2dd367435e2794c3c99d573d8199562dc81277148070158ba",
+          "ok": true,
+          "latency_ms": 537.76,
+          "speed_mbps": 6.939
+        },
+        {
+          "id": "ab7dae954360d9c1b02555bc244d48182d730456b73fe47d09fee239b027fbb7",
+          "ok": true,
+          "latency_ms": 1494.39,
+          "speed_mbps": null
+        },
+        {
+          "id": "a08b0bf36c3634f58557d957fe97d622c6ba770e16e8f3083a3d384839a630a2",
+          "ok": true,
+          "latency_ms": 164.9,
+          "speed_mbps": 18.744
+        },
+        {
+          "id": "6df24d76118c99440e7397ed41aeba92f802ea5e6a763d3ff4b177fce0af321f",
+          "ok": true,
+          "latency_ms": 164.73,
+          "speed_mbps": null
+        },
+        {
+          "id": "661536d3dc428441380cbe3fc1c34429a62ef36c21a26b63e356dcf110652066",
+          "ok": true,
+          "latency_ms": 167.43,
+          "speed_mbps": null
+        },
+        {
+          "id": "baf99bc0449d400ebc62f91eed07b417ebb686e33f61aa332e2a0d3b06c24d84",
+          "ok": true,
+          "latency_ms": 167.14,
+          "speed_mbps": null
+        },
+        {
+          "id": "a26f69bdf0d2bcd3314d37252e81873d48cc262ab61f85285da5c77bfb8f29d2",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "17a658935c326c60f0a020f2eeef4634e8813fdacb8e66c965be44427e768c65",
+          "ok": true,
+          "latency_ms": 298.56,
+          "speed_mbps": null
+        },
+        {
+          "id": "cd91636bffbe976a1be7661670e5adff31e2002fc004ae8e97923684f7970b46",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "5ecf270fabe9d21c45326c0a241fcf53e54e287ce70b6f76cf7e0814ba09181a",
+          "ok": true,
+          "latency_ms": 167.22,
+          "speed_mbps": null
+        },
+        {
+          "id": "1db461c8d66957509330bf3343132e02ccad627c28896de12a28cca1e8ea645a",
+          "ok": true,
+          "latency_ms": 177.33,
+          "speed_mbps": null
+        },
+        {
+          "id": "72ff846aa827cf764673fed2196fd488d7558d6647da0b08cc70bd6ec150cf39",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "3bcf6d4c7dbd53ad5772425a4f37b9a42343a4f0c1d670103a7d8b99e25cb5ce",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "5285ad633535a88333d25d1584fbb574757057fe5b730bb6f2440c98416f1401",
+          "ok": true,
+          "latency_ms": 164.94,
+          "speed_mbps": 21.269
+        },
+        {
+          "id": "507953e55ab3742283f1584131d1008b988a7e778a651aabd8d545213b5ccca3",
+          "ok": true,
+          "latency_ms": 206.27,
+          "speed_mbps": null
+        },
+        {
+          "id": "c754516b05f08f4c11a95d30261325603a74f232b98a594ac105669dfabbc6aa",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "1baa2c98e7fbbbebe0c5642eccd385e06c9d9b231f7a9ff1abf76c0ea1be8ae9",
+          "ok": true,
+          "latency_ms": 174.05,
+          "speed_mbps": 14.59
+        },
+        {
+          "id": "bebcfb3115e4b729d8c8cf90b7b993aeb46274d7a822c7cc0db6d0bc2780d97a",
+          "ok": true,
+          "latency_ms": 216.18,
+          "speed_mbps": 12.852
+        },
+        {
+          "id": "9f7416e10c57e2c55a996546b7138bd5644cebde64cc89a1d14971868e87e913",
+          "ok": true,
+          "latency_ms": 239.58,
+          "speed_mbps": 14.975
+        },
+        {
+          "id": "965e34b513c9aafa2375293f9ec9ef6bcb983aafbe2b27b2fb872925a88bd665",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "3c5d0c00774901901c943dce360e9e2c406492cc18bd66b9605f20d8e6e862c2",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "1930b03a3ecb23424bd544484bae443a00f7e5e087bc37003c2923d315983ada",
+          "ok": true,
+          "latency_ms": 174.56,
+          "speed_mbps": 20.972
+        },
+        {
+          "id": "07c2c6734a85ea067eb818a80e00e6ce2bc78a4f503e00fb7414547fe69db8f2",
+          "ok": true,
+          "latency_ms": 226.53,
+          "speed_mbps": 10.752
+        },
+        {
+          "id": "9d17109b009c25ea80eb4923cdd0d53f52a1c15bbcf13c1f6481567d7e36e02d",
+          "ok": true,
+          "latency_ms": 217.35,
+          "speed_mbps": null
+        },
+        {
+          "id": "02d1fa24d82b4ca7afbc6ba73e49d00131e8c7f354800443cb22b7b2a021f3d7",
+          "ok": true,
+          "latency_ms": 165.95,
+          "speed_mbps": 21.712
+        },
+        {
+          "id": "96e454d0098580c56d17e2cd1f15930eb15a909ab5289fedc103e54f7567894c",
+          "ok": true,
+          "latency_ms": 217.32,
+          "speed_mbps": 15.722
+        },
+        {
+          "id": "3b8f400cd0639ab45c4c08ef593263b0a6eda6289e20bc04c9d7673c14770f5d",
+          "ok": true,
+          "latency_ms": 221.0,
+          "speed_mbps": 14.685
+        },
+        {
+          "id": "58bc78d77777eac94179dc4cea1f2668bd1efbad055ed99f33ae1c7567d509e1",
+          "ok": true,
+          "latency_ms": 231.16,
+          "speed_mbps": 15.462
+        },
+        {
+          "id": "4b30c83d5e42672c622f9b2db0cf21b5223450659e5f39aeaead477519e81b4f",
+          "ok": true,
+          "latency_ms": 235.27,
+          "speed_mbps": 16.056
+        },
+        {
+          "id": "f10281504b2e7da7708a29314a67ea2cd9deaf1fa04cc38b9ee541e8e963fb70",
+          "ok": true,
+          "latency_ms": 269.82,
+          "speed_mbps": 13.25
+        },
+        {
+          "id": "bebfb02cd9bb42a8ca7637e60c87780a275a5f8e4b833ea484e95f30641270e0",
+          "ok": true,
+          "latency_ms": 232.83,
+          "speed_mbps": 11.988
+        },
+        {
+          "id": "d08eb0858d48c3562fdab028b4b65ce50c48e90b2f89178871de6e177ba9baa3",
+          "ok": true,
+          "latency_ms": 162.89,
+          "speed_mbps": null
+        },
+        {
+          "id": "96c149e7083419b15e129e1f40ed242c35e5e12ec0ed06514b5124b649330294",
+          "ok": true,
+          "latency_ms": 164.94,
+          "speed_mbps": null
+        },
+        {
+          "id": "4a0bdf6e2859b8c933b04e5d757388c09ccf650f3c3b7f326c8a3bb97bb0e3bf",
+          "ok": true,
+          "latency_ms": 217.12,
+          "speed_mbps": 22.817
+        },
+        {
+          "id": "cc1a2427cd478c5269bfa4249f9970706e351884dc857974525d601f09ea3a50",
+          "ok": true,
+          "latency_ms": 125.82,
+          "speed_mbps": 29.027
+        },
+        {
+          "id": "fac3a6451193fa75fbe0294de5d6b940c1f3e6f7203b4ee05793269ba0bb4017",
+          "ok": true,
+          "latency_ms": 229.91,
+          "speed_mbps": 15.928
+        },
+        {
+          "id": "241c0d05429f027ca2aa851ae06113399f04c437f88920cc592a3347697f5d83",
+          "ok": true,
+          "latency_ms": 555.64,
+          "speed_mbps": 6.049
+        },
+        {
+          "id": "29663111f4c035677abd7aa499abb69e224b3b36669697729f80c7bdbd52d0d7",
+          "ok": true,
+          "latency_ms": 218.64,
+          "speed_mbps": 18.251
+        },
+        {
+          "id": "499e05253ba8e45c7d943a56b811a9b2bfb5a31f41e881ae8d03ce2e5b8c8999",
+          "ok": true,
+          "latency_ms": 177.51,
+          "speed_mbps": 23.925
+        },
+        {
+          "id": "9c70c3022e5a7bd8f4dfb9b63cfc5d8ee6e147855f5b4c558011e61d32ea2a64",
+          "ok": true,
+          "latency_ms": 171.9,
+          "speed_mbps": 22.475
+        },
+        {
+          "id": "33a76b773cdaa14c81cf13377c8e387ffb91f7881d18f9d0eed2f1d7de3b5e92",
+          "ok": true,
+          "latency_ms": 362.17,
+          "speed_mbps": 21.155
+        },
+        {
+          "id": "0e61e5e759e4dc36abaeea6c8bc90cd4642ee268cca1413302f0c55038dc70c4",
+          "ok": true,
+          "latency_ms": 134.6,
+          "speed_mbps": null
+        },
+        {
+          "id": "779cfc1576021c54a473858e38a7e17ded8334ab5d2398f050ec7adcebe65e7b",
+          "ok": true,
+          "latency_ms": 268.84,
+          "speed_mbps": 13.538
+        },
+        {
+          "id": "708f551fb270ae642b6c0ad32a75e85cfd10872bc2e48849469c684395d0ee01",
+          "ok": true,
+          "latency_ms": 122.41,
+          "speed_mbps": 28.158
+        },
+        {
+          "id": "0aeb37405b38e7264692b55906f6f89329eccfaad2b2ceb3f15ae0561359c071",
+          "ok": true,
+          "latency_ms": 72.6,
+          "speed_mbps": 51.593
+        },
+        {
+          "id": "6ca4257381080a784d3a249ee152fd63776b0179a8a40c38a7645a1db4aae0e9",
+          "ok": true,
+          "latency_ms": 178.37,
+          "speed_mbps": null
+        },
+        {
+          "id": "2c9a5f34f6c507764a48534958acfd51f3348666a2e550e0da25dfec6904e54c",
+          "ok": true,
+          "latency_ms": 300.9,
+          "speed_mbps": 12.269
+        },
+        {
+          "id": "05b677ec422bef7017887c9ac1e986be2d7146722e81db91e20abab15ddb7178",
+          "ok": true,
+          "latency_ms": 1181.57,
+          "speed_mbps": 9.214
+        },
+        {
+          "id": "32024b723615b9d7a444f499253905bf904e9ce73e5c2f4721ff753dcf8fa84e",
+          "ok": true,
+          "latency_ms": 110.78,
+          "speed_mbps": 43.683
+        },
+        {
+          "id": "3f21dc0778e92901fa97131091ae513ab7b24d88288ac5a0fff4f13ef09ad110",
+          "ok": true,
+          "latency_ms": 223.26,
+          "speed_mbps": null
+        },
+        {
+          "id": "161e4e74e0aa109454c215e969bac99a86f9275079bfc90709f97e3abd44d4da",
+          "ok": true,
+          "latency_ms": 73.11,
+          "speed_mbps": 20.178
+        },
+        {
+          "id": "5c09527cee62c5d00434a13ce79155e6833fd27e86b2b63b9c0c78c67dd2583f",
+          "ok": true,
+          "latency_ms": 225.16,
+          "speed_mbps": 17.984
+        },
+        {
+          "id": "b19a5cc905c227ce1f3075dd4f8a38fcfd8eb40183838027d2e3000b0aaf223b",
+          "ok": true,
+          "latency_ms": 161.9,
+          "speed_mbps": 20.938
+        },
+        {
+          "id": "511fb69961405788c7b8d3f6c21203d47d51ed33d7b13e1d3628bf3dc9f78830",
+          "ok": true,
+          "latency_ms": 173.81,
+          "speed_mbps": 23.132
+        },
+        {
+          "id": "96a39becf045f4d35e6873bcaa58859f666cb018d33a0d374a4b9b855860b6f0",
+          "ok": true,
+          "latency_ms": 223.57,
+          "speed_mbps": 15.811
+        },
+        {
+          "id": "640bf1e77bc07ff6d40d114a0c40d02a9779a4d27b4b27f8a5966225c783002a",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "5c29b4e55d19d790ffc85ea96a73faa30d077e927119c18822081c8c48319ac7",
+          "ok": true,
+          "latency_ms": 70.12,
+          "speed_mbps": 54.536
+        },
+        {
+          "id": "948abdb3935a52232b2be4accec69bd914e7b05a3a299d88ec5d317531b3e094",
+          "ok": true,
+          "latency_ms": 250.49,
+          "speed_mbps": 14.861
+        },
+        {
+          "id": "1383b32c72ec14972c8a02297b661115b17175c63e74e3651209ace89c924a84",
+          "ok": true,
+          "latency_ms": 307.7,
+          "speed_mbps": 5.939
+        },
+        {
+          "id": "27639a5721b2f4a85586f527703cdf1e30531ac19a325699bce0a6f3e48e8833",
+          "ok": true,
+          "latency_ms": 324.61,
+          "speed_mbps": 12.582
+        },
+        {
+          "id": "77b556898c97d2c030e620911b013e8b2313c268d5d59d4361a4a09744e71a2c",
+          "ok": true,
+          "latency_ms": 285.43,
+          "speed_mbps": 21.969
+        },
+        {
+          "id": "3a1b4bf32b54c867ad3d1e448cd7eb1dc108b3b1c833958cc646ec552f7bea7c",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "89a9e60b78a190f44ad3872294ba81b419a159d10f52d79e5735f675de8f02d1",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "0ac89a1f348899839a564d4808fb45d69c1b02ee866e1ee884ba92f72a73d03d",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "54a284756d7b28bba9acc8377b65f7cc9534a272205e0988dfb4598626282c2e",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "9032bc7f2ad3585ff09abc9b1c2486e438588966c7c10840b0e45557b1dbd1a6",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "e2db2d351223b9bb3481b192d729eff11d3a7087709cf53468838d48ace14efd",
+          "ok": true,
+          "latency_ms": 173.73,
+          "speed_mbps": 14.155
+        },
+        {
+          "id": "e13c4e8afc12e6dead1a37b6b66cf6b453577a4989c8714e44b508f837123f72",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "e47274d84405609d6e44b6fa80a3645b0006ca9218625bcca482027fe98b772d",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "0a9e9b55369bd223fdbb6ec0c2dba3b14a89efb34ee7c65d2bc52ce1339bad68",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "72a567e367d4cb4d2595299983e90bada9b03b625988f4b2416586765186fd13",
+          "ok": true,
+          "latency_ms": 162.33,
+          "speed_mbps": 17.588
+        },
+        {
+          "id": "a3ca3c78529a671d98140b80f93f70a5fac8cbbcc030815985b42b934c143ed1",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "cc2d5a5a2dcdf3a054452657e27d21640541da928c4c496ad04cf8f0679c88fe",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "b251f2bc4ae16e792a0733146caffcd291367861e03fa2be42932f46918300ed",
+          "ok": true,
+          "latency_ms": 1103.56,
+          "speed_mbps": 5.237
+        },
+        {
+          "id": "12f7c82ec4108b7d35dffa279b27fc7924913cc37e0808b8b136207275d7ca3f",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "e6835e869ba626b2649a0528160c349170c8ada86b2bba36dfdf46a5e1b132f7",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "6e25cd705a5219020dd927daea991eb93e1b2816092da65fff3e60ccfffbec4f",
+          "ok": true,
+          "latency_ms": 1671.77,
+          "speed_mbps": null
+        },
+        {
+          "id": "993c0cdd82269a321776d0e86337e089620d35cc914b71db8fd770e66217142a",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "399d209fdf330e1f9316c52cf6ac2637b286a677ae9c703a569daeb6cf908002",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "0b58347e559838611ab483f40d9b3e94c865762f8fef45d90ae25510dc8ee02a",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "c5628246c5d8778a9f1fd84db133136e43f773efdd7ddba5dec0550e79321ba1",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "d20bff1e37491fae2a2267f43ec5051fef10e9a1b56d2decd1ab9013e559e04d",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "58911d43986f34922cfe8309763e2f2fa84ad88c15d2e745664acf16e2ca6bbd",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "9cb8903839bce06a6a4cfcdf25c51942c654d0dbea1089a7320e5635728d5a7a",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "6e9b9797c09dad9ab67bb8dd170411f48c7e8bf1d93b4f0fa0ebc314cb26af26",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "90d443618f776f2e4ca4533171fb7cbcdbec00bf2e1a9cd31136217d78fb8b88",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "159682313782281bc00f16b4515e76efd7a0166155770d54358ee5f97bb9bb96",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "85e3d87ade867447350ac152ee2a6b73465c4d4a2350d5cafbad49b6a9cf14cd",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "db92e4b4512a8ac5410866075dbc394b7c7be713b3a80c62b7a4993788f3c908",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "ecf4b24fa920b57649a66e97e8d641e4fd475c16a0cef7de1dfecd3ad07e3a55",
+          "ok": true,
+          "latency_ms": 171.38,
+          "speed_mbps": null
+        },
+        {
+          "id": "57857095d08a0099f99f5ca41fdcfa6e249b692bbfb327f05e969d4fabb907a3",
+          "ok": true,
+          "latency_ms": 1745.03,
+          "speed_mbps": null
+        },
+        {
+          "id": "4b3e0f888b5661987706f79933f1bbdfa602741767686643e7f5e225e8f1034d",
+          "ok": true,
+          "latency_ms": 162.32,
+          "speed_mbps": null
+        },
+        {
+          "id": "521a19f77077325abdcc6d6808231846cff0f3d0c1a436d26f137752e6bc3c9e",
+          "ok": true,
+          "latency_ms": 406.82,
+          "speed_mbps": null
+        },
+        {
+          "id": "fa4ba36c04ddcf8cb0b15311a87255aa917f26695627b7292c9aee46ab1c5e92",
+          "ok": true,
+          "latency_ms": 171.8,
+          "speed_mbps": 13.216
+        },
+        {
+          "id": "1adc054b15aeb4c9bfe6ec80c6b0ffad44abcc8be4c0d96088605b78dff660df",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "b158fb82a4fee72b133ee1554c57a15de6e3b52a87cefacf74dd64651cd09c50",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "383f5ddd2ec5bde8d63cc65de27427ae9cd118691255c1d432966528116f1c45",
+          "ok": true,
+          "latency_ms": 224.34,
+          "speed_mbps": null
+        },
+        {
+          "id": "f57b11d2849058e15338d9a4553189785de31baefddfe512f48fd66b55c79bf8",
+          "ok": true,
+          "latency_ms": 236.15,
+          "speed_mbps": null
+        },
+        {
+          "id": "0580110d8148bbe8645728add7b603cb7ad522ecb6cfdb7884f62df7541420ac",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "b822a1b937967299e21d8446d11dbd66af81877b35b94aa188f3387802a99b72",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "401b05321b31f69d0655835d39ba6fe7e6d87f8c531a8b03e35e9def0446b4d9",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "b2975a90cfc36a924f4c8e514ebb9e9ba3051251a41035b7517ca9ba6c4b4a4f",
+          "ok": true,
+          "latency_ms": 535.76,
+          "speed_mbps": null
+        },
+        {
+          "id": "ee5a540c442a97f42c0a12da22f31b78475ee7d20db452431ef660534bd62df2",
+          "ok": true,
+          "latency_ms": 1263.09,
+          "speed_mbps": null
+        },
+        {
+          "id": "2e86ae775218c288c0953aa5eea7b90c5553ebb3f446df1bf9da0016be9ced19",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "992c2ea54f4e6da0bf5ae3f6e491d880667a2ea303235af801a9b3e6193114a9",
+          "ok": true,
+          "latency_ms": 850.79,
+          "speed_mbps": 4.774
+        },
+        {
+          "id": "0f0717bc3049993eb324cbc22914ff9ee240e82be412a8e3a4d93e36ed67ed03",
+          "ok": true,
+          "latency_ms": 725.43,
+          "speed_mbps": 5.613
+        },
+        {
+          "id": "fa988b4af8d47a3d94c86f6ccffea63ffda6e2441a4353813317dc5b20a4b9d5",
+          "ok": true,
+          "latency_ms": 803.73,
+          "speed_mbps": 4.293
+        },
+        {
+          "id": "bcee5160d70bd85c3998a0d7f9665e8321adf0646963e29e0f0cb08c70fa2c37",
+          "ok": true,
+          "latency_ms": 799.84,
+          "speed_mbps": 4.312
+        },
+        {
+          "id": "31fd6d269946d74001cb7874cbe8903267e036f30d9233030b83a6847efb1c04",
+          "ok": true,
+          "latency_ms": 793.12,
+          "speed_mbps": 4.39
+        },
+        {
+          "id": "23b508d9f3a731ca1cf849163a1be2cf3b74690cc6fc90aec1e5e5e6617bb83b",
+          "ok": true,
+          "latency_ms": 812.56,
+          "speed_mbps": 4.315
+        },
+        {
+          "id": "d2b80f407107ec6d0c693a093e3e0984b6690b7328e01f9a70072e65a7083089",
+          "ok": true,
+          "latency_ms": 3852.15,
+          "speed_mbps": 1.345
+        },
+        {
+          "id": "909dfcb7ff27d45ab5c9372809a954d62177d188b114eefca49c31f9ece33544",
+          "ok": true,
+          "latency_ms": 802.31,
+          "speed_mbps": 4.34
+        },
+        {
+          "id": "4d5a9db7cedc810dab5ea8444590622990eeca5b4c514bfb0fa78ac15556decf",
+          "ok": true,
+          "latency_ms": 803.0,
+          "speed_mbps": null
+        },
+        {
+          "id": "0ef1cddd50077fede07e9cdaffc0eb6fd03d4673afc61fb815ab10d7b242dabe",
+          "ok": true,
+          "latency_ms": 555.71,
+          "speed_mbps": null
+        },
+        {
+          "id": "37e9c3432486881d172817a9c57736a5730a05edff2568b13ece7bc1554cb964",
+          "ok": true,
+          "latency_ms": 808.98,
+          "speed_mbps": null
+        },
+        {
+          "id": "a73749b87ff5b3c9f0507dc93da3bd3e1a962f769f6dfeab26d160dc54128272",
+          "ok": true,
+          "latency_ms": 129.08,
+          "speed_mbps": 28.135
+        },
+        {
+          "id": "77daabff4c2e05a291aec546dde20bea3535f4135cc1dcee74c8f1f70994cce3",
+          "ok": true,
+          "latency_ms": 126.69,
+          "speed_mbps": null
+        },
+        {
+          "id": "a305637626e4302224855534249ecf0fd72d82f3bd4418e8a1d0753b2c0149e0",
+          "ok": true,
+          "latency_ms": 209.49,
+          "speed_mbps": 17.502
+        },
+        {
+          "id": "1135d26cbaa12e39c0441e509d8c64be544224c483456030261d3d5b820a0347",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "52a46da41494f68d633cf00cafaf02945128cf56ab7a8447cb36b90ae226fd6c",
+          "ok": true,
+          "latency_ms": 784.77,
+          "speed_mbps": 4.627
+        },
+        {
+          "id": "e5fff486ec299d7a76a09be16ac79dd5d6721b787b94a34b2930f479def8e85e",
+          "ok": true,
+          "latency_ms": 1008.45,
+          "speed_mbps": null
+        },
+        {
+          "id": "cbc6ebce40b0963afec283d972af1ff64d2fab327925ea85b1ae2aa81aa3dc50",
+          "ok": true,
+          "latency_ms": 215.03,
+          "speed_mbps": 17.917
+        },
+        {
+          "id": "6acb94fd753f6ed8d0a97bd4992a46db2c60c4a236deac78f00243d39c45752e",
+          "ok": true,
+          "latency_ms": 200.77,
+          "speed_mbps": 19.46
+        },
+        {
+          "id": "907cb75c69f7a5071dbf566b85d71d081ee55a3c21771ac2362bf4752c93b821",
+          "ok": true,
+          "latency_ms": 1003.62,
+          "speed_mbps": null
+        },
+        {
+          "id": "cd3bb6c5f93e5419314fc5537fc482a5a49b23e866b3f61b848362a53a86b801",
+          "ok": true,
+          "latency_ms": 817.71,
+          "speed_mbps": 4.324
+        },
+        {
+          "id": "a95b62cce56945ac8429cce74943f1a782f22cb8978aa6fc64a7a7196e0f2de1",
+          "ok": true,
+          "latency_ms": 535.25,
+          "speed_mbps": 6.616
+        },
+        {
+          "id": "069338bc669e3c83d88640afad26296343214a4bf61efab5afae39b200137bd9",
+          "ok": true,
+          "latency_ms": 233.33,
+          "speed_mbps": null
+        },
+        {
+          "id": "52038eb9a3b1d789ed501120b29bfea8d68f97a75fbf49a986706c63a20937d5",
+          "ok": true,
+          "latency_ms": 767.7,
+          "speed_mbps": null
+        },
+        {
+          "id": "4d6eac1d18edc8228bd0bb7ec1e33bd117fe871f8e3ea41e47df357d493a91ca",
+          "ok": true,
+          "latency_ms": 892.91,
+          "speed_mbps": null
+        },
+        {
+          "id": "7bd3807d74e3dd8a088b70a1dec2f20ecd72abed8f566d19e7a5db27dae19e6d",
+          "ok": true,
+          "latency_ms": 549.01,
+          "speed_mbps": null
+        },
+        {
+          "id": "34971112d24757f687a4bee9729987c24995f64f2c82924bde61b367ddc829d9",
+          "ok": true,
+          "latency_ms": 70.2,
+          "speed_mbps": 60.431
+        },
+        {
+          "id": "f8414072eeef3708a86f4c48fbc1e4207cbe8f9c38e03db78f0fdf0e758a3b77",
+          "ok": true,
+          "latency_ms": 160.61,
+          "speed_mbps": 21.731
+        },
+        {
+          "id": "69a76c81ac8ab7e4a1af17348beb96cd2746defd24ff4e90b156e12ece2740b2",
+          "ok": true,
+          "latency_ms": 154.34,
+          "speed_mbps": 19.093
+        },
+        {
+          "id": "5f2d682d524b3ea8b036d42cc296c516ab63375b9a3b801f82ff8190ce019d74",
+          "ok": true,
+          "latency_ms": 1028.84,
+          "speed_mbps": 2.564
+        },
+        {
+          "id": "754bb65fc156b0d250098856e55cc2681a146dc670b26b574dcae663ab1f31c3",
+          "ok": true,
+          "latency_ms": 561.03,
+          "speed_mbps": null
+        },
+        {
+          "id": "cf37b7c3abb868acad3a61a264c6a57a0a2804662d5cc821c18dca81f1488e3f",
+          "ok": true,
+          "latency_ms": 211.8,
+          "speed_mbps": null
+        },
+        {
+          "id": "4895de82092145fc4411259153b163e5063a942cc6b1f8c848fea3e2cc3c858e",
+          "ok": true,
+          "latency_ms": 124.44,
+          "speed_mbps": null
+        },
+        {
+          "id": "94fb3cb03e1680e50d6036431c59166aee2a4d0823772ed5b49ea8bcb822f2d1",
+          "ok": true,
+          "latency_ms": 809.03,
+          "speed_mbps": null
+        },
+        {
+          "id": "d4b59806eb988f42c775fb079e626177b0ff5978bff06b2a6de4d183c5525b51",
+          "ok": true,
+          "latency_ms": 538.39,
+          "speed_mbps": 6.739
+        },
+        {
+          "id": "1540a3eb06a49a121e8adbb14aa53be14b28e4590d3ff25d734b94cd606b4c40",
+          "ok": true,
+          "latency_ms": 200.8,
+          "speed_mbps": 18.789
+        },
+        {
+          "id": "f0b98889330e081d866236115de674730812204d66ef7a36a06bce88a5c7b89b",
+          "ok": true,
+          "latency_ms": 839.15,
+          "speed_mbps": 3.853
+        },
+        {
+          "id": "aa382301b89a32c88a61a6e871978465bdbb083f519639391f0f179152dfc930",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "09d26cd6eadc90c4c99f3425630ebb2ee1a3ee762366f69947286b615bd68e5e",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "05d642184081d551daab3c6635a97365d302dfc4833eb07a9116da8106a1ad26",
+          "ok": true,
+          "latency_ms": 262.76,
+          "speed_mbps": null
+        },
+        {
+          "id": "cd7811e05c563c0fb60c619a3dcbe6b3b123a0ba1047849d0ceb3d5be3228522",
+          "ok": true,
+          "latency_ms": 172.61,
+          "speed_mbps": null
+        },
+        {
+          "id": "4e2a74fb3866b2a03db064b98298bb0f78bb642e796ee9c4ede33ab96cbec177",
+          "ok": true,
+          "latency_ms": 799.46,
+          "speed_mbps": 4.412
+        },
+        {
+          "id": "2ef4f93a17d259217e9d9472107908fc8a709f46d4a650d665c02662f2158b93",
+          "ok": true,
+          "latency_ms": 128.95,
+          "speed_mbps": null
+        },
+        {
+          "id": "d1070d3c10af48cc8b32298cd3582fac893141ab54c4c29b1a5a297f427c54f5",
+          "ok": true,
+          "latency_ms": 162.34,
+          "speed_mbps": 22.268
+        },
+        {
+          "id": "be5b5d40587648eb57f9c28c1bd8b568caf5a37946aef5dc0545b45e7517fd10",
+          "ok": true,
+          "latency_ms": 225.4,
+          "speed_mbps": 16.055
+        },
+        {
+          "id": "5f4c6ca3a88ddbe4b933b15aab7d7f94680fdbc66c1242b53cc6b88aa9ae136c",
+          "ok": true,
+          "latency_ms": 127.36,
+          "speed_mbps": null
+        },
+        {
+          "id": "2db40fd408aec21a1b514654c1fe9408ad29e4d0c68abdfbb1c6bee203eef200",
+          "ok": true,
+          "latency_ms": 945.29,
+          "speed_mbps": 3.876
+        },
+        {
+          "id": "8fb795d6558a9c5ed8f912ca2cc725736a98b5f5e1dc649f4a84014139d5343a",
+          "ok": true,
+          "latency_ms": 833.14,
+          "speed_mbps": 4.561
+        },
+        {
+          "id": "099049b02341b8674935ad326263c6bd0f78e0c151eb184b07e2f6a44982af06",
+          "ok": true,
+          "latency_ms": 809.51,
+          "speed_mbps": 4.239
+        },
+        {
+          "id": "77ebf4faf1769a7cdb60c730a0fac34f3e42d70044f3d279496da56fbfa37990",
+          "ok": true,
+          "latency_ms": 199.86,
+          "speed_mbps": 17.061
+        },
+        {
+          "id": "a0520c78cc782caa5ff60d5715d3739c84e4a45dbf139da1755126b47ffde0d3",
+          "ok": true,
+          "latency_ms": 74.11,
+          "speed_mbps": 54.276
+        },
+        {
+          "id": "1a2d59f66a1a94c83f440c778b49f6a4448ad18e7dd1fdc1dcdd2d11861b0bf1",
+          "ok": true,
+          "latency_ms": 852.78,
+          "speed_mbps": null
+        },
+        {
+          "id": "c590786a3dafd52ee80d7c0cb4a7f0ec28a004b2bf698bd0c8905c9ec246458d",
+          "ok": true,
+          "latency_ms": 811.05,
+          "speed_mbps": 4.362
+        },
+        {
+          "id": "5a8c4c71a153cf1d26278d11661b862eb1d8922e8ba23c8ada1c40231a90483b",
+          "ok": true,
+          "latency_ms": 155.9,
+          "speed_mbps": 22.386
+        },
+        {
+          "id": "c4eacfd2f53b6381349f686d7cf78416cd3c6839b81774d796a12587e0d6e518",
+          "ok": true,
+          "latency_ms": 234.53,
+          "speed_mbps": null
+        },
+        {
+          "id": "9d572ca948efae6644e053a8bb19caf126592c31d98182afcd0e2c53170cb41a",
+          "ok": true,
+          "latency_ms": 4223.43,
+          "speed_mbps": null
+        },
+        {
+          "id": "072f2d2a874cbcde7aa0c6f33070e914d49cd9d907baddabb48588393c4e8b60",
+          "ok": true,
+          "latency_ms": 125.72,
+          "speed_mbps": null
+        },
+        {
+          "id": "3adbc485b80e1294e73e37edcbe8099f41ac4f9505d343cadea7b3a910112f57",
+          "ok": true,
+          "latency_ms": 235.53,
+          "speed_mbps": 10.58
+        },
+        {
+          "id": "f9c10a2213ff010353a8afc545ebbd5efc58ba851124a1bc5a265cfb7337dcb5",
+          "ok": true,
+          "latency_ms": 203.92,
+          "speed_mbps": null
+        },
+        {
+          "id": "8d46cd0c0d7c95cc8f26662f75fc97c8aad90e3e3905ebe8582332d12f1f284b",
+          "ok": true,
+          "latency_ms": 178.89,
+          "speed_mbps": 24.472
+        },
+        {
+          "id": "544eb30a667426bd02cafb1d76df938eccdb2372ebf93aae8e84f232aeb69780",
+          "ok": true,
+          "latency_ms": 74.62,
+          "speed_mbps": 51.289
+        },
+        {
+          "id": "cc73521b9c60cc00b947b8584696963c25078c4a97ee4a8c1da427d46261d097",
+          "ok": true,
+          "latency_ms": 211.68,
+          "speed_mbps": 20.674
+        },
+        {
+          "id": "1c543a9b3c3ebfec3303e908ad5088c2aa9fcd33fc5f60546ebbbfbe631c907e",
+          "ok": true,
+          "latency_ms": 66.96,
+          "speed_mbps": 9.458
+        },
+        {
+          "id": "da87117eac681eb73c0d387444e799c64027afbb58d93a05566cd75d39727841",
+          "ok": true,
+          "latency_ms": 126.53,
+          "speed_mbps": 27.927
+        },
+        {
+          "id": "e234361a8331debb3d6fb5622d19ff249a05f3c52a0ea044cb70957b53e56a21",
+          "ok": true,
+          "latency_ms": 176.98,
+          "speed_mbps": 24.383
+        },
+        {
+          "id": "b2c774e5ceab9900f508be7316f3ed2a2fcaa23569068ed1aa38ae6e9fbf6cf2",
+          "ok": true,
+          "latency_ms": 353.2,
+          "speed_mbps": 24.78
+        },
+        {
+          "id": "68b9d807c1f37a9633336bfe54e0a552ccf88b226f986e592fe1b00972f16f5b",
+          "ok": true,
+          "latency_ms": 73.61,
+          "speed_mbps": 47.39
+        },
+        {
+          "id": "41897fde4a4cbb7b30cd5f4388877e7b93d90d66221d8df38aaa5d8a4f4215ff",
+          "ok": true,
+          "latency_ms": 111.79,
+          "speed_mbps": 37.826
+        },
+        {
+          "id": "c40b6ebad0a66f0529b417cbd0d8da70571767c9d042f1ce1cfcbf05c87555fe",
+          "ok": true,
+          "latency_ms": 790.86,
+          "speed_mbps": null
+        },
+        {
+          "id": "86bb774149d8ca488e99779a7597391f7acf585262b63e98788410ac8c02380a",
+          "ok": true,
+          "latency_ms": 211.51,
+          "speed_mbps": 14.72
+        },
+        {
+          "id": "217a657f71f6d2cc2a25d75f941d287f5ae0377dc93e157b33e19f55f055a126",
+          "ok": true,
+          "latency_ms": 175.55,
+          "speed_mbps": 21.979
+        },
+        {
+          "id": "36f0e1576d2f8a1c768d58ca7072bb59f0bd8ae23ac110bce7471d7e71ccfd93",
+          "ok": true,
+          "latency_ms": 3744.75,
+          "speed_mbps": 1.381
+        },
+        {
+          "id": "506a307826f95cf2846b8fe23aa4ccd102254c34037e5ec8a7749fbf8daa9bd3",
+          "ok": true,
+          "latency_ms": 122.86,
+          "speed_mbps": null
+        },
+        {
+          "id": "a5f28681a1af21c58eaecc0111624a71c96631e1ba990207b17ce8fa4626d666",
+          "ok": true,
+          "latency_ms": 202.36,
+          "speed_mbps": 21.901
+        },
+        {
+          "id": "e0237f85812a0371fb61df7185281c3d3f0f5d0a9174b7ae7b89036cb4954636",
+          "ok": true,
+          "latency_ms": 70.97,
+          "speed_mbps": 48.87
+        },
+        {
+          "id": "3784e3b6834e8fc45ab98945941d35df3d5582ee17c7a55f10b1d344be557231",
+          "ok": true,
+          "latency_ms": 172.79,
+          "speed_mbps": 23.725
+        },
+        {
+          "id": "b72346ae8c5ff73e071e76e6013159a3198e3f108aaae71e68436c0228f17fe3",
+          "ok": true,
+          "latency_ms": 171.95,
+          "speed_mbps": null
+        },
+        {
+          "id": "05f110f55d7f7f73bb08debfd28f688c124e6636d1c582d85870fcf3cd66ee26",
+          "ok": true,
+          "latency_ms": 125.91,
+          "speed_mbps": null
+        },
+        {
+          "id": "93705dba95fab541a64321ae123bf076ac826ce677db5fd557781121c8745e76",
+          "ok": true,
+          "latency_ms": 77.69,
+          "speed_mbps": 56.373
+        },
+        {
+          "id": "c87a673192ed18ec63ebd910dca2d2739ee0e8ab18e7d90425cc6caec65d671d",
+          "ok": true,
+          "latency_ms": 172.52,
+          "speed_mbps": 21.992
+        },
+        {
+          "id": "debaf16c1968473e180b7c191f6a27c496c73942b5382e8cdeea6842375d9db6",
+          "ok": true,
+          "latency_ms": 1072.77,
+          "speed_mbps": null
+        },
+        {
+          "id": "dbe065321d142a693272348c9003e32b2733fa10c569337bcd73ee26feba1777",
+          "ok": true,
+          "latency_ms": 314.89,
+          "speed_mbps": 12.552
+        },
+        {
+          "id": "8f7a56076ac4e79636146e0048eb3ee2c3b3b52f8b2c0bbd6ece081d818b0c5e",
+          "ok": true,
+          "latency_ms": 177.61,
+          "speed_mbps": null
+        },
+        {
+          "id": "d28094b1f4e3c8cab0bf7ebe2b1716a0eb68e592a1bd831bb051df5279775666",
+          "ok": true,
+          "latency_ms": 71.48,
+          "speed_mbps": 54.122
+        },
+        {
+          "id": "1ecc7a800cead38528756c042e987a5f87287b803122de8de7dace794adeae50",
+          "ok": true,
+          "latency_ms": 165.35,
+          "speed_mbps": 21.31
+        },
+        {
+          "id": "78a4ed20247f0aac8a73c70aa6403f50f3adf753fc9db3a24f1778412a6b9cf7",
+          "ok": true,
+          "latency_ms": 215.16,
+          "speed_mbps": 16.889
+        },
+        {
+          "id": "685fdfd8e13a367c751612bc13d4ecd282b7709d1f0c8764ceafda4d8933234e",
+          "ok": true,
+          "latency_ms": 255.31,
+          "speed_mbps": 15.987
+        },
+        {
+          "id": "79c60bc644a781d211ee1eab3b851b8d7e7b12b37638f0968d9f3ee76206a758",
+          "ok": true,
+          "latency_ms": 180.88,
+          "speed_mbps": 22.047
+        },
+        {
+          "id": "8d8b4c50261b85b34ce9a7aa8bb13e4218689bf6e721617125079dea2165d83c",
+          "ok": true,
+          "latency_ms": 236.16,
+          "speed_mbps": 14.3
+        },
+        {
+          "id": "641f8e6448e860a68227d79c0b86051dff6be0e6a96430aed1dc89d607722be9",
+          "ok": true,
+          "latency_ms": 816.41,
+          "speed_mbps": 4.305
+        },
+        {
+          "id": "b833b04045aa0b3423c2dc9129eb6b386d40ede5aa3704070ad332413b765095",
+          "ok": true,
+          "latency_ms": 171.07,
+          "speed_mbps": null
+        },
+        {
+          "id": "d166743238cf64f1bf32521a7af59cd6c83081e34ebba6d9b1c35396660def9a",
+          "ok": true,
+          "latency_ms": 169.72,
+          "speed_mbps": 21.522
+        },
+        {
+          "id": "31e75bb0067918655634dfeee9c4039feb56f553cb5775e589c13a481b58f01d",
+          "ok": true,
+          "latency_ms": 294.36,
+          "speed_mbps": 2.725
+        },
+        {
+          "id": "b351f239207ee8c4e4d9ed9ba208c4834493d5cd1562c9ef183239ffa96757a6",
+          "ok": true,
+          "latency_ms": 164.82,
+          "speed_mbps": null
+        },
+        {
+          "id": "670d1fbe2492f4e30081bf48a5c5420eabf152efe0fea02710b91f951fb7a28b",
+          "ok": true,
+          "latency_ms": 266.29,
+          "speed_mbps": 11.073
+        },
+        {
+          "id": "5ed3f756121f2ceaaf1c0b4d1ad5e170964d57a5e58461d832cea8ef6d9f98ed",
+          "ok": true,
+          "latency_ms": 126.62,
+          "speed_mbps": null
+        },
+        {
+          "id": "2e00ea0d9c081dbb8407bc0e3538230211dd686de261ab6b62476399faf157bf",
+          "ok": true,
+          "latency_ms": 296.57,
+          "speed_mbps": 13.613
+        },
+        {
+          "id": "631725ee95982c9d1f2b506d6495a6af36488ab48c295a22c09d17864842d8b4",
+          "ok": true,
+          "latency_ms": 218.23,
+          "speed_mbps": 23.365
+        },
+        {
+          "id": "6cb1fec492ac0edec101ba65a307bbb2a57a2fddcca8bc28e3c3794c36cc39db",
+          "ok": true,
+          "latency_ms": 803.5,
+          "speed_mbps": 4.272
+        },
+        {
+          "id": "2b7bfdf4aaf3586a8056ed45855a4fb0704160cc11299edac0edc8f3c318effd",
+          "ok": true,
+          "latency_ms": 213.03,
+          "speed_mbps": 18.565
+        },
+        {
+          "id": "e294372b9a1ed35f2fcb86d0fb05549c4a274481fd9e11e8302a1ab7d46820b6",
+          "ok": true,
+          "latency_ms": 287.64,
+          "speed_mbps": null
+        },
+        {
+          "id": "3f158d833053ce1bfbbfb3700a47fe88f5f819fae92f81dacc3e640fe6b6021f",
+          "ok": true,
+          "latency_ms": 214.25,
+          "speed_mbps": 17.376
+        },
+        {
+          "id": "b52f6369edebe6cd5291fd41d84f803ea6b5f8a5644768316a7bcf85b4b9d8bf",
+          "ok": true,
+          "latency_ms": 175.38,
+          "speed_mbps": 53.659
+        },
+        {
+          "id": "443aa64e7fc1018b7a64129bbe25038e95fcd9c36f391e129efc130cb02c7f8d",
+          "ok": true,
+          "latency_ms": 729.28,
+          "speed_mbps": 5.347
+        },
+        {
+          "id": "aca36b8f346413727d3c8c31211f996ee4673636778c28295681457b2e80ec6f",
+          "ok": true,
+          "latency_ms": 189.68,
+          "speed_mbps": 21.004
+        },
+        {
+          "id": "3d001d23b8121b98e3b7a4213c07483a28f54216d0b6d7aa1d7cd541104825d8",
+          "ok": true,
+          "latency_ms": 801.79,
+          "speed_mbps": 4.332
+        },
+        {
+          "id": "4a26a4d607f0a8f401f6c915b493fe5ca6837cb22d408231c976390447b7e53d",
+          "ok": true,
+          "latency_ms": 798.67,
+          "speed_mbps": null
+        },
+        {
+          "id": "3618f5d5430aacb4ac62f78fc7d124bba04d8f5544fe4ad286a577c470b29d5b",
+          "ok": true,
+          "latency_ms": 903.66,
+          "speed_mbps": null
+        },
+        {
+          "id": "d135e1eef8dd749aad7a8b4f551adac6976bdd4cef62c44a3f49f041c5d8ba54",
+          "ok": true,
+          "latency_ms": 238.18,
+          "speed_mbps": null
+        },
+        {
+          "id": "a6a2cc716774e2f4288be4876e372e9344ebcecd24420a8f47a1883b44ae9dfc",
+          "ok": true,
+          "latency_ms": 163.74,
+          "speed_mbps": 21.477
+        },
+        {
+          "id": "9b2c087cdafdbd94ed7e5143a5a2024f3889b72aac7ad663d8364b0a5a9402e7",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "c14bd12a09379b6f05336e365a7c5129b5e0e05a70252c84db300ea5eb61205d",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "202fc0706099df4c9dbac832485c6c67c62191c3e7cdf10231fb9c42cb3cc463",
+          "ok": true,
+          "latency_ms": 228.37,
+          "speed_mbps": null
+        },
+        {
+          "id": "dd5eb7b00c5a8f836aa931923d999de230277c27e2328c70ebf08301416d74c3",
+          "ok": true,
+          "latency_ms": 109.98,
+          "speed_mbps": 44.009
+        },
+        {
+          "id": "6370b7683bc342be4fde280a77bdcda9d3170536399d67a415d1dac7a363f79c",
+          "ok": true,
+          "latency_ms": 67.29,
+          "speed_mbps": 37.652
+        },
+        {
+          "id": "5cd5c5a5d7836b180553086ace61d229fd9ae1b0ef0580785fc47220090af47c",
+          "ok": true,
+          "latency_ms": 156.3,
+          "speed_mbps": 22.74
+        },
+        {
+          "id": "1380fa919fd11ae008a7f1ead63022c706ac8c8bfd50bfe817a81ec561e64ea4",
+          "ok": true,
+          "latency_ms": 804.45,
+          "speed_mbps": 4.232
+        },
+        {
+          "id": "72a004a4d712dc71c0d898db8ca841ca2b5fb2ef0ee6c26b0942f6fe70a0b50c",
+          "ok": true,
+          "latency_ms": 251.0,
+          "speed_mbps": 16.126
+        },
+        {
+          "id": "84438710d8b7ab3533d4cbb6346f57aa5f44fa725293e4f4a18b1295a53d8a28",
+          "ok": true,
+          "latency_ms": 209.12,
+          "speed_mbps": 22.472
+        },
+        {
+          "id": "c2639e6db7df60317c84a4b81a0bf13268d8fe45ee9335bd85caccc2ac5ff70d",
+          "ok": true,
+          "latency_ms": 1014.29,
+          "speed_mbps": 3.868
+        },
+        {
+          "id": "9bfc8f1cd43ab73d5eff7f116baea1ad50bcd5462d143902d4402a8800db009e",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "67eda6a23531f7848d8df2882582770abc73e6c28237bfa2d6b7cfe87405737e",
+          "ok": true,
+          "latency_ms": 288.92,
+          "speed_mbps": 9.381
+        },
+        {
+          "id": "3ed1cd6c10e343aacb1c03b940bda6280b5f74ee0c1d6a4647e976b26e13e90c",
+          "ok": true,
+          "latency_ms": 74.64,
+          "speed_mbps": 52.53
+        },
+        {
+          "id": "b4867149dde6cdfa15f5c9cd79429bf305bda8fdf454a83200f5aec9dbcfdb03",
+          "ok": true,
+          "latency_ms": 261.09,
+          "speed_mbps": 6.555
+        },
+        {
+          "id": "9cce36ea97a567d7fe3060d97d90fcf3efec3a24e650e23dfcd605680b5bcd69",
+          "ok": true,
+          "latency_ms": 203.73,
+          "speed_mbps": null
+        },
+        {
+          "id": "72c125a587769bde4ef24afa8ce2bb8fb07a6677b3ab2e36ff5d1ae9ef948613",
+          "ok": true,
+          "latency_ms": 212.63,
+          "speed_mbps": null
+        },
+        {
+          "id": "1fdb78a03654ade759a2063d09a4b64abbdbbb46ad8972332f2c9fef3e1ad497",
+          "ok": true,
+          "latency_ms": 169.72,
+          "speed_mbps": 21.204
+        },
+        {
+          "id": "f8fbe53dd0cdf659c00b16a1ae4b282be708ebf1333dea027b3773c3edefd77a",
+          "ok": true,
+          "latency_ms": 301.19,
+          "speed_mbps": 13.568
+        },
+        {
+          "id": "79a086f52ec91642a2fa9a918b81f59af90cf10c906d58bf7a99f9a3dcf420be",
+          "ok": true,
+          "latency_ms": 745.83,
+          "speed_mbps": 4.663
+        },
+        {
+          "id": "bdb8dc5d0f7b0ba66ca73554b476a98f6f0954944fd89aa106a37defc3e08dfd",
+          "ok": true,
+          "latency_ms": 211.3,
+          "speed_mbps": null
+        },
+        {
+          "id": "ebfebfbc6e44e76ea6a3c170d3100370aa953ffce40f8e0d399c969c7ebdeca6",
+          "ok": true,
+          "latency_ms": 314.55,
+          "speed_mbps": null
+        },
+        {
+          "id": "43952402efed376ce2a7c25da9bc66cc598485ea44d670335a96a4253789f30e",
+          "ok": true,
+          "latency_ms": 183.74,
+          "speed_mbps": null
+        },
+        {
+          "id": "1a5fbe2662d4f0f6b948e6d583731cae3bb1f9e6c831c19e38d8290679b885a2",
+          "ok": true,
+          "latency_ms": 320.02,
+          "speed_mbps": 2.516
+        },
+        {
+          "id": "92d23b7eb43e06a86b6603a411637e7c20a25f6a73765858375ff5fb875fa399",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "76d8ade9f360a3e96ee5691a9162fb0eb7229b1c86b3424b8e91fd25346acd46",
+          "ok": true,
+          "latency_ms": 118.06,
+          "speed_mbps": 4.047
+        },
+        {
+          "id": "f51430cd666526c2b1ab0bfb9280c8b2dea175069352a78f0b254b786f328b85",
+          "ok": true,
+          "latency_ms": 792.43,
+          "speed_mbps": 4.098
+        },
+        {
+          "id": "65cec6e9a2b871d993c30ad36213adf64371d19847994a784858449b990d17f9",
+          "ok": true,
+          "latency_ms": 125.4,
+          "speed_mbps": null
+        },
+        {
+          "id": "300e675ba02a2f424d3370af2d0f161055739954d68da29ba9a47bb1b02d110a",
+          "ok": true,
+          "latency_ms": 71.33,
+          "speed_mbps": 69.026
+        },
+        {
+          "id": "b0b2aec3315898f7915ad7788d7760a5b7b3cd0307d3e5e79cdeb9db875c2bd7",
+          "ok": true,
+          "latency_ms": 82.83,
+          "speed_mbps": 57.169
+        },
+        {
+          "id": "d63f92e5250c9b328bf228f3314ba75d732805c4ec5193650058e32ef6591cd5",
+          "ok": true,
+          "latency_ms": 303.43,
+          "speed_mbps": 11.573
+        },
+        {
+          "id": "a22a4d105c2919b5946830e5d2af63c231cfbf4f085ae6a15ac25f4c6a5cbc3e",
+          "ok": true,
+          "latency_ms": 62.43,
+          "speed_mbps": 36.545
+        },
+        {
+          "id": "797d53b1461e587e55e41e71b842fc363f45c3816dfd97596299927d8d75bc4c",
+          "ok": true,
+          "latency_ms": 730.34,
+          "speed_mbps": 5.338
+        },
+        {
+          "id": "ce1b7e2c3c8c793f44e5f275930ce266aa7650594a6d9b78518a896572fe658e",
+          "ok": true,
+          "latency_ms": 223.68,
+          "speed_mbps": 17.365
+        },
+        {
+          "id": "96e3bde341ddd2dae8d3e7166cf0c22a8657ee54feb2057805d17535b958f683",
+          "ok": true,
+          "latency_ms": 175.64,
+          "speed_mbps": 26.65
+        },
+        {
+          "id": "31fb1e3d8fe1b9c570037d9092ce0760c8fa34d9e87a39122383fba6bfb3ca1c",
+          "ok": true,
+          "latency_ms": 76.81,
+          "speed_mbps": 31.998
+        },
+        {
+          "id": "6ceb5290e7587805abab33e52ed9383e6d852d83d33acbe010311c7054df25d4",
+          "ok": true,
+          "latency_ms": 295.42,
+          "speed_mbps": 9.933
+        },
+        {
+          "id": "847d13d87b21a989e26d9257620362f2c96018c3d41647a8cb28d3b503d2b323",
+          "ok": true,
+          "latency_ms": 2108.57,
+          "speed_mbps": null
+        },
+        {
+          "id": "1329d5b24fe7d77063bc5f407b1eb35e10b9ef0030e009c0d3e94aaa6d3343dd",
+          "ok": true,
+          "latency_ms": 1025.15,
+          "speed_mbps": 3.986
+        },
+        {
+          "id": "023d1716c1bd86db8461a2f887fcdc6013e9aebc8b98a45e13663aa610a5bd09",
+          "ok": true,
+          "latency_ms": 155.05,
+          "speed_mbps": 21.975
+        },
+        {
+          "id": "890850f7e9b9c8fd8c0401b6e5283e2bc70d977554bd4bad74b796d093344a88",
+          "ok": true,
+          "latency_ms": 119.19,
+          "speed_mbps": 34.475
+        },
+        {
+          "id": "e2918abffab76c652a8d7b2b89d3ab46c6a2102fe5eb301001c158056a27f320",
+          "ok": true,
+          "latency_ms": 925.7,
+          "speed_mbps": null
+        },
+        {
+          "id": "711f508b3a6f0541790508b9a1d642025da1065c1ba718b77b209d028fc67351",
+          "ok": true,
+          "latency_ms": 209.83,
+          "speed_mbps": 18.925
+        },
+        {
+          "id": "51bf3d71095d0d86d7e87a1df9195265fc9eb08c3de6c4267145174a189b6eed",
+          "ok": true,
+          "latency_ms": 169.54,
+          "speed_mbps": null
+        },
+        {
+          "id": "f1ea69e435a9fce75f81935f64bb834852704a56caf799deea82ac9558e161f8",
+          "ok": true,
+          "latency_ms": 73.35,
+          "speed_mbps": 54.305
+        },
+        {
+          "id": "5f6a2c7fe1ae24e4f89ad3216fd309bb31852d70cd09e02fc88ee8064505faae",
+          "ok": true,
+          "latency_ms": 165.71,
+          "speed_mbps": 21.68
+        },
+        {
+          "id": "85ca3c8e72202552e7ea347f1fbfad1ba18ef1384d7c68deb623e946e4ce7c53",
+          "ok": true,
+          "latency_ms": 280.11,
+          "speed_mbps": 11.946
+        },
+        {
+          "id": "0e6ab646896e6fe719a2f1c48ff0b8447c1948bfcb2e1747e599a261b36bbb3f",
+          "ok": true,
+          "latency_ms": 157.25,
+          "speed_mbps": 21.477
+        },
+        {
+          "id": "45e1b797ec500ab1ca858a3b3fbad789414a68fc4d3732903a4be13fd4f3263a",
+          "ok": true,
+          "latency_ms": 151.4,
+          "speed_mbps": 26.347
+        },
+        {
+          "id": "bbbfcf1fad0c242ee098456bcbfd237fc872141d10b300aa8fc4a9ccbf15fe7d",
+          "ok": true,
+          "latency_ms": 242.55,
+          "speed_mbps": 17.114
+        },
+        {
+          "id": "080e8237c1ffe865da46ddd4b5b8dccc07713958f4a7c1ac50bb92069b6fcbfe",
+          "ok": true,
+          "latency_ms": 146.44,
+          "speed_mbps": 21.043
+        },
+        {
+          "id": "cd9fda6f0f9f278945af7b2f02c0b9c0bcb933a875ad8d345fdaee12cc375a8a",
+          "ok": true,
+          "latency_ms": 167.82,
+          "speed_mbps": 19.233
+        },
+        {
+          "id": "a0a01f1a92296a214e8c67c5256dc44476bf637dcbde7ee5924230e309058982",
+          "ok": true,
+          "latency_ms": 176.78,
+          "speed_mbps": 2.156
+        },
+        {
+          "id": "382eebbf766230ec4103c8bc7bd2455d1ccad1ce1ecbb5ff21094d94bb6b6325",
+          "ok": true,
+          "latency_ms": 310.38,
+          "speed_mbps": 6.538
+        },
+        {
+          "id": "9b5b9c019039f30b7679705da2c1b1dceb9fb7e01e962ea7c174cea61901d234",
+          "ok": true,
+          "latency_ms": 300.99,
+          "speed_mbps": 9.819
+        },
+        {
+          "id": "946b8d43d152a3817e87ff6095b1e4499eab5ce9c696e6d84d9c25b7e6c3e4e4",
+          "ok": true,
+          "latency_ms": 157.69,
+          "speed_mbps": 21.913
+        },
+        {
+          "id": "6dca407a0c25c1a428fdb5d4ed873d349b43521642651aef1a617d95c2b70c95",
+          "ok": true,
+          "latency_ms": 240.46,
+          "speed_mbps": 15.896
+        },
+        {
+          "id": "386fd2b12cd70c97a695c0b25cfeb2cc73fac06b5efb188502743d2a35b359d7",
+          "ok": true,
+          "latency_ms": 165.18,
+          "speed_mbps": 23.023
+        },
+        {
+          "id": "68c21f606cd08b919ff83ada808df7aadcf5fefca6f9a97e0ef0ffdc61759bf8",
+          "ok": true,
+          "latency_ms": 192.96,
+          "speed_mbps": 22.067
+        },
+        {
+          "id": "848c3a395d2ea37057e2431cf7709bdeee640b49c70e1cdec1b84074f5407bf2",
+          "ok": true,
+          "latency_ms": 132.42,
+          "speed_mbps": null
+        },
+        {
+          "id": "da1f5749dbb861e8f56fc0ac41dbf2c802bc3fed1dabf79e8bbab6515bd44a7e",
+          "ok": true,
+          "latency_ms": 307.06,
+          "speed_mbps": 13.15
+        },
+        {
+          "id": "3f74f8a628c40ebea14097d18e7df73b4bc8b6281ef5e28b068e88e8a12eba5c",
+          "ok": true,
+          "latency_ms": 300.02,
+          "speed_mbps": 12.306
+        },
+        {
+          "id": "a54e733dccb9e365632fae92f00709ea5224cf6bc807f1cddbe4462985dfcd60",
+          "ok": true,
+          "latency_ms": 321.55,
+          "speed_mbps": null
+        },
+        {
+          "id": "bbbf7cf06e6851bca87d61d584c604e2bfe15f07db740c9d12c86f939a88dddd",
+          "ok": true,
+          "latency_ms": 290.95,
+          "speed_mbps": 9.064
+        },
+        {
+          "id": "4cd6e51b581e169cec9f8bdeecf88eb37085b26252177a352f7b4f96e25abb34",
+          "ok": true,
+          "latency_ms": 174.93,
+          "speed_mbps": 11.286
+        },
+        {
+          "id": "86fba4c65f18094bb0dd855350236d7180e82712bf91e29ac028a879633bded6",
+          "ok": true,
+          "latency_ms": 197.6,
+          "speed_mbps": 3.79
+        },
+        {
+          "id": "108942fad47eb9af5843babb5427aa9da7a10dfc28f4f39e37ff78fa09b4e0cb",
+          "ok": true,
+          "latency_ms": 179.27,
+          "speed_mbps": null
+        },
+        {
+          "id": "236cd25e36cbd8b26d9b71a6052d0336cf04ed7299f29ddeaacf1a748c9bc0a4",
+          "ok": true,
+          "latency_ms": 178.94,
+          "speed_mbps": 22.854
+        },
+        {
+          "id": "dd61ade5b3a6e1e0f9a16883c2fa88302204d34229c19ce481bc1f0e537204c8",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "9c5c841a2a52d2a47be314c550352e19524b848a9bebdd01483b54e70d83e032",
+          "ok": true,
+          "latency_ms": 291.4,
+          "speed_mbps": 13.806
+        },
+        {
+          "id": "666607c4e493b28188a74af9e26a1a507fc505c79930ca2894b227c888955dda",
+          "ok": true,
+          "latency_ms": 374.11,
+          "speed_mbps": 8.284
+        },
+        {
+          "id": "c7b5bc55f353f6c1e58c54523fb184b9a73a565b8d2f7a51dd1596d214fde305",
+          "ok": true,
+          "latency_ms": 222.03,
+          "speed_mbps": 17.22
+        },
+        {
+          "id": "1cbbde70f06378731ab2e6d198715d19ffe9c3b613d909f0bd7cd18a01c1f1cc",
+          "ok": true,
+          "latency_ms": 745.59,
+          "speed_mbps": null
+        },
+        {
+          "id": "ea1fb80983915e19750e70502101647182f70b47d5d0e5b5fd43e370b1d04717",
+          "ok": true,
+          "latency_ms": 815.07,
+          "speed_mbps": 4.33
+        },
+        {
+          "id": "ea63acc6822d659137ac56e5af100b8b8e63273e66d6e1b4130b72fbc85989ea",
+          "ok": true,
+          "latency_ms": 724.51,
+          "speed_mbps": 3.069
+        },
+        {
+          "id": "3f41e95b767e95d789e1afcaed8e7b3b37c49595cde6199d80c9731bb507b1df",
+          "ok": true,
+          "latency_ms": 1056.53,
+          "speed_mbps": 2.803
+        },
+        {
+          "id": "1b5d014886e97c7977e9f6c2bf41ce2eac9688ad15f05f6a8bd68ccddc98bcde",
+          "ok": true,
+          "latency_ms": 1023.25,
+          "speed_mbps": 4.02
+        },
+        {
+          "id": "78d8542fda499a4ef4764c77600d800712f40179334c71feaea6c20ff873e0e5",
+          "ok": true,
+          "latency_ms": 163.46,
+          "speed_mbps": null
+        },
+        {
+          "id": "1b7f49317bde4470e78e5103c862f0581c3aee55aae857a51b3eae8ed40d4f88",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "a955133b55ff7712195871f9232a51c6128d391c88869b80be374d3429e7f814",
+          "ok": true,
+          "latency_ms": 4332.04,
+          "speed_mbps": 1.213
+        },
+        {
+          "id": "7e4b58bbb8851ded3c0b9f0df5367772f8cc6c51be05c8e7ef098e91697edafd",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "cbc902ead45a53b1607840c097b33b625e65d3f1e7340b87587093e95d765667",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "06a14828127613db5152efc9e72984157a3a8b0c4febafa69ce611f42ab4b8fb",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "c3a5f190cd1e94560714a6828318f126719e30ef008c49d16fd5d23a47e19f41",
+          "ok": true,
+          "latency_ms": 3208.0,
+          "speed_mbps": 1.416
+        },
+        {
+          "id": "021bfc674c79ec8c24bc4d29795eb241780e4b80df1d0271f7e26a683b4bc2b3",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "115774d1099a581a836b10da667fe2b7c64a1f5308eb186eeb3bd4542125e3ef",
+          "ok": true,
+          "latency_ms": 2250.76,
+          "speed_mbps": null
+        },
+        {
+          "id": "4a2555ff6e62ca3e19d4522ee57ff097dc8ce4eb4759d1a0bc04f3ea99054523",
+          "ok": true,
+          "latency_ms": 692.93,
+          "speed_mbps": 2.628
+        },
+        {
+          "id": "cf984ea7b4f13e69cd3bcc76b1eca152e5deae38a3bd13179b86f3734aa0349f",
+          "ok": true,
+          "latency_ms": 1037.69,
+          "speed_mbps": null
+        },
+        {
+          "id": "7c01ee0c732bc9022a1512c82f0d20f046f45cb1d262f0c7d0808dfbedf07d59",
+          "ok": true,
+          "latency_ms": 1033.4,
+          "speed_mbps": null
+        },
+        {
+          "id": "9fe04856a7f53d0163606a6da85d9544df9cca2c68f9c9859e5bc26f91ea351c",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "4fcc8fca68c2ce252e0b53f6470f8684604787ed9a684e9d78d4a59a3bbb7260",
+          "ok": true,
+          "latency_ms": 1068.95,
+          "speed_mbps": 2.783
+        },
+        {
+          "id": "2bbd26f8952b5b1e092c02a7123e3faff3dbdc5c182909ffbd562d09694aab3e",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "1129215c32770afaa77f28c3c3152315bd216b54fbc35eaa073db7698b859e6c",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "3d59b3511cba8cd55c22b02d18feb570dca578eb533ba16f67e98048336396d0",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "64c9a7976083e2ffd5a423adcecee8be560fb35cc96d37b22021fe29b0423456",
+          "ok": true,
+          "latency_ms": 1636.34,
+          "speed_mbps": null
+        },
+        {
+          "id": "0f5a87e9aaa63d34f9e0a35143e122109e69dec0b596bb57ab92930ff1376a2b",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "0e3afd6363856e1e51d4b6a42ef5ebb2470d40989163529e391292fd12dcb3ce",
+          "ok": true,
+          "latency_ms": 806.03,
+          "speed_mbps": 4.321
+        },
+        {
+          "id": "f1c4f38805ec9f3de6451e5af8e5f9ef4931834305e2ff4a1efcfdd8401414d1",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "a5b89ef26659498990e05f0ee408a362e7efbdcb7a30c3726200f69595381bfe",
+          "ok": true,
+          "latency_ms": 897.12,
+          "speed_mbps": null
+        },
+        {
+          "id": "e1e9f92d1e735f51acf8644053894ed42ad8a6ee42151986441773694043d5d2",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "b96daffab272afdec34c620f8f856f9b870c2de8cd972d4fe4dc0664114f9ecc",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "39d6999a389cd74bd276cdc656c9fe330409ef0e73d224de7a3c1541edd53eee",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "ecb7a877956592ad9c5d7c66994a2f06fe1fa819169427e7593471df5e335590",
+          "ok": true,
+          "latency_ms": 922.5,
+          "speed_mbps": 3.975
+        },
+        {
+          "id": "bfe7e358e87c2558636134daa88ea74e61f24216640eaa89f4635d18c324f6f0",
+          "ok": true,
+          "latency_ms": 1613.94,
+          "speed_mbps": 2.489
+        },
+        {
+          "id": "e1b1f5c9696a11cc292ef5f22ddd39e83750ec49239da5d0628d7a9b7c9a09c3",
+          "ok": true,
+          "latency_ms": 801.04,
+          "speed_mbps": 4.257
+        },
+        {
+          "id": "b677ae5fb1cc5a5f89079b1ecca24efedd7927cb2cb28d6366a7e85f8eb0bce6",
+          "ok": true,
+          "latency_ms": 840.8,
+          "speed_mbps": null
+        },
+        {
+          "id": "eb3617c332c95e8ebef1abcc695c0acf0c1b4b238a87fc95fd907c8ae79b734f",
+          "ok": true,
+          "latency_ms": 1164.82,
+          "speed_mbps": 3.776
+        },
+        {
+          "id": "5547a83c4c5a563617746cfd4af2ba251f62b11625c63ffe70daa1b1ecb65863",
+          "ok": true,
+          "latency_ms": 791.9,
+          "speed_mbps": null
+        },
+        {
+          "id": "7ea59a17e993a6be3019c543970b6d3d0fd8e35388fddb8af93c0778cc1e0b96",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "88ff451530af532c384ed8d6e88ab9bdacace83bd8f87350a5de0657c6389405",
+          "ok": true,
+          "latency_ms": 797.21,
+          "speed_mbps": 3.855
+        },
+        {
+          "id": "a1a4167d240b21f96bc07cace2feb72cc7be1431be3376fc7031f4e83d938b47",
+          "ok": true,
+          "latency_ms": 794.96,
+          "speed_mbps": null
+        },
+        {
+          "id": "eb98a6c532f8cc8de9e1e0bf11592b0a52eba53190747694d5b7be728240f956",
+          "ok": true,
+          "latency_ms": 802.07,
+          "speed_mbps": null
+        },
+        {
+          "id": "033a843e587e2394084e45f7a8d4147a2c359e417a6f7d61e3a60066b67649a9",
+          "ok": true,
+          "latency_ms": 806.87,
+          "speed_mbps": 4.265
+        },
+        {
+          "id": "33019cce90daa2215270d5e5124ad5f08cf1d878eeb70cb60fcaa24528d6c313",
+          "ok": true,
+          "latency_ms": 801.51,
+          "speed_mbps": null
+        },
+        {
+          "id": "96c6a3d89c1ddea7c3271ae3ba1bcdda8c777e9c2843968126e435f7b32553f0",
+          "ok": true,
+          "latency_ms": 817.0,
+          "speed_mbps": 4.336
+        },
+        {
+          "id": "f1ab24fd25ff52a0dea15a228477405d6a06d0c909c3d24ec4cf5b48f0cfbb3c",
+          "ok": true,
+          "latency_ms": 810.99,
+          "speed_mbps": 4.317
+        },
+        {
+          "id": "8528e6e8fcd4d5266d1741a4729e8d34ccad409f01b682535770162d49b7db85",
+          "ok": true,
+          "latency_ms": 796.79,
+          "speed_mbps": 3.751
+        },
+        {
+          "id": "d59ec38339afc96d6ddc2f3f73e4d57aab242c56081c87f24872eda3684e18a4",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "ba3da27ad21710907f230888547fc818354dca265d58d34c1437067fbabbcf6a",
+          "ok": true,
+          "latency_ms": 821.68,
+          "speed_mbps": 4.326
+        },
+        {
+          "id": "22b265dcb33d39ca8af388aaa9e63909dfedd2b668f5c9f8f64fece6b3057eef",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "a46e8d96bbf51f19814e90a796af49312d284cbf74385991deb336f4f60f9c79",
+          "ok": true,
+          "latency_ms": 321.06,
+          "speed_mbps": null
+        },
+        {
+          "id": "ae3803a8676c1b0182e08e7ac0b4b79fd2fca376cf1f5c00c9dd459230e0b2c2",
+          "ok": true,
+          "latency_ms": 950.1,
+          "speed_mbps": 3.38
+        },
+        {
+          "id": "3d82fe2708762d53a8c41a9588a7b7794c1bd73c3d0d0097876e9a3588788b92",
+          "ok": true,
+          "latency_ms": 1590.37,
+          "speed_mbps": 3.14
+        },
+        {
+          "id": "2e190de02f70ea50095f1e598ec458657c92d02bbfb888794a650f3b1d54f590",
+          "ok": true,
+          "latency_ms": 1510.7,
+          "speed_mbps": null
+        },
+        {
+          "id": "38e170e26a4fa867d1946b5cfceb5e13a738b39d2495daa5cd582822a16443a3",
+          "ok": true,
+          "latency_ms": 887.71,
+          "speed_mbps": 20.816
+        },
+        {
+          "id": "1ff3b2ed399e357614f540c9bbc85eb159a2e65cc5f0b7d09cb9c98c0218b922",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "1c4d8a18ad2cd5eb052f148929deee29423273d589e83f061b9750f7aeee6350",
+          "ok": true,
+          "latency_ms": 1228.51,
+          "speed_mbps": 3.125
+        },
+        {
+          "id": "6417cc39628775169e2f6f98fa2a6a4dc3243c17a70d93a9e36535237a1e0063",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "fe7b44199b5b89f8c654e51113459ed1a9e917886a8fc91baa119960bc6f4072",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "7f7e6a8264b27172d1b2ff83e32177afa69dc41b3bf4bad44e411291705a02ff",
+          "ok": true,
+          "latency_ms": 3796.97,
+          "speed_mbps": null
+        },
+        {
+          "id": "3f91ab522d20109abbeeab444590678eadc350e00790b137a0fc6ed76a1767d6",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "61b3a04e3b20bbd59cecca4e5f1425591e4713440f187b06fe54788edaa93928",
+          "ok": true,
+          "latency_ms": 513.34,
+          "speed_mbps": null
+        },
+        {
+          "id": "2241c3749a18a7ed663cb8b37248a716d0e36b692b1422e378f8dd810c6b4b01",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "1368c3b80d8c77d92194fcdc03b01867eda652b191d7baf7ae9a02582aa1705d",
+          "ok": true,
+          "latency_ms": 141.82,
+          "speed_mbps": null
+        },
+        {
+          "id": "943933d3a51b7db5238c1335a426a18745b521d3db231c3c709db85d854cd914",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "5c8e2ccb6fc9bb3a560c29352b7edadcc0271bd27c78da5356d97a0f23863630",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "96e9825da04a83bec5b14ec219692dbef18e7b4356216bb5c1fff5dc315bee4d",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "0200da5979d9ec854bfb6e591d80b9f3dbf414557166da454e7e5c7237b64128",
+          "ok": true,
+          "latency_ms": 135.64,
+          "speed_mbps": null
+        },
+        {
+          "id": "9753c115f72a08e85d739d876e93cc41da8a977b35235f86d580d297bd10ebb0",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "eb3cdafbe41cb127a64f6fe128defffdc2f46d30cbe93dc39c170d4edf7f8739",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "ae95977e79c22d34afd03be8e85658d72ef7962ce98b018ad830b650df891535",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "cc8f7cd280104058c0e5a2ec902c92404dae8f4d80e22e212da4300274c9b354",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "d9b02fd9dec4090f9b02aa9ed7081454c29199a2b90f14540642d77e45639f90",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "ad6c3b903683130c460257581470f516f562cd1ab2db2762dfb2ea5976e52b9c",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "da2622cbf46149a282157bfcbb25cf59b7c9511ab1301adf891b7448e9747c51",
+          "ok": true,
+          "latency_ms": 503.35,
+          "speed_mbps": null
+        },
+        {
+          "id": "5cc225e7a2472d4c757e3044537096ed883b2ec8e0609f3f2ecac2651bd24f8f",
+          "ok": true,
+          "latency_ms": 2714.19,
+          "speed_mbps": null
+        },
+        {
+          "id": "512d0c00052bdd798b98034183693b9d8c6fa3a63a227c909afe6b2bf6c8f87d",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "c250aa8850972c3616286f59ebda644c93279ac2d35dfcbe1de947df925cd51b",
+          "ok": true,
+          "latency_ms": 1907.06,
+          "speed_mbps": null
+        },
+        {
+          "id": "383c02ff6efb6e774f5ab7d77342200c289937ed166b7e6e3f328bde88fbde11",
+          "ok": true,
+          "latency_ms": 516.12,
+          "speed_mbps": 6.596
+        },
+        {
+          "id": "8375378a262ed18c1d17fb9fd9537501e969fd2df909b061ab8c3dd51e5e925e",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "cb42906e1ff2db64f5b1d97ef079f11d7663441c89240d49313f20ae769ea87f",
+          "ok": true,
+          "latency_ms": 508.62,
+          "speed_mbps": null
+        },
+        {
+          "id": "8962ce82a28615e7c74e6ee55941fb1b959eaea960936842dd4e9e5d36b494ee",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "a53bce687f2e45021fa322ae11936ff7a8b025e76f4729e91dcbc0d8d9d3f7b8",
+          "ok": true,
+          "latency_ms": 502.29,
+          "speed_mbps": 6.925
+        },
+        {
+          "id": "722124bee7d8621d94b37a25891cb9fce55ebd4882aede91c8b8268fca6aab13",
+          "ok": true,
+          "latency_ms": 508.01,
+          "speed_mbps": null
+        },
+        {
+          "id": "316d8ea613c787ae2d084c19fd180dfba476a0b71e5df17788f06872413183de",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "88d22a5cf092f21a3a41a0e66166fb8a2f69b0d894e09f01d117f7d2947773fd",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "f51c8832ce6f993023da751c6d61faefd7df065638b7e2fc2c6737b0f18e45da",
+          "ok": true,
+          "latency_ms": 516.56,
+          "speed_mbps": 7.521
+        },
+        {
+          "id": "f76a65bbd841e5fd165a2a484bb3811d78fd6fbcb051fa5330769ea6221c8a60",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "febe8d39ce833e350f18204ad6f27b240ba825058e814b421a8c72734383aeaa",
+          "ok": true,
+          "latency_ms": 498.17,
+          "speed_mbps": null
+        },
+        {
+          "id": "7ac3b7292dbca27ef08af60aaebede29f9979f44acbf9e2f3e936e150c62bd2d",
+          "ok": true,
+          "latency_ms": 497.47,
+          "speed_mbps": 7.374
+        },
+        {
+          "id": "31b804e1488c27a07f73c64aabae0703d34f5221400c2e3e12550584414f301c",
+          "ok": true,
+          "latency_ms": 530.04,
+          "speed_mbps": null
+        },
+        {
+          "id": "d8a47374460c0e2e61b0108efae6a3a303b54c49cc9b1b1b0a4b1aaae01fa309",
+          "ok": true,
+          "latency_ms": 518.07,
+          "speed_mbps": null
+        },
+        {
+          "id": "4495d4079e1ba382cf77698b92ce90bf05e2ba552bd1491ab560cc48b85574dc",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "05027b27ee068aa12a5524598e9680507185da87893e7edd9398e907ab36d066",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "f207b0ed71e3280977afde8c1adcdd94d9e6686a95262540acbc8e6c587bdfc4",
+          "ok": true,
+          "latency_ms": 515.65,
+          "speed_mbps": 7.549
+        },
+        {
+          "id": "78507897154893eb1bccd32b81cc1323fbd0fa5b24b7bff8c2547144de5d4af1",
+          "ok": true,
+          "latency_ms": 521.12,
+          "speed_mbps": 6.967
+        },
+        {
+          "id": "caa8fcd2cbb742ae5be22b50c608e3df919e7ed7fbc535f50e8695d1c4209f00",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "a5ec06cde2369b31e596157a0fa453a1ab0cf832c2ce99c06f3eb650a24e2c4c",
+          "ok": true,
+          "latency_ms": 507.15,
+          "speed_mbps": 6.724
+        },
+        {
+          "id": "f991b7c03bc0de475b2d5f0995f1faf0501c41158871e906f845e39813a44dbd",
+          "ok": true,
+          "latency_ms": 531.83,
+          "speed_mbps": null
+        },
+        {
+          "id": "0f720287b4205d6ede597853c07116040dea7c70d210fc237e809f4796f1b39e",
+          "ok": true,
+          "latency_ms": 512.84,
+          "speed_mbps": 7.084
+        },
+        {
+          "id": "7bcc6aeb28aaecf68330948eff01beb61cde06bf086ca5df9384d78afd4a1806",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "df111dc7d43023f5d2d4be884ed848f4d4f2689403d986fee37d305f6ae8ba5f",
+          "ok": true,
+          "latency_ms": 494.87,
+          "speed_mbps": 7.021
+        },
+        {
+          "id": "154b724e315d3a243013b7849e4f624a7d0bd5f6f53d4b0cb12017d0a3b35604",
+          "ok": true,
+          "latency_ms": 532.08,
+          "speed_mbps": 8.672
+        },
+        {
+          "id": "15ef08428255b5361b49ef5e69d69f8b6265fa454ac90b5bd56fd23286980cfe",
+          "ok": true,
+          "latency_ms": 663.31,
+          "speed_mbps": null
+        },
+        {
+          "id": "993c68dc0fb8143aafdd604522593680b20b63b7778e12b2aedc5ee19f053be3",
+          "ok": true,
+          "latency_ms": 634.1,
+          "speed_mbps": null
+        },
+        {
+          "id": "f666fe75a3d38929fdb3bee64b74dff004568847f86176506b0ef857483a8bf9",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "0ccf377bd30af26bf0914e1fd5a3294100eed5684e7fec0f11dac775f10122ec",
+          "ok": true,
+          "latency_ms": 959.0,
+          "speed_mbps": 3.761
+        },
+        {
+          "id": "f5170ea3d1969616336b41068c2862bbd7dc32db96e43aa0c57452c668f05413",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "40553e915119c6b20558bde85f5891c99569a4d1f6cb243092a31e66f5a6c7e7",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "19882fa177d1031cc93223c8ce4f49f026f0ea2ea7fc02a310ab827e6f70b26a",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "4e22294d38058bfcb83fb463550c4954f6db9c2dd65616139769242ce33d6226",
+          "ok": true,
+          "latency_ms": 938.5,
+          "speed_mbps": 3.271
+        },
+        {
+          "id": "207bd3ac02155cfcea98840fa0ee910d63bb3be4f60ac876efef7cafcae6e49f",
+          "ok": true,
+          "latency_ms": 832.26,
+          "speed_mbps": 3.676
+        },
+        {
+          "id": "9b7fe383fae687be6a48679cbcb4fb9cee8ba26b2da5aea9c4311611d46dd188",
+          "ok": true,
+          "latency_ms": 810.46,
+          "speed_mbps": 3.45
+        },
+        {
+          "id": "27effdc8246828a2b9075d7288477b59ecf57685c8c4ac81ed35e72558059cd4",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "e3e2f52a47226e19f21575827d204f1459d40ee0cccc76b8d1313287fe5bd69a",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "6662afb5f8fe9cc4c941a29dd0c8af81fd2da43100996ac4f86c7bf27baafaeb",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "314d05123a9f3df1943580a78fa681e9896b5d4d720862cd66193d58a999a9da",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "c70db5f7567839414da643a786fce9d381af2c28cc450b7a1f883b491c4f4de8",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "66709145a7ff7b2fa7549b2fde3cba73aafcd909dbfe2b720c17b553e258c293",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "7fad3de37f43746e0a1b5f679774b7e498086987d95e1ff4f36907dabdfdf52d",
+          "ok": true,
+          "latency_ms": 853.85,
+          "speed_mbps": 3.319
+        },
+        {
+          "id": "ca25cf249d80f2f6fb84834516f6b85316de6b2cded7ca89aff01413cc9ec1a7",
+          "ok": true,
+          "latency_ms": 839.75,
+          "speed_mbps": 3.587
+        },
+        {
+          "id": "28c606f894ba3b848d4b79c2acdd8d74374723b80ad9d1dffd717b60af818465",
+          "ok": true,
+          "latency_ms": 143.11,
+          "speed_mbps": null
+        },
+        {
+          "id": "91ec368bf1313c3d06b3cee2bad9bbd23f3f0111bccb34515e24b08212941139",
+          "ok": true,
+          "latency_ms": 509.94,
+          "speed_mbps": null
+        },
+        {
+          "id": "ff253c189c889eb631626ae9b684efe74391cb3a1492eda48be03e96eb50dd13",
+          "ok": true,
+          "latency_ms": 506.95,
+          "speed_mbps": null
+        },
+        {
+          "id": "03fb78f5bd23db476e1836769ec40478ac382fb8cb3261e27749a1e0c34a4e7f",
+          "ok": true,
+          "latency_ms": 505.66,
+          "speed_mbps": 7.456
+        },
+        {
+          "id": "be15dec36ff19bf007e5dc59fc71ee008ad63c1043f475ff084d5399366d6fe8",
+          "ok": true,
+          "latency_ms": 515.2,
+          "speed_mbps": 7.59
+        },
+        {
+          "id": "c751278f98f40701d0e524d3ef2580e3d24b12fa88826ee4bd8be2e3c0bf1494",
+          "ok": true,
+          "latency_ms": 495.79,
+          "speed_mbps": null
+        },
+        {
+          "id": "6787d040dab500969a96709334a933f52afdc96c13f24d58de6fbda99afffa0f",
+          "ok": true,
+          "latency_ms": 503.69,
+          "speed_mbps": 6.762
+        },
+        {
+          "id": "6d4f096cf22472e0e78dfeaf9acb36d336c8e658be8895d93792664541210cc2",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "0b4fc183651bcd3055b11de8d6ee026f8bbb955b2fa93a332d3bc34d3a38ee15",
+          "ok": true,
+          "latency_ms": 509.87,
+          "speed_mbps": 7.255
+        },
+        {
+          "id": "27042a7d2da0704d9263fcdb8d601c4c995729d2fa5f0c916502bf49dca56d70",
+          "ok": true,
+          "latency_ms": 574.72,
+          "speed_mbps": null
+        },
+        {
+          "id": "04aedd92f0fdd6ff0cf185af54007841e2a3f0d41b6f1e3d174190266ea8e0c3",
+          "ok": true,
+          "latency_ms": 496.06,
+          "speed_mbps": 7.079
+        },
+        {
+          "id": "70f01c016c53eae8b60582a44faf9ea5c98c26a638073762e3bdcdf72041878a",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "9175570396786bc23fe975e576629a8dc3f66019e76769d16908cf2e97b2251b",
+          "ok": true,
+          "latency_ms": 500.89,
+          "speed_mbps": null
+        },
+        {
+          "id": "e11cf5f672424c77e870fa6568e2ded4c1620c084686e70c3974bab83a9c56c8",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "1eac5710bdedd8e6aa6c9334def63e4b19e5aec68e419d2ac7221a01466ef9f9",
+          "ok": true,
+          "latency_ms": 960.71,
+          "speed_mbps": 0.668
+        },
+        {
+          "id": "0676004b20bc279fc687678dc69d92ae8695c5f87491ae19df72c555af4b958e",
+          "ok": true,
+          "latency_ms": 529.27,
+          "speed_mbps": null
+        },
+        {
+          "id": "c3c16267d97d72fe16479cf7be96648faf42d8648d3d01c1afa38f77f4389d0a",
+          "ok": true,
+          "latency_ms": 525.87,
+          "speed_mbps": 7.19
+        },
+        {
+          "id": "8408111de39a398e8e2249847f72ee6fce258fb6345b92a023b0d2d448fd47d0",
+          "ok": true,
+          "latency_ms": 551.78,
+          "speed_mbps": null
+        },
+        {
+          "id": "4b766b4a7944bbf63409780e39626fa4d2a25bc5471b27731b2cd12256477595",
+          "ok": true,
+          "latency_ms": 507.56,
+          "speed_mbps": null
+        },
+        {
+          "id": "706e0755af4858a191c7504590c738972b677d1eb5b757160104c1fd9081abe8",
+          "ok": true,
+          "latency_ms": 512.91,
+          "speed_mbps": 7.003
+        },
+        {
+          "id": "cf14d01d1e58df600ac76338627a0a9605e04b91fefb0f3eb3aa560250a7372f",
+          "ok": true,
+          "latency_ms": 517.83,
+          "speed_mbps": 6.99
+        },
+        {
+          "id": "e3ebae082d471760f61a3d698b5191bf6d400f170be046f7e8890ffd0087a696",
+          "ok": true,
+          "latency_ms": 515.28,
+          "speed_mbps": null
+        },
+        {
+          "id": "38500e3ad18870a2dd8de1e3d1c80a7281c8e7f87eaa63ee765fb2cd38878553",
+          "ok": true,
+          "latency_ms": 505.29,
+          "speed_mbps": null
+        },
+        {
+          "id": "a2c997abed744f36d8d27619356be562e13fefc1a34c8302f73e031eee3632bc",
+          "ok": true,
+          "latency_ms": 912.11,
+          "speed_mbps": 5.212
+        },
+        {
+          "id": "472c39fcd1e865328baacaaed732a1ab1f74cd1b8c610d1e72975e054eeb3968",
+          "ok": true,
+          "latency_ms": 515.42,
+          "speed_mbps": null
+        },
+        {
+          "id": "808c8f67bae815a5700c970c8a2891e2562f2ba34450c9cb18dff9f795635106",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "faca30121678a72613ec5862719d133efdd76a804b65cedbc0345528a090489b",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "4ddc24949ea970207bf10a7d0fc49f1426565451b2d4e0f5946ba411f4e35921",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "7b1dbdeeffaaf29d8450a95893e8f966268aa3ccccd86edf71e9ea57bdee2feb",
+          "ok": true,
+          "latency_ms": 507.08,
+          "speed_mbps": 6.937
+        },
+        {
+          "id": "6c2a5cc971a22767694489fb022698f044eb6ce53848223731e675c10ffe29f2",
+          "ok": true,
+          "latency_ms": 491.51,
+          "speed_mbps": 7.083
+        },
+        {
+          "id": "48d0500eb8fa788fdec758263c94f75b64de4b59c677c649755bf2b1791f4681",
+          "ok": true,
+          "latency_ms": 517.94,
+          "speed_mbps": 7.139
+        },
+        {
+          "id": "256e88857d97ab43b18c34581503fdb2afadbdeaa5e2fbc7e75f03383c094e9f",
+          "ok": true,
+          "latency_ms": 511.95,
+          "speed_mbps": null
+        },
+        {
+          "id": "39493e04a5a04232730ac00f76d3a2cc57207dd62aa45b1511453983de9b92e1",
+          "ok": true,
+          "latency_ms": 513.45,
+          "speed_mbps": 6.734
+        },
+        {
+          "id": "90f19e5b892b4fcabe175547ebc669502e3dbdd08292034177cac512f92fe5f9",
+          "ok": true,
+          "latency_ms": 560.54,
+          "speed_mbps": 6.822
+        },
+        {
+          "id": "c9de894f76f777421c09224a1bb2c30cc4e1005ab9ef16ca8dacd52111527760",
+          "ok": true,
+          "latency_ms": 497.4,
+          "speed_mbps": null
+        },
+        {
+          "id": "cfe15991d8b2b66a438c29698f7c5eb167b037f353e8ed2e43611b5e669895e4",
+          "ok": true,
+          "latency_ms": 524.59,
+          "speed_mbps": 8.618
+        },
+        {
+          "id": "bdd2a212fa0d7beb865b973e779c7be8d6d509406b8fe58f18411a8eebfaf0d6",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "e804046a5dacaf0bcaea3789207e61896f5c262a1d158e531355ddbb60444977",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "ad152ba1ca35468939eaad83fb65ba77ab2182795c1948b1476b30dfdb399aa4",
+          "ok": true,
+          "latency_ms": 515.67,
+          "speed_mbps": 10.749
+        },
+        {
+          "id": "abaa02797c6180cef8ee2bc7a09f8ca186d48668278f0bb74e2c720a5a35819f",
+          "ok": true,
+          "latency_ms": 375.54,
+          "speed_mbps": 6.433
+        },
+        {
+          "id": "8a3a6c703ef7c68ac1716c1bba3b0aeb061d97a24376f29136efe53603d5e3de",
+          "ok": true,
+          "latency_ms": 605.07,
+          "speed_mbps": 6.799
+        },
+        {
+          "id": "0e981ef54fca390a4c787d05ef6c3f9699b96be42d02efe971d890991fa52e3d",
+          "ok": true,
+          "latency_ms": 563.41,
+          "speed_mbps": null
+        },
+        {
+          "id": "9407402c2221fe4695dcd1d47416d6c666ef855ace2d8ea873d2703e12d4cb6f",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "a25066fe5c0c6d2de5cd453735325316cb44ee37f34e82c1749ec593d49dd4e4",
+          "ok": true,
+          "latency_ms": 810.53,
+          "speed_mbps": 3.843
+        },
+        {
+          "id": "38075032dc8e8edbf97fd9906c2d8b05fda3e8ba37962f5224f60a1c12426718",
+          "ok": true,
+          "latency_ms": 851.05,
+          "speed_mbps": 3.149
+        },
+        {
+          "id": "956fce541d3c92687ee39f29006448ae90af11bedb7100582a9042ba53128e47",
+          "ok": true,
+          "latency_ms": 523.97,
+          "speed_mbps": 6.46
+        },
+        {
+          "id": "7cf8a9c8e8a93118d3fae86566f1a89f56910aef9757b96d0ddcf29cc4925113",
+          "ok": true,
+          "latency_ms": 861.9,
+          "speed_mbps": 3.327
+        },
+        {
+          "id": "31db4e687f2ada669d2b33cc283edb7dadf085a4e396cd3d4bdbb1acde4f6bdf",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "39c0589bde847602fa871f00ba0aebc8c13582bb57ee4b1669e32510c7ed3702",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "ee2590643712cad37ba5092c6b1f7a5f059ae55146e7176beb816ff098ab889c",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "c88954682ddd6033725a95775ea2cd8eb27e0cb80b0895ed260bbedd61431b68",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "a51c7d3937a4c3f2b523e06385d9c858e97dba03811c3bf329a741adc5146f44",
+          "ok": true,
+          "latency_ms": 1127.07,
+          "speed_mbps": 3.649
+        },
+        {
+          "id": "2dbaaa022d794af4fef308c55c29dce6fdbec20700483ed22d25af0d04e2ca7c",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "520e10910e7acec3d41ec60d1126046d4d5ede68ffeeb5b3b049fd26fe22a63c",
+          "ok": true,
+          "latency_ms": 1099.46,
+          "speed_mbps": 3.253
+        },
+        {
+          "id": "aa27461ae028a7aa5e0af5c562df6e2759ba802db8d4b2f1944e583f51a90625",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "f66ca79e1a588116e9e15672cdd525082a43fb5042b35747a34fe3120209d552",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "d71da9ffde42f12dda5be5e17d4fa9d49638c6bc3c56a1d16388e3864fa0ae04",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "2286da7fbd9608230d401f7674a287e622f3a379bff98b5d2b8dab573a7f10cb",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "3ed5b17913341e831a28c8b9479c2c127840b7c4efeb8e2d0d09ebf164ba403d",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "b677df769416c59ce8b512736166d0253ed8fb9c57a2a0743afec9cad202fc21",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "793076fdeb6b4446fdc2da6ac7a7abc9445cc2f59330c421c579a96a6f6debad",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "c74194a732dbbf3842e4964546dbe640278015786a4e45d4ba8752319e288072",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "e33d12fd7cd1bc60e465d6978d2799dda6e07585f41351c7f00e91f847eb71c7",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "41b40f91cda9ddcdb03c6e00956d2aeea86ec535edcb2198a883d2e80dca5a8e",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "f4b0ca1ec71684240741ad3d9be965e65d34697a9cacc2767328b5b141d089bb",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "878f77588268939b34fbd787947c61ddf17fbf9fb4388df691104cf471e2d0cd",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "5da1c2e510d1a8f412c074111e65c06a3f1495b7f377cb71c3feaea55a0393a5",
+          "ok": true,
+          "latency_ms": 3320.88,
+          "speed_mbps": 1.106
+        },
+        {
+          "id": "dd6aa59a6b5b4834de60815af3c73ec478354bf0b3353cfb2fd88909dd448acf",
+          "ok": false,
+          "latency_ms": null,
+          "speed_mbps": null
+        },
+        {
+          "id": "2551f5df3d308ca49998bfd25b371ed9420a44a13e0b76065704968037e947a6",
+          "ok": true,
+          "latency_ms": 2498.9,
           "speed_mbps": null
         }
       ]
